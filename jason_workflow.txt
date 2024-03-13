@@ -1,0 +1,14 @@
+
+
+00. Github Setup 
+01. Gradient Text Logo change the color by hover
+02. BS 5
+03. WooCommerce
+04. Another Home Page
+05. Another 404 Page
+06. Comming Soon Page
+07. WP Structure Followed
+08. Google Map
+09. All JS Review
+10. BackToTop Scroll - Progress line
+11. Reveal Footer
