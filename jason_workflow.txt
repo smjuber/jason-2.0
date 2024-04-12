@@ -1,14 +1,86 @@
 
+About
+Services
+Blog
+-----------
+Section - Margin, padding & Layers
 
-00. Github Setup 
-01. Gradient Text Logo change the color by hover
-02. BS 5
-03. WooCommerce
-04. Another Home Page
+
+Version - 2.0
+
+- 00. Github Setup
+00. File Managements
+01. BS 5
+02. Slider Background
+03. Comming Soon Page
+04. WP Structure Followed [Blog]
+05. Google Map - Review
+06. All JS Review
+-- 07. BackToTop Scroll - Progress line
+-- 08. Reveal Footer
+09. Color Panel [Dark & Light] - Switcher
+-- 10. Filter Plugin Change
+11. Carousel Plugin
+12. SVG Icon Replace
+13. Font Awesome Icon Update
+14. Jquery Version Update
+15. About Masonry Gallery / Slider with Video popup
+16. Blog Sidebar
+
+
+	// Feature
+	- Chnage: Framework - BS 5
+	- Added:  New Background Style - Slider
+	- Change: Filter Plugin
+	- Change: Carousel Plugin
+ 	- Added:  SVG Icons
+ 	- Change: Font Aweseom 6 Free Version
+ 	- Change: Jquery Version
+
+	Filter, Carousel
+	
+
+Version - 2.1
+01. Demo Preview Page - Tab Buttons (Multi Page/One Page)
+02. WooCommerce (Pricing Table By Service, Cart, Checkout, Order Success, My Account)
+03. Elements
+04. RTL
 05. Another 404 Page
-06. Comming Soon Page
-07. WP Structure Followed
-08. Google Map
-09. All JS Review
-10. BackToTop Scroll - Progress line
-11. Reveal Footer
+06. Color Panel [5 Color][60-30-10], Dark & Light, Buy Now 
+07. WP Structure Followed [Shop & Blog]
+07. PhotoSwipe
+
+
+Version - 2.2
+0.1 More Pages
+0.2 Elements - More Elements
+
+Version - 2.3
+Template By Category
+	- Photographer
+	- Corporate
+
+Version - 2.4
+Template By Category
+	- Minimal
+
+Version - 2.5
+Template By Category
+	- Resume
+
+Version - 2.6
+Template By Category
+	- APP
+
+Version - 2.7
+Series of Templates By Category
+	- New Templates
+
+Version - 2.8
+
+	- 00 Templates
+	- 00 Elements
+
+Version - 2.9
+
+Version - 3.0 -----------------------------
