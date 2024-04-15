@@ -14,10 +14,6 @@
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <!-- <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"> -->
         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;700;900&display=swap" rel="stylesheet">
-        <!-- 'Lato' Google Fonts (Primary) -->
-            <!-- <link href="https://fonts.googleapis.com/css?family=Lato:100,300,400,700,900" rel="stylesheet"> -->
-            <!-- 'Tangerine' Google Fonts (Secondary) -->
-            <!-- <link href="https://fonts.googleapis.com/css?family=Tangerine:400,700" rel="stylesheet"> -->
         <!-- CSS -->
         <link href="assets/css/bootstrap.min.css" rel="stylesheet">
         <link href="assets/demo/style.css" rel="stylesheet">
@@ -160,52 +156,11 @@
                 <path d="M5 15L10 9.84985C10.2563 9.57616 10.566 9.35814 10.9101 9.20898C11.2541 9.05983 11.625 8.98291 12 8.98291C12.375 8.98291 12.7459 9.05983 13.0899 9.20898C13.434 9.35814 13.7437 9.57616 14 9.84985L19 15" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
             </svg>
         </div>
+
+        <!----- Body Scripts ----->
+
         <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.0/jquery.min.js"></script>
-        <script type="text/javascript">
+        <script src="assets/demo/script.js"></script>
 
-            // Scroll Down
-            var smjuberScrollDown = $('.scroll-down');
-            var smjuberScrollUp = $('.scroll-progress');
-
-            smjuberScrollDown.on('click', function(e) {
-                e.preventDefault();
-                $('html, body').animate({ scrollTop: $('#page-main').offset().top}, 1500, 'linear');
-            });
-
-
-            // Scroll Progress
-            var progressPath = document.querySelector('.progress-wrap path');
-            var pathLength = progressPath.getTotalLength();
-            progressPath.style.transition = progressPath.style.WebkitTransition = 'none';
-            progressPath.style.strokeDasharray = pathLength + ' ' + pathLength;
-            progressPath.style.strokeDashoffset = pathLength;
-            progressPath.getBoundingClientRect();
-            progressPath.style.transition = progressPath.style.WebkitTransition = 'stroke-dashoffset 10ms linear';      
-            var updateProgress = function () {
-                var scroll = $(window).scrollTop();
-                var height = $(document).height() - $(window).height();
-                var progress = pathLength - (scroll * pathLength / height);
-                progressPath.style.strokeDashoffset = progress;
-            }
-            updateProgress();
-            $(window).scroll(updateProgress);   
-            var offset = 50;
-            var duration = 550;
-            jQuery(window).on('scroll', function() {
-                if (jQuery(this).scrollTop() > offset) {
-                    jQuery('.progress-wrap').addClass('active-progress');
-                } else {
-                    jQuery('.progress-wrap').removeClass('active-progress');
-                }
-            });             
-            jQuery('.progress-wrap').on('click', function(event) {
-                event.preventDefault();
-                jQuery('html, body').animate({scrollTop: 0}, duration);
-                return false;
-            })
-
-
-
-        </script>
     </body>
 </html>

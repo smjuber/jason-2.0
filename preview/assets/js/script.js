@@ -2,10 +2,10 @@
 *
 * ---------------------------------------------------------------------------
 *
-* Template :    Jason Personal Resume Portfolio Theme
-* Author :      Themeloop
-* Author URI :  http://themeloop.rf.gd
-* Version :     1.2
+* Template :    Jason Multipurpose Template
+* Author :      SMJUBER
+* Author URI :  https://smjuber.site
+* Version :     2.0
 *
 * --------------------------------------------------------------------------- 
 *
@@ -45,11 +45,10 @@ jQuery(function($) { 'use strict';
         });
 
 
+        // Popover
 
-        // Tooltip
-
-        $('[data-toggle="tooltip"]').tooltip();
-
+        document.querySelectorAll('[data-bs-toggle="popover"]').forEach(popoverEl => new bootstrap.Popover(popoverEl))
+    
 
         // Auto Height Home Page Size
 
@@ -151,10 +150,132 @@ jQuery(function($) { 'use strict';
           }
         });
 
-        $('.vid-frame').magnificPopup({
+        $('.my-profile-video, .vid-frame, .map-popup').magnificPopup({
             type: 'iframe',
-            removalDelay: 150
+            disableOn: 700,
+            mainClass: 'mfp-fade',
+            removalDelay: 150,
+            preloader: false,
+            fixedContentPos: false
         });
+
+
+        // Scroll Progress
+        
+        var progressPath = document.querySelector('.progress-wrap path');
+        var pathLength = progressPath.getTotalLength();
+        progressPath.style.transition = progressPath.style.WebkitTransition = 'none';
+        progressPath.style.strokeDasharray = pathLength + ' ' + pathLength;
+        progressPath.style.strokeDashoffset = pathLength;
+        progressPath.getBoundingClientRect();
+        progressPath.style.transition = progressPath.style.WebkitTransition = 'stroke-dashoffset 10ms linear';      
+        var updateProgress = function () {
+            var scroll = $(window).scrollTop();
+            var height = $(document).height() - $(window).height();
+            var progress = pathLength - (scroll * pathLength / height);
+            progressPath.style.strokeDashoffset = progress;
+        }
+        updateProgress();
+        $(window).scroll(updateProgress);   
+        var offset = 50;
+        var duration = 550;
+        jQuery(window).on('scroll', function() {
+            if (jQuery(this).scrollTop() > offset) {
+                jQuery('.progress-wrap').addClass('active-progress');
+            } else {
+                jQuery('.progress-wrap').removeClass('active-progress');
+            }
+        });             
+        jQuery('.progress-wrap').on('click', function(event) {
+            event.preventDefault();
+            jQuery('html, body').animate({scrollTop: 0}, duration);
+            return false;
+        });
+
+
+        //// Swiper JS \\\\\
+
+        // 
+
+        const swiperProfileGallery = new Swiper('.profile-slider-gallery', {
+
+        // Optional parameters
+        slidesPerView: 1,
+        direction: 'horizontal',
+        loop: true,
+        mousewheel: true,
+        // If we need pagination
+        // pagination: {
+        //   el: '.swiper-pagination',
+        //   clickable: true,
+        // }
+
+        // Navigation arrows
+        // navigation: {
+        // nextEl: '.swiper-button-next',
+        // prevEl: '.swiper-button-prev',
+        // },
+
+        // And if we need scrollbar
+        scrollbar: {
+          el: '.swiper-scrollbar',
+        }
+        // breakpoints: {
+        // 640: {
+        //   slidesPerView: 1,
+        //   spaceBetween: 20,
+        // },
+        // 768: {
+        //   slidesPerView: 1,
+        //   spaceBetween: 40,
+        // },
+        // 1024: {
+        //   slidesPerView: 1,
+        //   spaceBetween: 50,
+        // },
+        // }
+        });
+
+        const swiperTestimonial = new Swiper('#testimonial-carousel', {
+
+        // Optional parameters
+        slidesPerView: 1,
+        direction: 'horizontal',
+        loop: true,
+        mousewheel: true,
+        // If we need pagination
+        pagination: {
+          el: '.swiper-pagination',
+          clickable: true,
+        }
+
+        // Navigation arrows
+        // navigation: {
+        // nextEl: '.swiper-button-next',
+        // prevEl: '.swiper-button-prev',
+        // },
+
+        // And if we need scrollbar
+        // scrollbar: {
+        //   el: '.swiper-scrollbar',
+        // },
+        // breakpoints: {
+        // 640: {
+        //   slidesPerView: 1,
+        //   spaceBetween: 20,
+        // },
+        // 768: {
+        //   slidesPerView: 1,
+        //   spaceBetween: 40,
+        // },
+        // 1024: {
+        //   slidesPerView: 1,
+        //   spaceBetween: 50,
+        // },
+        // }
+        });
+
+
 
     });
 
@@ -165,82 +286,82 @@ jQuery(function($) { 'use strict';
 
         // Testimonial Carousel
         
-        var owlTesti = $('#testimonial-carousel');
-            owlTesti.owlCarousel({
-                items: 1,
-                margin: 0,
-                autoHeight: false,
-                rewind:true,
-                autoplay : true,
-                autoplayTimeout: 2500,
-                autoplayHoverPause: true,
-                dots: true
-            });
+        // var owlTesti = $('#testimonial-carousel');
+        //     owlTesti.owlCarousel({
+        //         items: 1,
+        //         margin: 0,
+        //         autoHeight: false,
+        //         rewind:true,
+        //         autoplay : true,
+        //         autoplayTimeout: 2500,
+        //         autoplayHoverPause: true,
+        //         dots: true
+        //     });
 
 
         //  Blog Carousel
 
-        var owlBlog = $('#post-carousel-blog');
-              owlBlog.owlCarousel({
-                items:   3,
-                responsive:{
-                    0:{
-                        items:1
-                    },
-                    600:{
-                        items:2
-                    },
-                    1000:{
-                        items:3
-                    }
-                },
-                margin: 4,
-                rewind:false,
-                autoHeight: false,
-                autoplay : true,
-                autoplayTimeout: 2500,
-                autoplayHoverPause: true,
-                paginationSpeed: 400,
-                navigation: true,
-                pagination: false,
-                nav: true,
-                navText: ['<span class="fa fa-angle-left"></span>', '<span class="fa fa-angle-right"></span>'],
-                dots: false
-              });
+        // var owlBlog = $('#post-carousel-blog');
+        //       owlBlog.owlCarousel({
+        //         items:   3,
+        //         responsive:{
+        //             0:{
+        //                 items:1
+        //             },
+        //             600:{
+        //                 items:2
+        //             },
+        //             1000:{
+        //                 items:3
+        //             }
+        //         },
+        //         margin: 4,
+        //         rewind:false,
+        //         autoHeight: false,
+        //         autoplay : true,
+        //         autoplayTimeout: 2500,
+        //         autoplayHoverPause: true,
+        //         paginationSpeed: 400,
+        //         navigation: true,
+        //         pagination: false,
+        //         nav: true,
+        //         navText: ['<span class="fa fa-angle-left"></span>', '<span class="fa fa-angle-right"></span>'],
+        //         dots: false
+        //       });
 
 
         // Portfolio Carousel
 
-        var owlFolio = $('#carousel-portfolio');
-              owlFolio.owlCarousel({
-                items:   4,
-                responsive:{
-                    0:{
-                        items: 1
-                    },
-                    400: {
-                        items: 2
-                    },
-                    600:{
-                        items: 3
-                    },
-                    1000:{
-                        items: 4
-                    }
-                },
-                margin: 8,
-                rewind: false,
-                autoHeight: false,
-                autoplay : true,
-                autoplayTimeout: 2500,
-                autoplayHoverPause: true,
-                paginationSpeed: 400,
-                navigation: true,
-                pagination: false,
-                nav: true,
-                navText: ['<span class="fa fa-angle-left"></span>', '<span class="fa fa-angle-right"></span>'],
-                dots: false
-              });        
+        // var owlFolio = $('#carousel-portfolio');
+        //       owlFolio.owlCarousel({
+        //         items:   4,
+        //         responsive:{
+        //             0:{
+        //                 items: 1
+        //             },
+        //             400: {
+        //                 items: 2
+        //             },
+        //             600:{
+        //                 items: 3
+        //             },
+        //             1000:{
+        //                 items: 4
+        //             }
+        //         },
+        //         margin: 8,
+        //         rewind: false,
+        //         autoHeight: false,
+        //         autoplay : true,
+        //         autoplayTimeout: 2500,
+        //         autoplayHoverPause: true,
+        //         paginationSpeed: 400,
+        //         navigation: true,
+        //         pagination: false,
+        //         nav: true,
+        //         navText: ['<span class="fa fa-angle-left"></span>', '<span class="fa fa-angle-right"></span>'],
+        //         dots: false
+        //       });        
     });
 
 });

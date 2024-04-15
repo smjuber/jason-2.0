@@ -340,6 +340,8 @@ header {
   text-align: center;
 }
 
+/* Scroll Up Progress */
+
 .scroll-up-progress {
   position: fixed;
   right: 0;
