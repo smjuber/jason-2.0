@@ -1,14 +1,17 @@
+Blog Sidebar
 
-About - Masonry Profile Gallery
 Blog
 Contact
 Responsive
+Slider Background
+
 -----------
 Section - Margin, padding & Layers
 
 
 SVG Icons - https://www.svgrepo.com/collection/solar-line-duotone-icons/
-
+PureCounter - https://github.com/srexi/purecounterjs
+MultiCountdown - https://github.com/pablog1/JS-Multi-Countdown
 
 Version - 2.0
 
@@ -16,36 +19,44 @@ Version - 2.0
 -- 00. File Managements
 -- 01. BS 5
 02. Slider Background - Swiper JS
-03. Comming Soon Page
+-- 03. Comming Soon Page
 04. WP Structure Followed [Blog]
-05. All JS Review
+-- 05. All JS Review
 -- 06. BackToTop Scroll - Progress line
 -- 07. Reveal Footer
-08. Color Panel [Dark & Light] - Switcher
+08. Proper Theming
 -- 09. Carousel Plugin - Swiper JS
-10. Counter JS - Bug
+-- 10. Counter JS - Bug
 -- 11. Popper JS - Bootstrap
-12. SVG Icon Replace
+-- 12. SVG Icon Replace
 -- 13. Font Awesome Icon Update
 -- 14. Jquery Version Update
-15. About Masonry Gallery / Slider with Video popup + Swiper JS + Mgnific Popup
-
-17. Theming
-18. Documentation
-
+-- 15. About Masonry Gallery / Slider with Video popup + Swiper JS + Mgnific Popup
+16. Color Panel [Dark & Light] - Switcher
+17. Documentation
+18. Product File & Preview File
+19. Final Review
+20. SEO New Content
+21. Upload
 
 	// Feature
 	- Update: Framework - BS 5
 	- Added:  New Background Style - Slider
-	- Change: Carousel Plugin
+	- Added:  Swiper JS Plugin Instead of Owl Carousel JS Plugin
  	- Added:  SVG Icons
  	- Update: Font Aweseom 6 Free Version
  	- Update: Jquery Version
+ 	- Added:  Pure Counter Plugin Instead Of Counter UP JS Plugin
+ 	- Update: Several section and element style
+ 	- Update: Code Style
+ 	- Added:  New Page - Comming soon
 
 	Carousel
 
 	// Credeits
 	Solar Line Duotone Icon -  https://www.svgrepo.com/collection/solar-line-duotone-icons/
+	PureCounter 			-  https://github.com/srexi/purecounterjs
+	MultiCountdown 			-  https://github.com/pablog1/JS-Multi-Countdown
 
 Version - 2.1
 01. Demo Preview Page - Tab Buttons (Multi Page/One Page)

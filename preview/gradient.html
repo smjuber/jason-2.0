@@ -26,9 +26,8 @@
             
         </style>
     </head>
-    <head>
-    <body data-spy="scroll" data-target=".navbar-fixed-top" class="sticky-footer-reveal">
-
+    <body id="page" data-spy="scroll" data-target=".navbar-fixed-top" class="sticky-footer-reveal">
+        
         <!-- Preloader -->
         <!-- <div id="preloader">
             <div class="preloader-plane-wrapper">
@@ -72,21 +71,23 @@
             <div class="container">
                 <div class="main-navbar-wrapper">
                     <div class="navbar-brand">
-                        <div class="navbar-toggle">
-                            <span class="burg"></span>
-                        </div>
                         <h1 class="navbar-brand-wrapper">
                             <a href="#body">Jason.</a>
                         </h1>
                     </div>
-                    <ul id="nav" class="nav navbar-nav single-page-nav-menu">
-                        <li><a href="#page-header" class="single-page-nav-item">Home</a></li>
-                        <li><a href="#section-about" class="single-page-nav-item">About</a></li>
-                        <li><a href="#section-service" class="single-page-nav-item">Services</a></li>
-                        <li><a href="#section-portfolio" class="single-page-nav-item">Portfolio</a></li>
-                        <li><a href="#section-blog" class="single-page-nav-item">Blog</a></li>
-                        <li><a href="#section-contact" class="single-page-nav-item">Contact</a></li>
-                    </ul>
+                    <div class="navbar-wrapper">
+                        <ul id="nav" class="nav navbar-nav single-page-nav-menu">
+                            <li><a href="#page-header" class="single-page-nav-item">Home</a></li>
+                            <li><a href="#section-about" class="single-page-nav-item">About</a></li>
+                            <li><a href="#section-service" class="single-page-nav-item">Services</a></li>
+                            <li><a href="#section-portfolio" class="single-page-nav-item">Portfolio</a></li>
+                            <li><a href="#section-blog" class="single-page-nav-item">Blog</a></li>
+                            <li><a href="#section-contact" class="single-page-nav-item">Contact</a></li>
+                        </ul>
+                        <div id="sidebar-toggle" class="sidebar-toggle">
+                            <span class="menu-icon"></span>
+                        </div>
+                    </div>
                 </div>
             </div>                
         </nav>
@@ -100,12 +101,31 @@
                             <!-- <div class="swiper profile-slider-gallery">
                                 <div class="profile-slider-gallery-wrapper swiper-wrapper">
                                     <div class="profile-slider-gallery-item swiper-slide">
-                                        <img src="assets/images/my-photo.jpg" alt="Profile Picture"/>
-                                    </div>
-                                    <div class="profile-slider-gallery-item video-file swiper-slide">
-                                        <a href="https://www.youtube.com/watch?v=EfTUpvxEbqc" class="my-profile-video" title="">
+                                        <a href="assets/images/my-photo.jpg" class="profile-slider-gallery-popup" title="">
                                             <img src="assets/images/my-photo.jpg" alt="Profile Picture"/>
-                                            <div class="image-video-icon">
+                                            <div class="icon-overlay">
+                                                <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <circle cx="11.5" cy="11.5" r="9.5" stroke="#8E93A6" stroke-width="1.5"/>
+                                                    <path d="M20 20L22 22" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                                </svg>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="profile-slider-gallery-item swiper-slide">
+                                        <a href="assets/images/my-photo.jpg" class="profile-slider-gallery-popup" title="">
+                                            <img src="assets/images/my-photo.jpg" alt="Profile Picture"/>
+                                            <div class="icon-overlay">
+                                                <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <circle cx="11.5" cy="11.5" r="9.5" stroke="#8E93A6" stroke-width="1.5"/>
+                                                    <path d="M20 20L22 22" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                                </svg>
+                                            </div>
+                                        </a>
+                                    </div>
+                                    <div class="profile-slider-gallery-item swiper-slide">
+                                        <a href="https://www.youtube.com/watch?v=EfTUpvxEbqc" class="video-popup" title="">
+                                            <img src="assets/images/my-photo.jpg" alt="Profile Picture"/>
+                                            <div class="icon-overlay">
                                                 <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                     <path d="M20.4086 9.35258C22.5305 10.5065 22.5305 13.4935 20.4086 14.6474L7.59662 21.6145C5.53435 22.736 3 21.2763 3 18.9671L3 5.0329C3 2.72368 5.53435 1.26402 7.59661 2.38548L20.4086 9.35258Z" stroke="#fff" stroke-width="1.5"/>
                                                 </svg>
@@ -117,34 +137,43 @@
                             </div> -->
                             <div class="profile-masonry-gallery">
                                 <div class="profile-masonry-gallery-wrapper">
-                                    <div class="profile-masonry-gallery-item gallery-popup">
-                                        <a href="" class="" title="">
+                                    <div class="profile-masonry-gallery-item">
+                                        <a href="https://placehold.co/400x600" class="profile-masonry-gallery-popup" title="">
                                             <img src="https://placehold.co/400x600" alt="Profile Picture"/>
                                             <div class="icon-overlay">
-                                                
+                                                <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <circle cx="11.5" cy="11.5" r="9.5" stroke="#8E93A6" stroke-width="1.5"/>
+                                                    <path d="M20 20L22 22" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                                </svg>
                                             </div>
                                         </a>
                                     </div>
-                                    <div class="profile-masonry-gallery-item gallery-popup">
-                                        <a href="" class="" title="">
+                                    <div class="profile-masonry-gallery-item">
+                                        <a href="https://placehold.co/600x400" class="profile-masonry-gallery-popup" title="">
                                             <img src="https://placehold.co/600x400" alt="Profile Picture"/>
                                             <div class="icon-overlay">
-                                                
+                                                <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <circle cx="11.5" cy="11.5" r="9.5" stroke="#8E93A6" stroke-width="1.5"/>
+                                                    <path d="M20 20L22 22" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                                </svg>
                                             </div>
                                         </a>
                                     </div>
-                                    <div class="profile-masonry-gallery-item gallery-popup">
-                                        <a href="" class="" title="">
+                                    <div class="profile-masonry-gallery-item">
+                                        <a href="https://placehold.co/600x400" class="profile-masonry-gallery-popup" title="">
                                             <img src="https://placehold.co/600x400" alt="Profile Picture"/>
                                             <div class="icon-overlay">
-                                                
+                                                <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <circle cx="11.5" cy="11.5" r="9.5" stroke="#8E93A6" stroke-width="1.5"/>
+                                                    <path d="M20 20L22 22" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                                </svg>
                                             </div>
                                         </a>
                                     </div>
-                                    <div class="profile-masonry-gallery-item gallery-popup">
-                                        <a href="https://www.youtube.com/watch?v=EfTUpvxEbqc" class="my-profile-video" title="">
+                                    <div class="profile-masonry-gallery-item">
+                                        <a href="https://www.youtube.com/watch?v=EfTUpvxEbqc" class="video-popup" title="">
                                             <img src="https://placehold.co/400x600" alt="Profile Picture"/>
-                                            <div class="image-video-icon">
+                                            <div class="icon-overlay">
                                                 <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                     <path d="M20.4086 9.35258C22.5305 10.5065 22.5305 13.4935 20.4086 14.6474L7.59662 21.6145C5.53435 22.736 3 21.2763 3 18.9671L3 5.0329C3 2.72368 5.53435 1.26402 7.59661 2.38548L20.4086 9.35258Z" stroke="#fff" stroke-width="1.5"/>
                                                 </svg>
@@ -152,7 +181,6 @@
                                         </a>    
                                     </div>
                                 </div>
-                                <div class="swiper-scrollbar"></div>
                             </div>
                         </div>
                         <div class="col-lg-7 col-md-7 col-sm-12 col-12 my-short-details">
@@ -225,8 +253,8 @@
                                 </div>
                             </div>
                         </div>  
-                    </div> <!-- row -->
-                </div> <!-- container -->
+                    </div>
+                </div>
             </section>
             <!-- Services -->
             <section id="section-service" class="section-service">
@@ -285,8 +313,8 @@
                                 </div>
                             </div>
                         </div>
-                    </div> <!-- row -->
-                </div> <!-- container -->
+                    </div>
+                </div>
             </section>
             <!-- Portfolio -->
             <section id="section-portfolio" class="section-portfolio">
@@ -304,7 +332,6 @@
                             </div>
                             <div class="portfolio">
                         <div class="portfolio-content-area">
-                            <!-- Portfolio Menu -->
                             <div class="portfolio-menu" id="filters">
                                 <ul>
                                     <li class="active-port"><a href="#portfolio-menu" data-filter="*">All</a></li>
@@ -314,17 +341,17 @@
                                     <li><a href="#portfolio-menu" data-filter=".responsive">Responsive</a></li>
                                 </ul>
                             </div>
-                            <!-- Portfolio Content -->
                             <div class="portfolio-content">
                                 <div class="row" id="portfolio">
                                     <div class="col-12 col-sm-4 appsDevelopment wow fadeInUp" data-wow-delay="0.2s">
                                         <div class="portfolio-single-content">
-                                            <a href="https://www.youtube.com/watch?v=EfTUpvxEbqc" class="vid-frame magni" title="">
+                                            <a href="portfolio-details.html" class="" title="">
                                                 <img src="assets/images/portfolio/1.jpg" alt="Book Cover"/>
                                                 <div class="text-center portfolio-hover-title">
-                                                    <h3>
+                                                    <h3><span>Art</span> Banner
                                                         <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                                            <path d="M20.4086 9.35258C22.5305 10.5065 22.5305 13.4935 20.4086 14.6474L7.59662 21.6145C5.53435 22.736 3 21.2763 3 18.9671L3 5.0329C3 2.72368 5.53435 1.26402 7.59661 2.38548L20.4086 9.35258Z" stroke="#fff" stroke-width="1.5"/>
+                                                            <path d="M13 11L22 2M22 2H16.6562M22 2V7.34375" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                                            <path opacity="0.5" d="M22 12C22 16.714 22 19.0711 20.5355 20.5355C19.0711 22 16.714 22 12 22C7.28595 22 4.92893 22 3.46447 20.5355C2 19.0711 2 16.714 2 12C2 7.28595 2 4.92893 3.46447 3.46447C4.92893 2 7.28595 2 12 2" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
                                                         </svg>
                                                     </h3>
                                                 </div>
@@ -333,50 +360,75 @@
                                     </div>
                                     <div class="col-12 col-sm-4 appsDevelopment wow fadeInUp" data-wow-delay="0.2s">
                                         <div class="portfolio-single-content">
-                                            <a href="assets/images/portfolio/2.jpg" class="magni" data-source="portfolio-details.html" title="">
+                                            <a href="portfolio-details.html" class="" title="">
                                                 <img src="assets/images/portfolio/2.jpg" alt="Book Cover"/>
                                                 <div class="text-center portfolio-hover-title">
-                                                    <h3><span>Book</span> Cover</h3>
+                                                    <h3><span>Book</span> Cover
+                                                        <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                            <path d="M13 11L22 2M22 2H16.6562M22 2V7.34375" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                                            <path opacity="0.5" d="M22 12C22 16.714 22 19.0711 20.5355 20.5355C19.0711 22 16.714 22 12 22C7.28595 22 4.92893 22 3.46447 20.5355C2 19.0711 2 16.714 2 12C2 7.28595 2 4.92893 3.46447 3.46447C4.92893 2 7.28595 2 12 2" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                                        </svg>
+                                                    </h3>
                                                 </div>
                                             </a>
                                         </div>
                                     </div>
                                     <div class="col-12 col-sm-4 photoGraphy wow fadeInUp" data-wow-delay="0.4s">
                                         <div class="portfolio-single-content">
-                                            <a href="assets/images/portfolio/3.jpg" class="magni" data-source="portfolio-details.html" title="">
+                                            <a href="portfolio-details.html" class="" title="">
                                                 <img src="assets/images/portfolio/3.jpg" alt="Poster Mockup"/>
                                                 <div class="text-center portfolio-hover-title">
-                                                    <h3><span>Poster</span> Mockup</h3>
+                                                    <h3><span>Poster</span> Mockup
+                                                        <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                            <path d="M13 11L22 2M22 2H16.6562M22 2V7.34375" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                                            <path opacity="0.5" d="M22 12C22 16.714 22 19.0711 20.5355 20.5355C19.0711 22 16.714 22 12 22C7.28595 22 4.92893 22 3.46447 20.5355C2 19.0711 2 16.714 2 12C2 7.28595 2 4.92893 3.46447 3.46447C4.92893 2 7.28595 2 12 2" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                                        </svg>
+                                                    </h3>
                                                 </div>
                                             </a>
                                         </div>
                                     </div>
                                     <div class="col-12 col-sm-4 responsive wow fadeInUp" data-wow-delay="0.6s">
                                         <div class="portfolio-single-content">
-                                            <a href="assets/images/portfolio/4.jpg" class="magni" data-source="portfolio-details.html" title="">
+                                            <a href="portfolio-details.html" class="" title="">
                                                 <img src="assets/images/portfolio/4.jpg" alt="Visiting Card"/>
                                                 <div class="text-center portfolio-hover-title">
-                                                    <h3><span>Visiting</span> Card</h3>
+                                                    <h3><span>Visiting</span> Card
+                                                        <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                            <path d="M13 11L22 2M22 2H16.6562M22 2V7.34375" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                                            <path opacity="0.5" d="M22 12C22 16.714 22 19.0711 20.5355 20.5355C19.0711 22 16.714 22 12 22C7.28595 22 4.92893 22 3.46447 20.5355C2 19.0711 2 16.714 2 12C2 7.28595 2 4.92893 3.46447 3.46447C4.92893 2 7.28595 2 12 2" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                                        </svg>
+                                                    </h3>
                                                 </div>
                                             </a>
                                         </div>
                                     </div>
                                     <div class="col-12 col-sm-4 webDesign appsDevelopment wow fadeInUp" data-wow-delay="0.8s">
                                         <div class="portfolio-single-content">
-                                            <a href="assets/images/portfolio/5.jpg" class="magni" data-source="portfolio-details.html" title="">
+                                            <a href="portfolio-details.html" class="" title="">
                                                 <img src="assets/images/portfolio/5.jpg" alt="Vector Graphics"/>
                                                 <div class="text-center portfolio-hover-title">
-                                                    <h3><span>Vector</span> Graphics</h3>
+                                                    <h3><span>Vector</span> Graphics
+                                                        <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                            <path d="M13 11L22 2M22 2H16.6562M22 2V7.34375" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                                            <path opacity="0.5" d="M22 12C22 16.714 22 19.0711 20.5355 20.5355C19.0711 22 16.714 22 12 22C7.28595 22 4.92893 22 3.46447 20.5355C2 19.0711 2 16.714 2 12C2 7.28595 2 4.92893 3.46447 3.46447C4.92893 2 7.28595 2 12 2" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                                        </svg>
+                                                    </h3>
                                                 </div>
                                             </a>
                                         </div>
                                     </div>
                                     <div class="col-12 col-sm-4 appsDevelopment responsive wow fadeInUp" data-wow-delay="1s">
                                         <div class="portfolio-single-content">
-                                            <a href="assets/images/portfolio/6.jpg" class="magni" data-source="portfolio-details.html" title="">
+                                            <a href="portfolio-details.html" class="" title="">
                                                 <img src="assets/images/portfolio/6.jpg" alt="Paper Bag"/>
                                                 <div class="text-center portfolio-hover-title">
-                                                    <h3><span>Paper</span> Bag</h3>
+                                                    <h3><span>Paper</span> Bag
+                                                        <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                            <path d="M13 11L22 2M22 2H16.6562M22 2V7.34375" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                                            <path opacity="0.5" d="M22 12C22 16.714 22 19.0711 20.5355 20.5355C19.0711 22 16.714 22 12 22C7.28595 22 4.92893 22 3.46447 20.5355C2 19.0711 2 16.714 2 12C2 7.28595 2 4.92893 3.46447 3.46447C4.92893 2 7.28595 2 12 2" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                                        </svg>
+                                                    </h3>
                                                 </div>
                                             </a>
                                         </div>
@@ -386,8 +438,8 @@
                         </div>
                     </div>
                         </div>
-                    </div> <!-- row -->
-                </div> <!-- container -->
+                    </div>
+                </div>
             </section>
             <!-- Progress Counter -->     
             <section id="section-work-progress" class="section-work-progress">
@@ -395,36 +447,35 @@
                     <div class="row">
                         <div class="col-lg-3 col-md-3 col-sm-6 col-6">
                             <div class="counter text-center">         
-                                <span class="countup">4502</span>
+                                <span data-purecounter-start="0" data-purecounter-end="4502" data-purecounter-once="false" class="purecounter">4502</span>
                                 <p>Project Done</p>
                             </div>
                         </div>
                         <div class="col-lg-3 col-md-3 col-sm-6 col-6">
                             <div class="counter text-center">           
-                                <span class="countup">0085</span>
+                                <span data-purecounter-start="0" data-purecounter-end="0085" data-purecounter-once="false" class="purecounter">0085</span>
                                 <p>Happy Clients</p>
                             </div>
                         </div>
                         <div class="col-lg-3 col-md-3 col-sm-6 col-6">
                             <div class="counter text-center">          
-                                <span class="countup">0451</span>
+                                <span data-purecounter-start="0" data-purecounter-end="0451" data-purecounter-once="false" class="purecounter">0451</span>
                                 <p>Job Hired</p>
                             </div>
                         </div>
                         <div class="col-lg-3 col-md-3 col-sm-6 col-6">
                             <div class="counter text-center">           
-                                <span class="countup">0089</span>
+                                <span data-purecounter-start="0" data-purecounter-end="0089" data-purecounter-once="false" class="purecounter">0089</span>
                                 <p>New Project</p>
                             </div>
                         </div>
-                    </div> <!-- row -->
-                </div> <!-- container -->
+                    </div>
+                </div>
             </section>
             <!-- testmonial -->
             <section id="section-testimonial" class="section-testimonal">
                 <div class="container">
                     <div class="row justify-content-center">
-                        <!-- Testimonial -->
                         <div class="col-lg-6 col-md-6 col-sm-6 col-12">
                             <div class="testimonial-inner center-block text-center">
                                 <div id="testimonial-carousel" class="swiper">
@@ -463,8 +514,8 @@
                                 </div>
                             </div>
                         </div>
-                    </div> <!-- row -->
-                </div> <!-- container -->
+                    </div>
+                </div>
             </section>
             <!-- Blog -->
             <section id="section-blog" class="section-blog">
@@ -495,7 +546,14 @@
                                         <div class="post-meta post-meta-list">
                                             <a href="#" class="author"> By Admin</a>
                                             <span class="separetor-meta">|</span>
-                                            <a href="#" class="post-comment"><i class="fa fa-comments-o"></i> 5</a>
+                                            <a href="#" class="post-comment">
+                                                <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M10 22C14.4183 22 18 18.4183 18 14C18 9.58172 14.4183 6 10 6C5.58172 6 2 9.58172 2 14C2 15.2355 2.28008 16.4056 2.7802 17.4502C2.95209 17.8093 3.01245 18.2161 2.90955 18.6006L2.58151 19.8267C2.32295 20.793 3.20701 21.677 4.17335 21.4185L5.39939 21.0904C5.78393 20.9876 6.19071 21.0479 6.54976 21.2198C7.5944 21.7199 8.76449 22 10 22Z" stroke="#1C274C" stroke-width="1.5"/>
+                                                    <path opacity="0.5" d="M18 14.5018C18.0665 14.4741 18.1324 14.4453 18.1977 14.4155C18.5598 14.2501 18.9661 14.1882 19.3506 14.2911L19.8267 14.4185C20.793 14.677 21.677 13.793 21.4185 12.8267L21.2911 12.3506C21.1882 11.9661 21.2501 11.5598 21.4155 11.1977C21.7908 10.376 22 9.46242 22 8.5C22 4.91015 19.0899 2 15.5 2C12.7977 2 10.4806 3.64899 9.5 5.9956" stroke="#1C274C" stroke-width="1.5"/>
+                                                    <path opacity="0.5" d="M6.51828 14H6.52728M10.009 14H10.018M13.5 14H13.509" stroke="#1C274C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </svg>
+                                                <span>5</span>
+                                            </a>
                                         </div>
                                         <div class="read-more">
                                             <a href="blog-details.html" class="btn btn-md pull-right">READ MORE</a>
@@ -517,7 +575,14 @@
                                         <div class="post-meta post-meta-list">
                                             <a href="#" class="author"> By Admin</a>
                                             <span class="separetor-meta">|</span>
-                                            <a href="#" class="post-comment"><i class="fa fa-comments-o"></i> 2</a>
+                                            <a href="#" class="post-comment">
+                                                <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M10 22C14.4183 22 18 18.4183 18 14C18 9.58172 14.4183 6 10 6C5.58172 6 2 9.58172 2 14C2 15.2355 2.28008 16.4056 2.7802 17.4502C2.95209 17.8093 3.01245 18.2161 2.90955 18.6006L2.58151 19.8267C2.32295 20.793 3.20701 21.677 4.17335 21.4185L5.39939 21.0904C5.78393 20.9876 6.19071 21.0479 6.54976 21.2198C7.5944 21.7199 8.76449 22 10 22Z" stroke="#1C274C" stroke-width="1.5"/>
+                                                    <path opacity="0.5" d="M18 14.5018C18.0665 14.4741 18.1324 14.4453 18.1977 14.4155C18.5598 14.2501 18.9661 14.1882 19.3506 14.2911L19.8267 14.4185C20.793 14.677 21.677 13.793 21.4185 12.8267L21.2911 12.3506C21.1882 11.9661 21.2501 11.5598 21.4155 11.1977C21.7908 10.376 22 9.46242 22 8.5C22 4.91015 19.0899 2 15.5 2C12.7977 2 10.4806 3.64899 9.5 5.9956" stroke="#1C274C" stroke-width="1.5"/>
+                                                    <path opacity="0.5" d="M6.51828 14H6.52728M10.009 14H10.018M13.5 14H13.509" stroke="#1C274C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </svg>
+                                                <span>2</span>
+                                            </a>
                                         </div>
                                         <div class="read-more">
                                             <a href="blog-details.html" class="btn btn-md pull-right">READ MORE</a>
@@ -539,7 +604,14 @@
                                         <div class="post-meta post-meta-list">
                                             <a href="#" class="author"> By Admin</a>
                                             <span class="separetor-meta">|</span>
-                                            <a href="#" class="post-comment"><i class="fa fa-comments-o"></i> 7</a>
+                                            <a href="#" class="post-comment">
+                                                <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                    <path d="M10 22C14.4183 22 18 18.4183 18 14C18 9.58172 14.4183 6 10 6C5.58172 6 2 9.58172 2 14C2 15.2355 2.28008 16.4056 2.7802 17.4502C2.95209 17.8093 3.01245 18.2161 2.90955 18.6006L2.58151 19.8267C2.32295 20.793 3.20701 21.677 4.17335 21.4185L5.39939 21.0904C5.78393 20.9876 6.19071 21.0479 6.54976 21.2198C7.5944 21.7199 8.76449 22 10 22Z" stroke="#1C274C" stroke-width="1.5"/>
+                                                    <path opacity="0.5" d="M18 14.5018C18.0665 14.4741 18.1324 14.4453 18.1977 14.4155C18.5598 14.2501 18.9661 14.1882 19.3506 14.2911L19.8267 14.4185C20.793 14.677 21.677 13.793 21.4185 12.8267L21.2911 12.3506C21.1882 11.9661 21.2501 11.5598 21.4155 11.1977C21.7908 10.376 22 9.46242 22 8.5C22 4.91015 19.0899 2 15.5 2C12.7977 2 10.4806 3.64899 9.5 5.9956" stroke="#1C274C" stroke-width="1.5"/>
+                                                    <path opacity="0.5" d="M6.51828 14H6.52728M10.009 14H10.018M13.5 14H13.509" stroke="#1C274C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                                </svg>
+                                                <span>7</span>
+                                            </a>
                                         </div>
                                         <div class="read-more">
                                             <a href="blog-details.html" class="btn btn-md pull-right">READ MORE</a>
@@ -657,6 +729,20 @@
                 </div>
             </div>
         </footer>
+        <div class="off-canvas-sidebar">
+            <div class="off-canvas-sidebar-wrapper">
+                <div class="topbar">
+                    Site brand
+                </div>
+                <nav class="menubar">
+                    responsive nav
+                </nav>
+                <div class="widgets">
+                    sidebar
+                </div>
+            </div>
+        </div>
+        <div class="off-canvas-overlay"></div>
         <div class="progress-wrap">
             <svg class="progress-circle svg-content" viewBox="-1 -1 102 102">
                 <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"/>
@@ -675,10 +761,14 @@
         <script src="assets/js/isotope.pkgd.min.js"></script>
         <script src="assets/js/jquery.magnific-popup.min.js"></script>
         <script src="assets/js/wow.min.js"></script>
-        <script src="assets/js/jquery.waypoints.min.js"></script>
         <script src="assets/js/typed.min.js"></script>
-        <script src="assets/js/jquery.counterup.min.js"></script>
+        <script src="assets/js/purecounter_vanilla.js"></script>
+
+        <!-- Custom Scripts -->
         <script src="assets/js/script.js"></script>
+<!--         <script src="assets/js/isotope-settings.js"></script>
+        <script src="assets/js/typed-settings.js"></script>
+        <script src="assets/js/purecounter-settings.js"></script> -->
 
     </body>
 </html>

@@ -1,266 +1,286 @@
-<!DOCTYPE html>
-<!--[if lt IE 7]>      <html lang="en" class="no-js lt-ie9 lt-ie8 lt-ie7"> <![endif]-->
-<!--[if IE 7]>         <html lang="en" class="no-js lt-ie9 lt-ie8"> <![endif]-->
-<!--[if IE 8]>         <html lang="en" class="no-js lt-ie9"> <![endif]-->
-<!--[if gt IE 8]><!--> <html lang="en" class="no-js"> <!--<![endif]-->
-
+<!doctype html>
+<html lang="en">
     <head>
         <meta charset="utf-8">
-        <meta http-equiv="X-UA-Compatible" content="IE=edge">
-        <title>Jason Portfolio Details</title>		
-        <meta name="description" content="Jason Personal Portfolio HTML Template">
-        <meta name="keywords" content="agency, corporate, freelancer, personal, portfolio">
-        <meta name="author" content="themeloop">
         <meta name="viewport" content="width=device-width, initial-scale=1">
+        <meta name="description" content="Jason Mulitpurpose Template">
+        <meta name="keywords" content="agency, corporate, freelancer, personal, portfolio">
+        <meta name="author" content="SMJUBER">
+        <title>Jason Portfolio Details</title>
+        <!-- Favicons -->
+        <link rel="shortcut icon" href="assets/images/favicon.ico" type="image/x-icon">
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <!-- <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"> -->
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;700;900&display=swap" rel="stylesheet">
+        <link href="assets/fonts/fontawesome/css/all.min.css" rel="stylesheet">
+        <!-- CSS -->
+        <link href="assets/css/swiper-bundle.min.css" rel="stylesheet">
+        <link href="assets/css/animate.min.css" rel="stylesheet">
+        <link href="assets/css/magnific-popup.css" rel="stylesheet">
+        <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+        <link href="assets/css/style.css" rel="stylesheet">
 
-<!-- ======= favicon ======= -->
-        
-        <link href="images/favicon.ico" rel="shortcut icon" type="image/x-icon"/>
-
-<!-- ======= fonts ======= -->
-
-        <!-- 'Lato' Google Fonts (Primary) -->
-        <link href="https://fonts.googleapis.com/css?family=Lato:100,300,400,700,900" rel="stylesheet">
-        <!-- 'Raleway' Google Fonts (Secondery) -->
-        <link href="https://fonts.googleapis.com/css?family=Raleway:100,300,700,900" rel="stylesheet">
-        <!-- 'FontAwesome' Icon -->
-        <link href="css/font-awesome.min.css" rel="stylesheet">
-
-<!-- ======= CSS ======= -->
-
-        <!-- Bootstrap CSS -->
-        <link href="css/bootstrap.min.css" rel="stylesheet">
-        <!-- Owl Carousel -->
-        <link rel="stylesheet" href="owlcarousel/assets/owl.carousel.min.css">
-        <link rel="stylesheet" href="owlcarousel/assets/owl.theme.default.min.css">
-        <!-- Animate CSS -->
-        <link href="css/animate.min.css" rel="stylesheet">
-        <!-- Magnifiq Popup CSS -->
-        <link href="css/magnific-popup.css" rel="stylesheet">
-        <!-- Custom Stylesheet -->
-        <link href="css/style.css" rel="stylesheet">
-
+        <style type="text/css">
+            
+        </style>
     </head>
-    <body data-spy="scroll" data-target=".navbar-fixed-top">
-
-<!-- ======= Header ======= -->
-
-    <!-- Preloader -->
-    <div id="preloader">
-        <div class="preloader-plane"></div>
-        <div class="loader-section section-left"></div>
-        <div class="loader-section section-right"></div>
-    </div>
-
-    <!-- Main Header -->
-    <header class="page-title-bar background parallax-background">
-        <div class="container">
-            <div class="row">
-                <div class="hero">
-                    <div class="page-title">
-                        <h1>Portfolio <span>Details</span></h1>
+    <body id="page" data-spy="scroll" data-target=".navbar-fixed-top" class="sticky-footer-reveal">
+        <!-- Preloader -->
+        <!-- <div id="preloader">
+            <div class="preloader-plane-wrapper">
+                <div class="preloader-plane"></div>
+            </div>
+            <div class="loader-section section-left"></div>
+            <div class="loader-section section-right"></div>
+        </div> -->
+        <!-- Main Header -->
+        <header id="page-header" class="page-header page-title-bar background parallax-background">
+            <div class="container">
+                <div class="row">
+                    <div class="hero">
+                        <div class="page-title">
+                            <h1>Portfolio <span>Details</span></h1>
+                        </div>
+                        <div class="page-bread-crumb">
+                            <span><a href="#">Home</a></span>
+                            <span>.</span>
+                            <span class="page-active">Portfolio Details</span>
+                        </div>
+                    </div>            
+                </div>
+            </div>
+        </header>        
+        <!-- Navigation Menu -->
+        <nav class="main-navbar animated-header">
+            <div class="container">
+                <div class="main-navbar-wrapper">
+                    <div class="navbar-brand">
+                        <h1 class="navbar-brand-wrapper">
+                            <a href="#body">Jason.</a>
+                        </h1>
                     </div>
-                    <div class="page-bread-crumb">
-                        <span><a href="#"><i class="fa fa-home"></i>Home</a></span>
-                        <span>.</span>
-                        <span class="page-active">Portfolio Details</span>
+                    <div class="navbar-wrapper">
+                        <ul id="nav" class="nav navbar-nav single-page-nav-menu">
+                            <li><a href="#page-header" class="single-page-nav-item">Home</a></li>
+                            <li><a href="#section-about" class="single-page-nav-item">About</a></li>
+                            <li><a href="#section-service" class="single-page-nav-item">Services</a></li>
+                            <li><a href="#section-portfolio" class="single-page-nav-item">Portfolio</a></li>
+                            <li><a href="#section-blog" class="single-page-nav-item">Blog</a></li>
+                            <li><a href="#section-contact" class="single-page-nav-item">Contact</a></li>
+                        </ul>
+                        <div id="sidebar-toggle" class="sidebar-toggle">
+                            <span class="menu-icon"></span>
+                        </div>
                     </div>
-                </div>            
+                </div>
+            </div>                
+        </nav>
+        <body id="page" data-spy="scroll" data-target=".navbar-fixed-top" class="sticky-footer-reveal">
+            <!-- Portfolio Details -->
+            <section id="portfolio-details" class="portfolio-details">
+                <div class="container">
+                    <div class="row">
+                        <div class="portfolio-gallery">
+                            <img src="assets/images/portfolio/6.jpg" class="portfolio img-responsive center-block" alt="Pepar Bag">
+                        </div>
+                        <div class="portfolio-details-wrapper">
+                            <div class="col-lg-8 col-md-8 col-sm-6 col-xs-12">
+                                <div class="portfolio-description center-block" style="">
+                                    <h3>Paper Bag Design</h3>
+                                    <p>Nulla quis lorem ut libero malesuada feugiat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec velit neque. Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Donec rutrum congue leo eget malesuada. Accumsan id imperdiet et, porttitor at sem. Cras ultricies ligula sed magna dictum porta.</p>
+                                    <p>Donec sollicitudin molestie malesuada. Nulla quis lorem ut libero malesuada feugiat. Cras ultricies ligula sed magna dictum porta. Vivamus magna justo, lacinia eget consectetur sed, convallis at tellus.</p>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12">
+                                <div class="portfolio-info" style="">
+                                    <ul class="media">
+                                        <li class="media-left">
+                                            <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <circle cx="12" cy="6" r="4" stroke="#1C274C" stroke-width="1.5"/>
+                                                <path opacity="0.5" d="M20 17.5C20 19.9853 20 22 12 22C4 22 4 19.9853 4 17.5C4 15.0147 7.58172 13 12 13C16.4183 13 20 15.0147 20 17.5Z" stroke="#1C274C" stroke-width="1.5"/>
+                                            </svg>
+                                        </li>
+                                        <li class="media-body wow fadeInLeft">Themeloop</li>
+                                    </ul>
+                                    <ul class="media">
+                                        <li class="media-left">
+                                            <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M2 12C2 8.22876 2 6.34315 3.17157 5.17157C4.34315 4 6.22876 4 10 4H14C17.7712 4 19.6569 4 20.8284 5.17157C22 6.34315 22 8.22876 22 12V14C22 17.7712 22 19.6569 20.8284 20.8284C19.6569 22 17.7712 22 14 22H10C6.22876 22 4.34315 22 3.17157 20.8284C2 19.6569 2 17.7712 2 14V12Z" stroke="#1C274C" stroke-width="1.5"/>
+                                                <path opacity="0.5" d="M7 4V2.5" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                                <path opacity="0.5" d="M17 4V2.5" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                                <path opacity="0.5" d="M2.5 9H21.5" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                                <path d="M18 17C18 17.5523 17.5523 18 17 18C16.4477 18 16 17.5523 16 17C16 16.4477 16.4477 16 17 16C17.5523 16 18 16.4477 18 17Z" fill="#1C274C"/>
+                                                <path d="M18 13C18 13.5523 17.5523 14 17 14C16.4477 14 16 13.5523 16 13C16 12.4477 16.4477 12 17 12C17.5523 12 18 12.4477 18 13Z" fill="#1C274C"/>
+                                                <path d="M13 17C13 17.5523 12.5523 18 12 18C11.4477 18 11 17.5523 11 17C11 16.4477 11.4477 16 12 16C12.5523 16 13 16.4477 13 17Z" fill="#1C274C"/>
+                                                <path d="M13 13C13 13.5523 12.5523 14 12 14C11.4477 14 11 13.5523 11 13C11 12.4477 11.4477 12 12 12C12.5523 12 13 12.4477 13 13Z" fill="#1C274C"/>
+                                                <path d="M8 17C8 17.5523 7.55228 18 7 18C6.44772 18 6 17.5523 6 17C6 16.4477 6.44772 16 7 16C7.55228 16 8 16.4477 8 17Z" fill="#1C274C"/>
+                                                <path d="M8 13C8 13.5523 7.55228 14 7 14C6.44772 14 6 13.5523 6 13C6 12.4477 6.44772 12 7 12C7.55228 12 8 12.4477 8 13Z" fill="#1C274C"/>
+                                            </svg>
+                                        </li>
+                                        <li class="media-body wow fadeInLeft"><time datetime="P365D">25 December, 2016</time></li>
+                                    </ul>
+                                    <ul class="media">
+                                        <li class="media-left">
+                                            <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M15.5777 3.38197L17.5777 4.43152C19.7294 5.56066 20.8052 6.12523 21.4026 7.13974C22 8.15425 22 9.41667 22 11.9415V12.0585C22 14.5833 22 15.8458 21.4026 16.8603C20.8052 17.8748 19.7294 18.4393 17.5777 19.5685L15.5777 20.618C13.8221 21.5393 12.9443 22 12 22C11.0557 22 10.1779 21.5393 8.42229 20.618L6.42229 19.5685C4.27063 18.4393 3.19479 17.8748 2.5974 16.8603C2 15.8458 2 14.5833 2 12.0585V11.9415C2 9.41667 2 8.15425 2.5974 7.13974C3.19479 6.12523 4.27063 5.56066 6.42229 4.43152L8.42229 3.38197C10.1779 2.46066 11.0557 2 12 2C12.9443 2 13.8221 2.46066 15.5777 3.38197Z" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                                <path opacity="0.5" d="M21 7.5L12 12M12 12L3 7.5M12 12V21.5" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                            </svg>
+                                        </li>
+                                        <li class="media-body wow fadeInLeft">
+                                        <a href="#">Web Design.</a>
+                                        <a href="#">Web Development.</a>
+                                        <a href="#">HTML.</a>
+                                        <a href="#">CSS.</a>
+                                        <a href="#">Jquery.</a>
+                                        <a href="#">Php.</a>
+                                        <a href="#">Photoshop.</a>
+                                        </li>    
+                                    </ul>
+                                    <ul class="media">
+                                        <li class="media-left">
+                                            <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M14 12C14 15.3137 11.3137 18 8 18C4.68629 18 2 15.3137 2 12C2 8.68629 4.68629 6 8 6" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                                <path opacity="0.5" d="M10 12C10 8.68629 12.6863 6 16 6C19.3137 6 22 8.68629 22 12C22 15.3137 19.3137 18 16 18" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                            </svg>
+                                        </li>
+                                        <li class="media-body wow fadeInLeft"><a href="#" target="_blank">Themeforest.net</a></li>    
+                                    </ul>
+                                    <div class="social-widget-portfolio media">
+                                        <div class="media-left">
+                                            <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                                <path d="M9 11.5C9 12.8807 7.88071 14 6.5 14C5.11929 14 4 12.8807 4 11.5C4 10.1193 5.11929 9 6.5 9C7.88071 9 9 10.1193 9 11.5Z" stroke="#1C274C" stroke-width="1.5"/>
+                                                <path opacity="0.5" d="M14.3206 16.8017L9 13.29" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                                <path opacity="0.5" d="M14.4207 6.83984L9.1001 10.3515" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                                <path d="M19 18.5C19 19.8807 17.8807 21 16.5 21C15.1193 21 14 19.8807 14 18.5C14 17.1193 15.1193 16 16.5 16C17.8807 16 19 17.1193 19 18.5Z" stroke="#1C274C" stroke-width="1.5"/>
+                                                <path d="M19 5.5C19 6.88071 17.8807 8 16.5 8C15.1193 8 14 6.88071 14 5.5C14 4.11929 15.1193 3 16.5 3C17.8807 3 19 4.11929 19 5.5Z" stroke="#1C274C" stroke-width="1.5"/>
+                                            </svg>
+                                        </div>
+                                        <div class="media-body">
+                                            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                                            <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+                                            <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
+                                            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Portfolio Details -->
+            <section class="related-portfolio-carousel">
+                <div class="container">
+                    <div class="related-post-carousel-wrapper">
+                        <h3>Related Post</h3>
+                        <div id="carousel-portfolio" class="owl-carousel owl-theme">
+                            <div class="item">
+                                <div class="portfolio-single-content">
+                                    <a href="#">
+                                    <img src="assets/images/portfolio/2.jpg" class="img-responsive" alt="Book Cover">
+                                    <div class="text-center portfolio-hover-title">
+                                        <h3><span>Book</span> Cover</h3>
+                                    </div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="item">
+                                <div class="portfolio-single-content">
+                                    <a href="#"><img src="assets/images/portfolio/3.jpg" class="img-responsive" alt="Poster Mockup">
+                                    <div class="text-center portfolio-hover-title">
+                                        <h3><span>Poster</span> Mockup</h3>
+                                    </div></a>
+                                </div>
+                            </div>
+                            <div class="item">
+                                <div class="portfolio-single-content">
+                                    <a href="#"><img src="assets/images/portfolio/4.jpg" class="img-responsive" alt="Visiting Card">
+                                    <div class="text-center portfolio-hover-title">
+                                        <h3><span>Visiting</span> Card</h3>
+                                    </div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="item">
+                                <div class="portfolio-single-content">
+                                    <a href="#"><img src="assets/images/portfolio/5.jpg" class="img-responsive" alt="Vactor Graphics">
+                                    <div class="text-center portfolio-hover-title">
+                                        <h3><span>Vector</span> Graphics</h3>
+                                    </div>
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="item">
+                                <div class="portfolio-single-content">
+                                    <a href="#"><img src="assets/images/portfolio/1.jpg" class="img-responsive" alt="2017">
+                                    <div class="text-center portfolio-hover-title">
+                                        <h3><i class="fa fa-play"></i></h3>
+                                    </div>
+                                    </a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Footer -->
+        <footer id="page-footer" class="page-footer">
+            <div class="container">
+                <div class="row">
+                    <div class="col-12">
+                        <div class="widget">
+                            <ul class="widget-wrapper social-widget social-widget-footer">
+                                <li class="wow zoomIn" data-wow-delay="0.7s"><a href=""><i class="fa-brands fa-x-twitter"></i></a></li>
+                                <li class="wow zoomIn" data-wow-delay="0.9s"><a href=""><i class="fa-brands fa-instagram"></i></a></li>
+                                <li class="wow zoomIn" data-wow-delay="1s"><a href=""><i class="fa-brands fa-linkedin-in"></i></a></li>
+                            </ul>
+                        </div>
+                        <div class="copyright wow fadeIn" data-wow-delay="1.2s">
+                            <span>© Jason 2024. All Rights Reserved</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <div class="off-canvas-sidebar">
+            <div class="off-canvas-sidebar-wrapper">
+                <div class="topbar">
+                    Site brand
+                </div>
+                <nav class="menubar">
+                    responsive nav
+                </nav>
+                <div class="widgets">
+                    sidebar
+                </div>
             </div>
         </div>
-    </header>
+        <div class="off-canvas-overlay"></div>
+        <div class="progress-wrap">
+            <svg class="progress-circle svg-content" viewBox="-1 -1 102 102">
+                <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"/>
+            </svg>
+            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 15L10 9.84985C10.2563 9.57616 10.566 9.35814 10.9101 9.20898C11.2541 9.05983 11.625 8.98291 12 8.98291C12.375 8.98291 12.7459 9.05983 13.0899 9.20898C13.434 9.35814 13.7437 9.57616 14 9.84985L19 15" stroke="#fff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+        </div>
 
-    <!-- Navigation Menu -->
-    <div id="navigation" class="navbar-inverse navbar-fixed-top animated-header">
-        <div class="container">
-            <div class="navbar-header">
-                <!-- Navbar Menu Icon -->
-               <div class="navbar-toggle" data-toggle="collapse" data-target=".navbar-collapse">
-                    <span class="burg"></span>
-               </div>
-                <!-- Brand Name -->                   
-                <h1 class="navbar-brand">
-                    <a href="#body">Jason.</a>
-                </h1>
-            </div>
-            <!-- Header Nav Menu -->
-            <nav class="collapse navbar-collapse navbar-scrollspy navbar-right">
-                <ul id="nav" class="nav navbar-nav">
-                    <li><a href="gradient.html#main-header" class="fast-scroll">Home</a></li>
-                    <li><a href="gradient.html#page-about" class="fast-scroll">About</a></li>
-                    <li><a href="gradient.html#page-service" class="fast-scroll">Services</a></li>
-                    <li><a href="gradient.html#page-portfolio" class="fast-scroll">Portfolio</a></li>
-                    <li><a href="gradient.html#page-blog" class="fast-scroll">Blog</a></li>
-                    <li><a href="gradient.html#page-contact" class="fast-scroll">Contact</a></li>
-                </ul>
-            </nav>                
-        </div> <!-- container -->
-    </div> <!-- Navigation -->
+        <!----- Body Scripts ----->
+        
+        <script src="assets/js/jquery-3.7.1.min.js"></script>
+        <!-- <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script> -->
+        <script src="assets/js/swiper-bundle.min.js"></script>
+        <script src="assets/js/bootstrap.bundle.min.js"></script>
+        <script src="assets/js/isotope.pkgd.min.js"></script>
+        <script src="assets/js/jquery.magnific-popup.min.js"></script>
+        <script src="assets/js/wow.min.js"></script>
+        <script src="assets/js/typed.min.js"></script>
+        <script src="assets/js/purecounter_vanilla.js"></script>
+        <script src="assets/js/script.js"></script>
 
-<!-- ======= Porfolio Details ======= -->
-
-    <div id="portfolio-details">
-        <div class="container">
-            <div class="row">
-                <div>
-                    <img src="images/portfolio/6.jpg" class="portfolio img-responsive center-block" alt="Pepar Bag">
-                </div>
-                <div class="folio-details">
-                
-                <!-- Portfolio Description -->
-
-                    <div class="col-lg-8 col-md-8 col-sm-6 col-xs-12">
-                        <div class="project-details center-block" style="">
-                            <h3>Paper Bag Design</h3>
-                            <p>Nulla quis lorem ut libero malesuada feugiat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec velit neque. Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Donec rutrum congue leo eget malesuada. Accumsan id imperdiet et, porttitor at sem. Cras ultricies ligula sed magna dictum porta.</p>
-                            <p>Donec sollicitudin molestie malesuada. Nulla quis lorem ut libero malesuada feugiat. Cras ultricies ligula sed magna dictum porta. Vivamus magna justo, lacinia eget consectetur sed, convallis at tellus.</p>
-                        </div>
-                    </div>
-
-                <!-- Portfolio Info -->
-
-                    <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12">
-                        <div class="project-info" style="">
-                                <ul class="media">
-                                    <li class="media-left"><i class="fa fa-user"></i></li>
-                                    <li class="media-body wow fadeInLeft">Themeloop</li>
-                                </ul>
-                                <ul class="media">
-                                    <li class="media-left"><i class="fa fa-calendar"></i></li>
-                                    <li class="media-body wow fadeInLeft"><time datetime="P365D">25 December, 2016</time></li>
-                                </ul>
-                                <ul class="media">
-                                    <li class="media-left"><i class="fa fa-align-left"></i></li>
-                                    <li class="media-body wow fadeInLeft">
-                                    <a href="#">Web Design.</a>
-                                    <a href="#">Web Development.</a>
-                                    <a href="#">HTML.</a>
-                                    <a href="#">CSS.</a>
-                                    <a href="#">Jquery.</a>
-                                    <a href="#">Php.</a>
-                                    <a href="#">Photoshop.</a>
-                                    </li>    
-                                </ul>
-                                <ul class="media">
-                                    <li class="media-left"><i class="fa fa-chain"></i></li>
-                                    <li class="media-body wow fadeInLeft"><a href="#" target="_blank">Themeforest.net</a></li>    
-                                </ul>
-                                <div class="social-widget-portfolio media">
-                                    <div class="media-left">
-                                        <i class="fa fa-share-alt"></i>
-                                    </div>
-                                    <div class="media-body">
-                                        <a href="#"><i class="fa fa-facebook"></i></a>
-                                        <a href="#"><i class="fa fa-twitter"></i></a>
-                                        <a href="#"><i class="fa fa-linkedin"></i></a>
-                                        <a href="#"><i class="fa fa-google-plus"></i></a>
-                                        <a href="#"><i class="fa fa-pinterest"></i></a>
-                                    </div>
-                                </div>
-                        </div>
-                    </div>
-                </div>
-                <div class="clearfix"></div>
-
-                <!-- Portfolio Related Post -->
-
-                <div class="related-post-carousel">
-                    <h3>Related Post</h3>
-                    <div id="carousel-portfolio" class="owl-carousel owl-theme">
-                        <div class="item">
-                            <div class="portfolio-single-content">
-                                <a href="#">
-                                <img src="images/portfolio/2.jpg" class="img-responsive" alt="Book Cover">
-                                <div class="text-center portfolio-hover-title">
-                                    <h3><span>Book</span> Cover</h3>
-                                </div>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="item">
-                            <div class="portfolio-single-content">
-                                <a href="#"><img src="images/portfolio/3.jpg" class="img-responsive" alt="Poster Mockup">
-                                <div class="text-center portfolio-hover-title">
-                                    <h3><span>Poster</span> Mockup</h3>
-                                </div></a>
-                            </div>
-                        </div>
-                        <div class="item">
-                            <div class="portfolio-single-content">
-                                <a href="#"><img src="images/portfolio/4.jpg" class="img-responsive" alt="Visiting Card">
-                                <div class="text-center portfolio-hover-title">
-                                    <h3><span>Visiting</span> Card</h3>
-                                </div>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="item">
-                            <div class="portfolio-single-content">
-                                <a href="#"><img src="images/portfolio/5.jpg" class="img-responsive" alt="Vactor Graphics">
-                                <div class="text-center portfolio-hover-title">
-                                    <h3><span>Vector</span> Graphics</h3>
-                                </div>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="item">
-                            <div class="portfolio-single-content">
-                                <a href="#"><img src="images/portfolio/1.jpg" class="img-responsive" alt="2017">
-                                <div class="text-center portfolio-hover-title">
-                                    <h3><i class="fa fa-play"></i></h3>
-                                </div>
-                                </a>
-                            </div>
-                        </div>
-                    </div>
-                </div> 
-            </div> <!-- row -->
-        </div> <!-- container -->
-    </div> <!-- Portfolio Details -->
-
-<!-- ======= Footer ======= -->
-    
-    <footer id="page-footer">
-        <div class="container">
-            <div class="row">
-                <div class="footer-inner clearfix">
-                    <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
-                        <ul class="social-widget-footer list-inline">
-                            <li class="wow zoomIn" data-wow-delay="0.6s"><a href=""><i class="fa fa-facebook"></i></a></li>
-                            <li class="wow zoomIn" data-wow-delay="0.7s"><a href=""><i class="fa fa-twitter"></i></a></li>
-                            <li class="wow zoomIn" data-wow-delay="0.8s"><a href=""><i class="fa fa-youtube-play"></i></a></li>
-                            <li class="wow zoomIn" data-wow-delay="0.9s"><a href=""><i class="fa fa-instagram"></i></a></li>
-                            <li class="wow zoomIn" data-wow-delay="1s"><a href=""><i class="fa fa-linkedin"></i></a></li>
-                        </ul>
-                    </div>
-                    <div class="col-lg-6 col-md-6 col-sm-6 col-xs-12">
-                        <div class="copyright wow fadeIn" data-wow-delay="1.2s">
-                            <span><i class="fa fa-copyright"></i> Jason 2016-2017. by Themeloop</span>
-                        </div>
-                    </div>
-                </div>
-            </div> <!-- row -->
-        </div> <!-- container -->
-    </footer> <!-- footer -->
-
-    <!-- Scroll To Top -->
-
-    <div class="scroll-top">
-        <a href="#" title="top"><i class="fa fa-chevron-up"></i></a>
-    </div>
-
-<!-- ======= Body Scripts ======= -->
-    
-    <!-- Jquery Library -->
-    <!-- <script src="js/jquery-1.12.4.min.js"></script> -->
-    <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
-    <!-- Common Jquery Plugin Package -->
-    <script src="js/plugin-pack.js"></script>
-    <!-- Owl Carousel -->
-    <script src="owlcarousel/owl.carousel.min.js"></script>
-    
-    <!-- Custom Js -->
-    <script src="js/script.js"></script>
-    
     </body>
 </html>

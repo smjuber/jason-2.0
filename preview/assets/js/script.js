@@ -11,7 +11,7 @@
 *
 */
 
-/* Custom Js */
+/* Custom Js - All Pages */
 
 jQuery(function($) { 'use strict';
 
@@ -28,9 +28,9 @@ jQuery(function($) { 'use strict';
         // Isotope SetUp
 
         $('.portfolio-menu li').on('click', function(){
-                $('.portfolio-menu li').removeClass('active-port');
-                $(this).addClass('active-port');
-            });
+            $('.portfolio-menu li').removeClass('active-port');
+            $(this).addClass('active-port');
+        });
 
         var $container = $('#portfolio');
         $container.isotope({
@@ -77,16 +77,31 @@ jQuery(function($) { 'use strict';
         });
 
 
-        // Bootstrap Hambarger
+        // Off Canvas Sidebar
 
-        $('.navbar-toggle').on('click', function(){
-            $('.burg').toggleClass('activeBurg');
-        }) 
+        jasonOffCanvasSidebar();
 
+        function jasonOffCanvasSidebar() {
+            $('#sidebar-toggle').on('click', function(event) {
+                event.preventDefault();
+                $('.off-canvas-sidebar').addClass('open');
+                $('.off-canvas-overlay').addClass('on');
+                $('.page-header, .main-navbar, .main-content, .page-footer').addClass('background-blur-mode');
+                $('body').addClass('off-canvas-unscroll');
+            });
+            $('.off-canvas-sidebar-close, .off-canvas-overlay').on('click keydown', function(event) {
+                if (event.keyCode == 27 || event.target.className == 'close' || event.target == this ) {
+                    $('.page-header, .main-navbar, .main-content, .page-footer').removeClass('background-blur-overlay');
+                    $('.off-canvas-overlay').removeClass('on');
+                    $('.off-canvas-sidebar').removeClass('open');
+                    $('body').removeClass('off-canvas-unscroll');
+                }
+            });
+        }
 
         // Back To Top
 
-         $(window).on('scroll', function(){
+        $(window).on('scroll', function(){
             if ($(this).scrollTop() > 100) {
                 $('.scroll-top').slideDown();
             } else {
@@ -128,29 +143,27 @@ jQuery(function($) { 'use strict';
         new WOW( {mobile: false} ).init(); 
 
 
-        // Counter Up
+        // PureCounter
 
-        $('.countup').counterUp({
-            delay: 10,
-            time: 3000
-        }); 
+        new PureCounter({
+            selector: '.purecounter'
+        });
 
 
         // Magnific Popup
 
-        $('.magni').magnificPopup({
+        $('.profile-slider-gallery-popup').magnificPopup({
             type:'image',
-            gallery:{enabled:true},
-            zoom:{enabled: true, duration: 350},
-            image: {
-            verticalFit: true,
-            titleSrc: function(item) {
-              return item.el.attr('title') + '<a class="image-source-link" href="'+item.el.attr('data-source')+'">Details</a>';
-            }
-          }
+            gallery:{enabled:true}
         });
 
-        $('.my-profile-video, .vid-frame, .map-popup').magnificPopup({
+        $('.profile-masonry-gallery-popup, .portfolio-gallery-popup').magnificPopup({
+            type:'image',
+            gallery:{enabled:true},
+            zoom:{enabled: true, duration: 350}
+        });
+
+        $('.video-popup, .map-popup').magnificPopup({
             type: 'iframe',
             disableOn: 700,
             mainClass: 'mfp-fade',
@@ -277,10 +290,10 @@ jQuery(function($) { 'use strict';
 
 
 
-    });
+    // });
 
 
-    $(document).ready(function() {
+    // $(document).ready(function() {
         
          //// Owl Carousel \\\\ 
 
