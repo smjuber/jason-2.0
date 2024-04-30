@@ -84,7 +84,7 @@ _________________________________
 10. Contact
 
     10.1  Contact Info
-    10.2  Contact Form
+    10.2  Contact & Comment Form
     10.3  Google Map
 
 11. 404
@@ -325,6 +325,13 @@ img::-moz-selection {
 
 
 /******   Bootstrap   ******/
+
+
+/* Extra Clasess */
+
+.vh-50 {
+  height: 50vh;
+}
 
 /* Popover */
 
@@ -590,7 +597,7 @@ mark, .mark {
 .menu-icon {
   display: block;
   height: 2px;
-  width: 14px;
+  width: 13px;
   background: #000;
   position: relative;
   -moz-transition: 0.2s;
@@ -603,7 +610,7 @@ mark, .mark {
   content: '';
   position: absolute;
   top: -4px;
-  width: 12px;
+  width: 13px;
   height: 2px;
   background: #000;
   -moz-transition: 0.2s;
@@ -616,7 +623,7 @@ mark, .mark {
   content: '';
   position: absolute;
   top: 4px;
-  width: 17px;
+  width: 13px;
   height: 2px;
   background: #000;
   -moz-transition: 0.2s;
@@ -665,7 +672,7 @@ mark, .mark {
 
 /*** Swiper JS ***/
 
-.profile-slider-gallery .swiper-scrollbar-drag {
+.profile-gallery-slider .swiper-scrollbar-drag {
   background-color: rgba(255, 255, 255, 1);
 }
 
@@ -981,6 +988,38 @@ canvas {
   background-color: #000000;
 }
 
+/* Home Slider Background */
+
+.slider-background {
+  position: relative;
+}
+
+.slider-background .header-content {
+  z-index: 2;
+}
+
+.slider-background .header-slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  overflow: hidden;
+  height: 100vh;
+}
+
+.slider-background:after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  background-color: rgba(0, 0, 0, 0.5);
+  background-size: 1000% 1000%;
+}
+
 /* Social Widget Header */
 
 .header-content .widget {
@@ -1062,24 +1101,17 @@ canvas {
 /******   Hero Page   ******/
 
 
-.page-title-bar {
-  text-transform: uppercase;
-}
-
 .hero {
-  float: right;
-  margin: 200px 15px 0;
-  padding: 20px;
-  background-color: rgba(0,0,0,0.5);
-  display: inline-block;
+  display: block;
 }
 
 .page-title {
-  text-align: center;
+  text-align: right;
   margin-bottom: 10px;
 }
 
 .page-title h1 {
+  text-transform: uppercase;
   font-size: 26px;
   letter-spacing: 2px;
   font-weight: 300;
@@ -1133,34 +1165,41 @@ canvas {
 /******   Profile Gallery   ******/
 
 
-.profile-slider-gallery {
+.profile-gallery-slider {
   
 }
 
-.profile-masonry-gallery {
+.profile-gallery-masonry {
 
 }
 
-.profile-masonry-gallery-wrapper {
+.profile-gallery-masonry-wrapper {
   min-width: 420px;
   margin: 0;
   columns: 2;
   column-gap: 20px;
 }
 
-.profile-masonry-gallery-item {
+.profile-gallery-masonry-item {
   width: 100%;
   margin-bottom: 20px;
   break-inside: avoid;
   position: relative;
 }
 
-.profile-masonry-gallery-item .image-file {
+.profile-gallery-masonry-item .image-file {
 
 }
 
-.profile-slider-gallery img,
-.profile-masonry-gallery img {
+.profile-gallery-slider-popup,
+.profile-gallery-masonry-popup,
+.video-popup {
+  position: relative;
+}
+
+.profile-gallery-slider img,
+.profile-gallery-masonry img,
+.video-popup img {
   width: 100%;
   position: relative;
   top: 0;
@@ -1168,8 +1207,8 @@ canvas {
   z-index: 5;
 }
 
-/*.profile-slider-gallery .icon-overlay,
-.profile-masonry-gallery .icon-overlay {
+/*.profile-gallery-slider .icon-overlay,
+.profile-gallery-masonry .icon-overlay {
   position: relative;
   top: 0;
   left: 0;
@@ -1199,7 +1238,7 @@ canvas {
   transition: all linear 0.3s;
 }
 
-.profile-masonry-gallery .icon-overlay svg {
+.profile-gallery-masonry .icon-overlay svg {
   max-width: 30px;
 }
 
@@ -1208,8 +1247,9 @@ canvas {
   stroke: #fff;
 }
 
-.profile-slider-gallery a:hover .icon-overlay,
-.profile-masonry-gallery a:hover .icon-overlay {
+.profile-gallery-slider a:hover .icon-overlay,
+.profile-gallery-masonry a:hover .icon-overlay,
+.video-popup:hover icon-overlay {
   opacity: 1;
 }
 
@@ -1217,7 +1257,7 @@ canvas {
   max-width: 80px;
 }
 
-.profile-masonry-gallery .icon-overlay svg:hover {
+.profile-gallery-masonry .icon-overlay svg:hover {
   max-width: 40px;
 }
 
@@ -1459,6 +1499,24 @@ canvas {
 
 /******   Portfolio Content   ******/
 
+.portfolio-gallery-popup,
+.video-popup {
+  position: relative;
+  display: block;
+}
+
+.portfolio-gallery-popup img {
+  width: 100%;
+  position: relative;
+  top: 0;
+  left: 0;
+  z-index: 5;
+}
+
+.portfolio-gallery-popup:hover .icon-overlay,
+.video-popup:hover .icon-overlay {
+  opacity: 1;
+}
 
 .portfolio-single-content {
   position: relative;
@@ -1488,33 +1546,29 @@ canvas {
   overflow: hidden;
 }
 
-.portfolio-hover-title {
-  position: absolute;
-  top: 0; 
-  left: 0; 
-  overflow: hidden; 
-  width: 100%; 
-  height: 100%; 
-  z-index: 100;
-  background-color: rgba(0,0,0,0.5);
-  opacity: 0;
-  -webkit-transition: all 0.8s ease-in-out;
+.portfolio-short-details{
+/*  position: absolute;*/
+/*  top: 0; */
+/*  left: 0; */
+/*  overflow: hidden; */
+/*  width: 100%; */
+/*  height: 100%; */
+/*  z-index: 100;*/
+/*  background-color: rgba(0,0,0,0.5);*/
+/*  opacity: 0;*/
+/*  -webkit-transition: all 0.8s ease-in-out;
   -moz-transition: all 0.8s ease-in-out;
   -o-transition: all 0.8s ease-in-out;
   -ms-transition: all 0.8s ease-in-out;
-  transition: all 0.8s ease-in-out; 
+  transition: all 0.8s ease-in-out; */
 }
 
-.portfolio-hover-title h3 {
-  top: 45%;
-  left: 0;
-  opacity: 1;
-  text-transform: uppercase;
-  position: relative;
-  text-align: center;
-  font-size: 25px;
-  color: #ffffff;
-  font-weight: 900;
+.portfolio-short-details h3 {
+  font-size: 18px;
+  color: #000;
+  font-weight: 500;
+  text-align: left;
+  margin: 15px 0 2px;
  -webkit-transition: all 0.2s ease-in-out;
  -moz-transition: all 0.2s ease-in-out;
  -o-transition: all 0.2s ease-in-out;
@@ -1522,23 +1576,19 @@ canvas {
  transition: all 0.2s ease-in-out;
 }
 
-.portfolio-hover-title h3 span {
-  font-weight: 400;
+.portfolio-short-details span {
+  font-size: 13px;
+  color: #777;
 }
 
-.portfolio-hover-title h3 svg cicle,
-.portfolio-hover-title h3 svg path {
-  stroke: #fff;
-}
-
-.portfolio-hover-title h3 svg {
-  max-width: 22px;
+.portfolio-short-details h3 svg {
+  max-width: 14px;
   margin-bottom: 5px;
   height: auto;
   transition: all linear 0.3s;
 }
 
-.portfolio-single-content a:hover .portfolio-hover-title {
+.portfolio-single-content a:hover .portfolio-short-details{
   cursor: pointer;
   opacity: 0.9;
 }
@@ -1567,10 +1617,6 @@ canvas {
 
 .portfolio-details {
   padding: 100px 0 0;
-}
-
-.portfolio-details img{
-  width: 500px;
 }
 
 .portfolio-description .related-portfolio-carousel {
@@ -1687,37 +1733,37 @@ canvas {
   padding: 60px 0;
 }
 
-#testimonial-carousel blockquote img {
+.testimonial-carousel blockquote img {
   display: inline-block;
   width: 80px;
   height: auto;
 }
 
-#testimonial-carousel {
+.testimonial-carousel {
   padding: 0;
 }
 
-#testimonial-carousel blockquote {
+.testimonial-carousel blockquote {
   font-size: 14px;
   border-left: none;
 }
 
-#testimonial-carousel p {
+.testimonial-carousel p {
   margin-top: 35px;
   text-align: center;
   font-style: italic;
 }
 
-#testimonial-carousel footer {
+.testimonial-carousel footer {
   margin-bottom: 15px;
 }
 
-#testimonial-carousel footer a {
+.testimonial-carousel footer a {
   color: #232323; 
   font-weight: 700;
 }
 
-#testimonial-carousel footer a:hover {
+.testimonial-carousel footer a:hover {
   color: #d7d7d7;
 }
 
@@ -1839,7 +1885,7 @@ canvas {
   border-left: 10px solid #f9f9f9;
 }
 
-/* Tag Cloude */
+/* Tag Cloud */
 
 .post-widgets {
   margin-top: 40px;
@@ -2013,11 +2059,11 @@ font-style: normal;
   border: none;
 }
 
-#comments-form {
+.comment-form {
   margin: 60px 0 50px;
 }
 
-#comments-form form {
+.comment-form form {
   margin-top: 35px;
 }
 
@@ -2052,15 +2098,15 @@ font-style: normal;
 
 /*  Blog Post Carousel */
 
-.post-carousel-blog {
+.post-carousel {
 
 }
 
-#post-carousel-blog .item h5 {
+.post-carousel .item h5 {
   margin: 15px 0 5px;
 }
 
-#post-carousel-blog .item h5 a {
+.post-carousel .item h5 a {
   font-weight: 600;
   color: #232323;
 }
@@ -2134,7 +2180,7 @@ font-style: normal;
 }
 
 
-/******   Contact Form   ******/
+/******   Contact & Comment Form   ******/
 
 .contact-form {
 
@@ -2144,8 +2190,27 @@ font-style: normal;
   margin: 80px 15px 50px;
 }
 
-.form-control {
-  font-size: 13px;
+.contact-form-wrapper .form-group,
+.comment-form-wrapper .form-group {
+  position: relative;
+}
+
+.contact-form-wrapper .form-group label,
+.comment-form-wrapper .form-group label {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transition: 0.2s all;
+  font-size: 16px;
+  color: #cccccc;
+}
+
+.contact-form-wrapper input,
+.contact-form-wrapper textarea,
+.comment-form-wrapper input,
+.comment-form-wrapper textarea {
+  padding: 5px 12px 5px 0;
+  font-size: 16px;
   font-weight: 400;
   letter-spacing: 2px;
   word-spacing: 1px;
@@ -2159,19 +2224,52 @@ font-style: normal;
   background-color: transparent;
 }
 
-.form-control:focus {
+.contact-form-wrapper input,
+.comment-form-wrapper input {
+  line-height: 18px;
+}
+
+.contact-form-wrapper .focus-highlight,
+.comment-form-wrapper .focus-highlight {
+  content: "";
+  width: 0;
+  height: 1px;
+  background: #000;
+  position: absolute;
+  display: block;
+  bottom: 0;
+  transition: width 0.4s ease;
+}
+
+.contact-form-wrapper .form-control:focus,
+.comment-form-wrapper .form-control:focus {
   border-radius: 0;
   box-shadow: none;
-  border-color: #000000;
   color: #000000; 
 }
 
-textarea.form-control {
-  line-height: 24px;
+.contact-form-wrapper .form-control:focus ~ .focus-highlight, 
+.contact-form-wrapper .hasValue ~ .focus-highlight,
+.comment-form-wrapper .form-control:focus ~ .focus-highlight, 
+.comment-form-wrapper .hasValue ~ .focus-highlight {
+  width: 100%;
 }
 
-.contact-form-wrapper button {
+.contact-form-wrapper .form-control:focus~label,
+.contact-form-wrapper .hasValue~label,
+.comment-form-wrapper .form-control:focus~label,
+.comment-form-wrapper .hasValue~label {
+  font-size: 11px;
+  top: -12px;
+}
+
+.contact-form-wrapper button,
+.comment-form-wrapper button {
+  max-width: 100px;
+  padding: 10px 15px;
   margin-top: 20px;
+  color: #fff;
+  background-color: #000;
 }
 
 
@@ -2227,7 +2325,7 @@ textarea.form-control {
 
 .error-page-back-button:hover {
   color: #fff;
-  box-shadow: 0px 0px 20px 1px #ededed;
+  box-shadow: 0px 0px 20px 1px rgba(0, 0, 0, 0.11);
 }
 
 .error-page-back-button svg {

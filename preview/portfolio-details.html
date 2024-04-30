@@ -16,7 +16,8 @@
         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;700;900&display=swap" rel="stylesheet">
         <link href="assets/fonts/fontawesome/css/all.min.css" rel="stylesheet">
         <!-- CSS -->
-        <link href="assets/css/swiper-bundle.min.css" rel="stylesheet">
+        <link href="assets/slick/slick.css" rel="stylesheet">
+        <link href="assets/slick/slick-theme.css" rel="stylesheet">
         <link href="assets/css/animate.min.css" rel="stylesheet">
         <link href="assets/css/magnific-popup.css" rel="stylesheet">
         <link href="assets/css/bootstrap.min.css" rel="stylesheet">
@@ -36,10 +37,10 @@
             <div class="loader-section section-right"></div>
         </div> -->
         <!-- Main Header -->
-        <header id="page-header" class="page-header page-title-bar background parallax-background">
+        <header class="page-header page-title-bar background parallax-background">
             <div class="container">
-                <div class="row">
-                    <div class="hero">
+                <div class="row justify-content-end align-content-end vh-50">
+                    <div class="hero mb-4">
                         <div class="page-title">
                             <h1>Portfolio <span>Details</span></h1>
                         </div>
@@ -77,24 +78,32 @@
                 </div>
             </div>                
         </nav>
-        <body id="page" data-spy="scroll" data-target=".navbar-fixed-top" class="sticky-footer-reveal">
+        <main id="main-content" class="main-content">
             <!-- Portfolio Details -->
             <section id="portfolio-details" class="portfolio-details">
                 <div class="container">
-                    <div class="row">
-                        <div class="portfolio-gallery">
-                            <img src="assets/images/portfolio/6.jpg" class="portfolio img-responsive center-block" alt="Pepar Bag">
-                        </div>
-                        <div class="portfolio-details-wrapper">
-                            <div class="col-lg-8 col-md-8 col-sm-6 col-xs-12">
-                                <div class="portfolio-description center-block" style="">
-                                    <h3>Paper Bag Design</h3>
-                                    <p>Nulla quis lorem ut libero malesuada feugiat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec velit neque. Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Donec rutrum congue leo eget malesuada. Accumsan id imperdiet et, porttitor at sem. Cras ultricies ligula sed magna dictum porta.</p>
-                                    <p>Donec sollicitudin molestie malesuada. Nulla quis lorem ut libero malesuada feugiat. Cras ultricies ligula sed magna dictum porta. Vivamus magna justo, lacinia eget consectetur sed, convallis at tellus.</p>
+                    <div class="row portfolio-details-wrapper">
+                        <!-- <div class=""> -->
+                            <div class="col-lg-7 col-md-7 col-sm-12 col-12">
+                                <div class="portfolio-gallery">
+                                        <div class="item">
+                                            <img src="https://placehold.co/940x740" class="portfolio img-responsive img-fluid center-block" alt="Pepar Bag">
+                                        </div>
+                                        <div class="item">
+                                            <img src="https://placehold.co/940x740" class="portfolio img-responsive img-fluid center-block" alt="Pepar Bag">
+                                        </div>
+                                        <div class="item">
+                                            <iframe src="https://www.youtube.com/embed/SUqt0Bkq8FY?si=WM7vBf-f-RqTRYJv" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                                        </div>
                                 </div>
                             </div>
-                            <div class="col-lg-4 col-md-4 col-sm-6 col-xs-12">
-                                <div class="portfolio-info" style="">
+                            <div class="col-lg-5 col-md-5 col-sm-12 col-12">
+                                <div class="portfolio-info sticky-top">
+                                    <div class="portfolio-description">
+                                        <h3>Paper Bag Design</h3>
+                                        <p>Nulla quis lorem ut libero malesuada feugiat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec velit neque. Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Donec rutrum congue leo eget malesuada. Accumsan id imperdiet et, porttitor at sem. Cras ultricies ligula sed magna dictum porta.</p>
+                                        <p>Donec sollicitudin molestie malesuada. Nulla quis lorem ut libero malesuada feugiat. Cras ultricies ligula sed magna dictum porta. Vivamus magna justo, lacinia eget consectetur sed, convallis at tellus.</p>
+                                    </div>
                                     <ul class="media">
                                         <li class="media-left">
                                             <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -166,7 +175,7 @@
                                     </div>
                                 </div>
                             </div>
-                        </div>
+                        <!-- </div> -->
                     </div>
                 </div>
             </section>
@@ -175,52 +184,63 @@
                 <div class="container">
                     <div class="related-post-carousel-wrapper">
                         <h3>Related Post</h3>
-                        <div id="carousel-portfolio" class="owl-carousel owl-theme">
-                            <div class="item">
-                                <div class="portfolio-single-content">
-                                    <a href="#">
-                                    <img src="assets/images/portfolio/2.jpg" class="img-responsive" alt="Book Cover">
-                                    <div class="text-center portfolio-hover-title">
-                                        <h3><span>Book</span> Cover</h3>
+                        <div class="portfolio-carousel">
+                            <!-- <div class="swiper-wrapper"> -->
+                                <div class="item">
+                                    <div class="portfolio-single-content">
+                                        <a href="#">
+                                            <img src="assets/images/portfolio/2.jpg" class="img-responsive" alt="Book Cover">
+                                            <div class="portfolio-short-details">
+                                                <h3>Book Cover</h3>
+                                                <span>Nov 21, 2023</span>
+                                            </div>
+                                        </a>
                                     </div>
-                                    </a>
                                 </div>
-                            </div>
-                            <div class="item">
-                                <div class="portfolio-single-content">
-                                    <a href="#"><img src="assets/images/portfolio/3.jpg" class="img-responsive" alt="Poster Mockup">
-                                    <div class="text-center portfolio-hover-title">
-                                        <h3><span>Poster</span> Mockup</h3>
-                                    </div></a>
-                                </div>
-                            </div>
-                            <div class="item">
-                                <div class="portfolio-single-content">
-                                    <a href="#"><img src="assets/images/portfolio/4.jpg" class="img-responsive" alt="Visiting Card">
-                                    <div class="text-center portfolio-hover-title">
-                                        <h3><span>Visiting</span> Card</h3>
+                                <div class="item">
+                                    <div class="portfolio-single-content">
+                                        <a href="#">
+                                            <img src="assets/images/portfolio/3.jpg" class="img-responsive" alt="Poster Mockup">
+                                            <div class="portfolio-short-details">
+                                                <h3>Poster Mockup</h3>
+                                                <span>Sep 11, 2022</span>
+                                            </div>
+                                        </a>
                                     </div>
-                                    </a>
                                 </div>
-                            </div>
-                            <div class="item">
-                                <div class="portfolio-single-content">
-                                    <a href="#"><img src="assets/images/portfolio/5.jpg" class="img-responsive" alt="Vactor Graphics">
-                                    <div class="text-center portfolio-hover-title">
-                                        <h3><span>Vector</span> Graphics</h3>
+                                <div class="item">
+                                    <div class="portfolio-single-content">
+                                        <a href="#">
+                                            <img src="assets/images/portfolio/4.jpg" class="img-responsive" alt="Visiting Card">
+                                            <div class="portfolio-short-details">
+                                                <h3>Visiting Card</h3>
+                                                <span>Feb 02, 2020</span>
+                                            </div>
+                                        </a>
                                     </div>
-                                    </a>
                                 </div>
-                            </div>
-                            <div class="item">
-                                <div class="portfolio-single-content">
-                                    <a href="#"><img src="assets/images/portfolio/1.jpg" class="img-responsive" alt="2017">
-                                    <div class="text-center portfolio-hover-title">
-                                        <h3><i class="fa fa-play"></i></h3>
+                                <div class="item">
+                                    <div class="portfolio-single-content">
+                                        <a href="#">
+                                            <img src="assets/images/portfolio/5.jpg" class="img-responsive" alt="Vactor Graphics">
+                                            <div class="portfolio-short-details">
+                                                <h3>Vector Graphics</h3>
+                                                <span>Dec 17, 2018</span>
+                                            </div>
+                                        </a>
                                     </div>
-                                    </a>
                                 </div>
-                            </div>
+                                <div class="item">
+                                    <div class="portfolio-single-content">
+                                        <a href="#">
+                                            <img src="assets/images/portfolio/1.jpg" class="img-responsive" alt="2017">
+                                            <div class="portfolio-short-details">
+                                                <h3>Paper Bag</h3>
+                                                <span>Aug 21, 2016</span>
+                                            </div>
+                                        </a>
+                                    </div>
+                                </div>
                         </div>
                     </div>
                 </div>
@@ -273,13 +293,14 @@
         
         <script src="assets/js/jquery-3.7.1.min.js"></script>
         <!-- <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script> -->
-        <script src="assets/js/swiper-bundle.min.js"></script>
+        <script src="assets/slick/slick.min.js"></script>
         <script src="assets/js/bootstrap.bundle.min.js"></script>
         <script src="assets/js/isotope.pkgd.min.js"></script>
         <script src="assets/js/jquery.magnific-popup.min.js"></script>
         <script src="assets/js/wow.min.js"></script>
         <script src="assets/js/typed.min.js"></script>
         <script src="assets/js/purecounter_vanilla.js"></script>
+        <script src="assets/js/jquery.fitvids.js"></script>        
         <script src="assets/js/script.js"></script>
 
     </body>

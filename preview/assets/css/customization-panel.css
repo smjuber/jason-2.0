@@ -1,0 +1,287 @@
+
+/**
+*
+* ---------------------------------------------------------------------------
+*
+* Template :    Jason Multipurpose Template
+* Author :      SMJUBER
+* Author URI :  https://smjuber.site
+* Version :     2.0
+*
+* --------------------------------------------------------------------------- 
+*
+*/
+
+
+/* Control Panel  */
+
+.control-panel-button {
+  position: fixed;
+  left: 0;
+  bottom: 15%;
+  background-color: rgba(233, 233, 233, 0.5);
+  width: 40px;
+  height: 40px;
+  display: flex;
+  z-index: 1;
+  justify-content: center;
+}
+
+.control-panel-button svg {
+  max-width: 28px;
+  height: auto;;
+}
+
+.control-panel-button svg path {
+  stroke: rgba(0, 0, 0, 0.5);
+}
+
+.control-panel-button:hover {
+    cursor: pointer;
+}
+
+.control-panel-button:hover #loading-spinner {
+  animation-play-state: paused;
+}
+
+.control-panel-button:hover svg path {
+  stroke: rgba(0, 0, 0, 0.75);
+}
+
+.template-control-panel {
+  position: fixed;
+  left: -300px;
+  bottom: 0;
+  height: 60vh;
+  width: 220px;
+  background-color: #fff;
+  padding: 15px;
+  box-shadow: -2px 1px 12px 1px rgba(0, 0, 0, 0.2);
+  z-index: 110;
+  transition: all 0.5s;
+}
+
+.panel-close-button svg {
+  max-width: 14px;
+  height: auto;
+  position: absolute;
+  right: 15px;
+  top: 18px;
+  z-index: 110;
+}
+
+.panel-close-button:hover {
+  cursor: pointer;
+}
+
+.panel-close-button:hover svg path {
+  stroke: #777;
+}
+
+.template-control-panel.open {
+  left: 0;
+}
+
+.template-control-panel-wrapper {
+	position: relative;
+}
+
+#loading-spinner {
+  animation: loading-spinner 5s linear infinite;
+}
+
+@keyframes loading-spinner {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.panel-note,
+.template-control-panel-main {
+	margin-bottom: 25px;
+}
+
+
+.template-control-panel h3 {
+	font-size: 15px;
+	margin-bottom: 10px;
+}
+
+.template-control-panel h4 {
+	font-size: 13px;
+	margin-bottom: 10px;
+}
+
+.template-control-panel h3,
+.template-control-panel h4 {
+	font-weight: 600;
+}
+
+.panel-note p {
+	font-size: 12px;
+	line-height: 1.2;
+}
+ 
+.template-accent-colors,
+.template-background-colors,
+.template-text-directions {
+	margin-bottom: 15px;
+}
+
+.template-buy-button {
+	display: flex;
+	justify-content: center;
+}
+
+.template-buy-button a {
+	margin: 20px 0;
+	color: #fff;
+	text-align: center;
+	width: 100%;
+	padding: 8px 15px;
+	background-color: #80b541;
+	border-radius: 0;
+	transition: 0.3s linear;
+}
+
+.template-buy-button a:hover {
+	border-radius: 5px;
+}
+
+
+.accent-color-list {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0;
+  list-style: none;
+  overflow: hidden;
+  text-align: left;
+}
+.accent-color-list li {
+  display: inline-block;
+  width: 25px;
+  height: 25px;
+  margin: 0 5px;
+  padding: 0;
+  border: solid 2px #ffffff;
+  cursor: pointer;
+}
+
+.accent-color-list li:first-child {
+	margin-left: 0;
+}
+
+.accent-color-list .active {
+  border-color: #31424c;
+}
+
+#pinkBtn {
+  background: #ff5776;
+}
+
+#goldBtn {
+  background: #fcaf35;
+}
+
+#blueBtn {
+  background: #6ad0df;
+}
+
+.pink-color {
+  background-color: #ff5776;
+}
+.gold-color {
+  background-color: #fcaf35;
+}
+.blue-color {
+  background-color: #6ad0df;
+}
+
+.night-mode{
+  	background:#000;
+}
+
+.background-color-switch,
+.text-direction-switch {
+	display: flex;
+	justify-content: start;
+	align-items: center;
+	margin-right: 10px;
+}
+
+.background-color-switch label, 
+.text-direction-switch label {
+	margin:0;
+}
+
+.background-color-switch>span:first-child,
+.text-direction-switch>span:first-child {
+	margin-right: 7px;
+}
+
+.background-color-switch>span:last-child,
+.text-direction-switch>span:last-child {
+	margin-left: 7px;
+}
+
+.switch {
+	position: relative;
+	width: 32px;
+	height: 16px;
+}
+
+.switch input {
+	opacity: 0;
+	width: 0;
+	height: 0;
+}
+
+.toggle-slider {
+	position: absolute;
+	cursor: pointer;
+	top: 0;
+	left: 0;
+	right: 0;
+	bottom: 0;
+	background-color: #ccc;
+	-webkit-transition: .4s;
+	transition: .4s;
+}
+
+.toggle-slider:before {
+	position: absolute;
+	content: "";
+	height: 8px;
+	width: 8px;
+	line-height: 8px;
+	margin: 2px;
+	background-color: white;
+	-webkit-transition: .4s;
+	transition: .4s;
+	top: 0;
+	bottom: 0;
+	left: 2px;
+	width: 8px;
+	height: 8px;
+	margin: auto;
+	margin-left: 0.125rem;
+}
+
+input:checked + .toggle-slider {
+	background-color: #2196F3;
+}
+
+input:focus + .toggle-slider {
+	box-shadow: 0 0 1px #2196F3;
+}
+
+input:checked + .toggle-slider:before {
+	-webkit-transform: translateX(15px);
+	-ms-transform: translateX(15px);
+	transform: translateX(15px);
+}

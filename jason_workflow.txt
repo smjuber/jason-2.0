@@ -1,3 +1,4 @@
+Hover Overlay Problem
 Blog Sidebar
 
 Blog
@@ -18,7 +19,7 @@ Version - 2.0
 -- 00. Github Setup
 -- 00. File Managements
 -- 01. BS 5
-02. Slider Background - Swiper JS
+-- 02. Slider Background - Swiper JS
 -- 03. Comming Soon Page
 04. WP Structure Followed [Blog]
 -- 05. All JS Review
@@ -31,18 +32,21 @@ Version - 2.0
 -- 12. SVG Icon Replace
 -- 13. Font Awesome Icon Update
 -- 14. Jquery Version Update
--- 15. About Masonry Gallery / Slider with Video popup + Swiper JS + Mgnific Popup
-16. Color Panel [Dark & Light] - Switcher
-17. Documentation
-18. Product File & Preview File
-19. Final Review
-20. SEO New Content
-21. Upload
+-- 15. About Masonry Gallery / Slider with Video popup + Slick JS + Mgnific Popup
+-- 16. Blog Sidebar + Search + Recent Post + TagCloud + Categories
+-- 17. Color Panel | Color Panel [3 Colors][60-30-10], Dark & Light, RTL switcher, Buy Now button
+18. Image Collect & Optimize
+
+19. Documentation
+20. Product File & Preview File
+21. Final Review
+22. SEO New Content
+23. Upload
 
 	// Feature
 	- Update: Framework - BS 5
 	- Added:  New Background Style - Slider
-	- Added:  Swiper JS Plugin Instead of Owl Carousel JS Plugin
+	- Added:  Slick Slider JS Plugin Instead of Owl Carousel JS Plugin
  	- Added:  SVG Icons
  	- Update: Font Aweseom 6 Free Version
  	- Update: Jquery Version
@@ -60,13 +64,11 @@ Version - 2.0
 
 Version - 2.1
 01. Demo Preview Page - Tab Buttons (Multi Page/One Page)
-02. Blog Sidebar + Search + Recent Post + TagCloud + Categories
-03. WooCommerce (Pricing Table By Service, Cart, Checkout, Order Success, My Account)
-04. Elements
-05. RTL
-06. Another 404 Page
-07. Color Panel [3 Colors][60-30-10], Dark & Light, Buy Now 
-08. WP Structure Followed [Shop & Blog]
+02. WooCommerce (Pricing Table By Service, Cart, Checkout, Order Success, My Account)
+03. Elements
+04. RTL
+05. Another 404 Page
+06. WP Structure Followed [Shop & Blog]
 
 09. Clients
 
