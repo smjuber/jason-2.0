@@ -24,6 +24,11 @@ jQuery(function($) { 'use strict';
             $('body').addClass('loaded');
         }, 3500);
         
+        
+        // Video Background
+
+        jQuery(".video-background").YTPlayer();
+
 
         // Isotope SetUp
 
@@ -89,7 +94,7 @@ jQuery(function($) { 'use strict';
                 $('.page-header, .main-navbar, .main-content, .page-footer').addClass('background-blur-mode');
                 $('body').addClass('off-canvas-unscroll');
             });
-            $('.off-canvas-sidebar-close, .off-canvas-overlay').on('click keydown', function(event) {
+            $('.off-canvas-sidebar-close-button, .off-canvas-overlay').on('click keydown', function(event) {
                 if (event.keyCode == 27 || event.target.className == 'close' || event.target == this ) {
                     $('.page-header, .main-navbar, .main-content, .page-footer').removeClass('background-blur-overlay');
                     $('.off-canvas-overlay').removeClass('on');
@@ -221,7 +226,8 @@ jQuery(function($) { 'use strict';
             return false;
         });
 
-
+        // Header Slider Background
+ 
         $('.header-slider').slick({
             dots: false,
             infinite: true,
@@ -234,79 +240,68 @@ jQuery(function($) { 'use strict';
             pauseOnHover: false
         });
 
+        // Profile Galelry Slider
 
-        // var $slider = $('.profile-gallery-slider-wrapper');
-        // var $progressBar = $('.progress');
-        // var $progressBarLabel = $( '.slider__label' );
+        var slickOpts = {
+            slidesToShow: 1,
+            slidesToScroll: 1,
+            cssEase: 'linear',
+            speed: 700,
+            arrows: false,
+            autoplay: true,
+            autoplaySpeed: 3000,
+            dots: true,
+            customPaging: function(slick,index) {
+                return '<a>' + (index + 1) + '</a>';
+            }
+        };
+        $('.profile-gallery-slider-wrapper').slick(slickOpts);
 
-        // $slider.on('beforeChange', function(event, slick, currentSlide, nextSlide) {   
-        //     var calc = ( (nextSlide) / (slick.slideCount-1) ) * 100;
+        // Testimonial Slider 
 
-        //     $progressBar.css('background-size', calc + '% 100%').attr('aria-valuenow', calc );
-
-        //     $progressBarLabel.text( calc + '% completed' );
-        // });
-
-        // $slider.slick({
-        //     slidesToShow: 1,
-        //     slidesToScroll: 1,
-        //     speed: 400
-        //     });  
-        // });
-
-        $('.profile-gallery-slider-wrapper').slick({
-            dots: false,
-            infinite: true,
-            speed: 500,
-            // fade: true,
-            cssEase: 'linear'
-            // autoplay: true,
-            // autoplaySpeed: 3000
-            // draggable: false,
-            // pauseOnHover: false
-        });
-
-        $('.testimonial-carousel').slick({
+        $('.testimonial-slider').slick({
             dots: true,
             infinite: true,
             speed: 500,
-            // fade: true,
             cssEase: 'linear',
+            arrows: true,
             autoplay: false,
-            autoplaySpeed: 3000
-            // draggable: false,
-            // pauseOnHover: false
+            autoplaySpeed: 3000,
+            pauseOnHover: true
         });
 
-        $('.portfolio-carousel').slick({
-            slidesToShow: 4,
-            slidesToScroll: 1,
-            dots: false,
-            arrows: true,
-            infinite: false,
-            speed: 500,
-            // fade: true,
-            cssEase: 'linear',
-            autoplay: false,
-            autoplaySpeed: 3000
-            // draggable: false,
-            // pauseOnHover: false
-        });
+        // $('.portfolio-carousel').slick({
+        //     slidesToShow: 4,
+        //     slidesToScroll: 1,
+        //     dots: false,
+        //     arrows: true,
+        //     infinite: true,
+        //     speed: 500,
+        //     // fade: true,
+        //     cssEase: 'linear',
+        //     autoplay: true,
+        //     autoplaySpeed: 3000,
+        //     centerMode: true
+        //     // draggable: false,
+        //     // pauseOnHover: false,
+        //     // prevArrow: $('.prev-arrow'),
+        //     // nextArrow: $('.next-arrow')
+        // });
 
-        $('.post-carousel').slick({
-            slidesToShow: 3,
-            slidesToScroll: 1,
-            dots: false,
-            arrows: true,
-            infinite: false,
-            speed: 500,
-            // fade: true,
-            cssEase: 'linear',
-            autoplay: false,
-            autoplaySpeed: 3000
-            // draggable: false,
-            // pauseOnHover: false
-        });
+        // $('.post-carousel').slick({
+        //     slidesToShow: 3,
+        //     slidesToScroll: 1,
+        //     dots: false,
+        //     arrows: true,
+        //     infinite: false,
+        //     speed: 500,
+        //     // fade: true,
+        //     cssEase: 'linear',
+        //     autoplay: false,
+        //     autoplaySpeed: 3000
+        //     // draggable: false,
+        //     // pauseOnHover: false
+        // });
 
     });
 

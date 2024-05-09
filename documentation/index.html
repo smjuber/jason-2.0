@@ -1,0 +1,771 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Template Documentation">
+    <meta name="author" content="Agency Name">
+    <title>Template Documentation</title>
+
+    <!-- Favicons -->
+    <!-- 
+    <link rel="apple-touch-icon" href="/docs/5.0/assets/img/favicons/apple-touch-icon.png" sizes="180x180">
+    <link rel="icon" href="/docs/5.0/assets/img/favicons/favicon-32x32.png" sizes="32x32" type="image/png">
+    <link rel="icon" href="/docs/5.0/assets/img/favicons/favicon-16x16.png" sizes="16x16" type="image/png">
+    <link rel="manifest" href="/docs/5.0/assets/img/favicons/manifest.json">
+    <link rel="mask-icon" href="/docs/5.0/assets/img/favicons/safari-pinned-tab.svg" color="#7952b3">
+    <link rel="icon" href="/docs/5.0/assets/img/favicons/favicon.ico">
+    <meta name="template-color" content="#7952b3">
+    -->
+
+    <!-- Fonts -->
+    <link href="assets/fonts/fontawesome-free-5.15.3-web/css/all.min.css" rel="stylesheet">
+    
+    <!-- CSS -->
+    <link href="assets/css/bootstrap.min.css" rel="stylesheet">
+    <link href="assets/css/style.css" rel="stylesheet">
+
+
+  </head>
+  <body class="site-docs" data-bs-spy="scroll" data-bs-target=".doc-nav" data-bs-offset="0" tabindex="0">
+
+    <div id="backtotop" class="doc-content">
+      <div class="container">
+        <div class="row">
+          <header class="introduction col-6 col-sm-6 col-md-6 col-lg-9 offset-lg-3 col-xl-9 offset-xl-3 col-xxl-9 offset-xxl-3">
+            <h1>Template Name. <span class="small italic text-lowercase">v1.0.0</span></h1>
+            <h5>Template Category</h5>
+            <div class="doc-meta-info">
+              <strong>By</strong> <span>Agency Name</span> / <strong>Created</strong> <span>on 00 Month, 0000 </span> / <strong>Last Update</strong> <span>on 00 Month, 0000</span>
+            </div>
+          </header>
+          <nav class="main-nav col-6 col-sm-6 col-md-6 col-lg-2 col-xl-2 col-xxl-2">
+            <!-- Navigation Menu -->
+            <ul class="nav nav-pills doc-nav">
+               <li class="nav-item"><a href="#welcome" class="nav-link page-scroll">Welcome</a></li>
+               <li class="nav-item"><a href="#file" class="nav-link page-scroll">File Structure</a></li>
+               <li class="nav-item"><a href="#html" class="nav-link page-scroll">HTML Structure</a></li>
+               <li class="nav-item"><a href="#css" class="nav-link page-scroll">CSS Structure</a></li>
+               <li class="nav-item"><a href="#js" class="nav-link page-scroll">Javascript</a></li>
+               <li class="nav-item"><a href="#customization" class="nav-link page-scroll">Customization</a></li>
+               <li class="nav-item"><a href="#change-log" class="nav-link page-scroll">Changelog</a></li>
+               <li class="nav-item"><a href="#credits" class="nav-link page-scroll">Credits</a></li>
+               <li class="nav-item"><a href="#support" class="nav-link page-scroll">Support</a></li>
+            </ul>
+          </nav>
+                
+          <main class="doc-sections col-12 col-sm-12 col-md-12 col-lg-9 offset-lg-3 col-xl-9 offset-xl-3 col-xxl-9 offset-xxl-3">
+              
+              <section id="welcome">  
+                <div class="second-para">
+                  <p>Thank you for purchasing our template. If you have any questions that are beyond the scope of this help file, please feel free to email via our user page contact form <a href="#" target="_blank">here</a>. Thanks so much!</p>
+                </div>
+              </section>
+
+              <section id="structure">
+                <div id="file">
+                  <div class="section-block">
+                    <h3>Folder and File Structure <span class="backtotop"><a href="#backtotop">#Menu</a></span></h3>
+                    <strong>Jason Folder and files is structured as below: </strong>
+                    <div class="spacer"></div>
+                    <pre>
+                    ..........................
+
+                      Template Name/
+                        │
+                        ├── Documentation
+                        │    │
+                        │    ├── *assets/
+                        │    └── index.html
+                        │ 
+                        │
+                        └── html/
+                             │                    
+                             ├── assets/
+                             │   │
+                             │   │
+                             │   ├── audios
+                             │   │
+                             │   ├── css/
+                             │   │   │
+                             │   │   ├── bootstrap.min.css
+                             │   │   ├── bootstrap.rtl.min.css
+                             │   │   └── style.css
+                             │   │        
+                             │   ├── fonts/
+                             │   │   │
+                             │   │   └── fontawesome-free-5.15.3-web/
+                             │   │       │
+                             │   │       ├── css/
+                             │   │       │   │
+                             │   │       |   └── all.min.css
+                             │   │       │
+                             │   │       ├── *webfont/.eot,.svg,.ttf,.woff/
+                             │   │       ├── attribution.js 
+                             │   │       └── LICENSE.txt
+                             │   │
+                             │   ├── images/
+                             │   │   │
+                             │   │   ├── background/
+                             │   │   │   │
+                             │   │   │   └── *images
+                             │   │   │
+                             │   │   ├── blog/
+                             │   │   │   │
+                             │   │   │   ├── post-images/
+                             │   │   │   │   │
+                             │   │   │   │   └── *images
+                             │   │   │   │
+                             │   │   │   └── *images
+                             │   │   │
+                             │   │   ├── portfolio/
+                             │   │   │   │
+                             │   │   │   └── *images
+                             │   │   │
+                             │   │   ├── testimonial/
+                             │   │   │   │
+                             │   │   │   └── *images
+                             │   │   │
+                             │   │   └── *images
+                             │   │
+                             │   ├── js/
+                             │   │   │
+                             │   │   ├── bootstrap.bundle.min.js
+                             │   │   ├── jquery-3.5.1.min.js
+                             │   │   └── script.js
+                             │   │
+                             │   └── videos
+                             │
+                             └── index.html
+
+                    .............................
+                    </pre>
+                  <img src="img/file_structure.jpg" class="img-responsive">
+                </div>    
+              </div>
+            </section>
+                          
+            <section id="html">
+              <div class="section-block text-left">
+                <h3>Html Structure <span class="backtotop"><a href="#backtotop">#Menu</a></span></h3>
+                <p>In this package You can find 5 html files.</p>
+                <img src="img/html_jpg.jpg">  
+                <p>This template is a responsive layout with four columns based on Bootstrap 3. All of the information within the main content area is nested within a body tag. The general template structure is the same throughout the template. <br>All pages are designed in sections and articles and are fully commented which allows you to easily build your own designs from the template. You can freely change the order of elements. Simply copy and paste the entire section or article. This makes customizing the template extremely simple.</p><strong>Example Portfolio Section:</strong>
+                <div class="spacer"></div>
+                <pre>
+                &lt;!-- ======= Portfolio ======= --&gt;
+                &lt;section id="page-portfolio"&gt;
+                  &lt;div class="container"&gt;
+                    &lt;div class="row"&gt;
+                      &lt;div class="col-md-12"&gt;
+                        &lt;div class="section-header text-center"&gt;
+                          &lt;h2 class="special"&gt;&lt;span&gt;Port&lt;/span&gt;Folio&lt;/h2&gt;
+                        &lt;/div&gt;
+                        &lt;div class="portfolio"&gt;
+                          &lt;div class="portfolio-content-area"&gt;
+                            &lt;!-- Portfolio Menu --&gt;
+                            &lt;div class="portfolio-menu" id="filters"&gt;
+                              &lt;ul&gt;
+                                &lt;li class="active-port"&gt;&lt;a href="#portfolio-menu" data-filter="*"&gt;All&lt;/a&gt;&lt;/li&gt;
+                                &lt;li&gt;&lt;a href="#portfolio-menu" data-filter=".webDesign"&gt;Web Design&lt;/a&gt;&lt;/li&gt;
+                                ...
+                              &lt;/ul&gt;
+                            &lt;/div&gt;
+                            &lt;!-- Portfolio Content --&gt;
+                            &lt;div class="portfolio-content"&gt;
+                              &lt;div class="row" id="portfolio"&gt;
+                                &lt;div class="col-xs-12 col-sm-4 appsDevelopment wow fadeInUp" data-wow-delay="0.2s"&gt;
+                                  &lt;div class="portfolio-single-content"&gt;
+                                    &lt;a href="Video URL In Here" class="vid-frame magni" title=""&gt;
+                                      &lt;img src="images/portfolio/1.png" alt="Item Title"/&gt;
+                                      &lt;div class="text-center portfolio-hover-title"&gt;
+                                        &lt;h3>&lt;i class="fa fa-play"&gt;&lt;/i&gt;&lt;/h3&gt;
+                                      &lt;/div&gt;
+                                    &lt;/a&gt;
+                                  &lt;/div&gt;
+                                &lt;/div&gt;
+                                &lt;div class="col-xs-12 col-sm-4 photoGraphy wow fadeInUp" data-wow-delay="0.4s"&gt;
+                                  &lt;div class="portfolio-single-content"&gt;
+                                    &lt;a href="images/portfolio/1.png" class="magni" data-source="portfolio-details.html" title=""&gt;
+                                      &lt;img src="images/portfolio/1.png" alt="Item Title"/&gt;
+                                      &lt;div class="text-center portfolio-hover-title"&gt;
+                                        &lt;h3&gt;&lt;span&gt;Item&lt;/span&gt; Title&lt;/h3&gt;
+                                      &lt;/div&gt;
+                                    &lt;/a&gt;
+                                  &lt;/div&gt;
+                                &lt;/div&gt;
+                                &lt;div class="col-xs-12 col-sm-4 responsive wow fadeInUp" data-wow-delay="0.6s"&gt;
+                                  &lt;div class="portfolio-single-content"&gt;
+                                    ...
+                                  &lt;/div&gt;
+                                &lt;/div&gt;
+                                &lt;div class="col-xs-12 col-sm-4 webDesign appsDevelopment wow fadeInUp" data-wow-delay="0.8s"&gt;
+                                  &lt;div class="portfolio-single-content"&gt;
+                                    ...
+                                  &lt;/div&gt;
+                                &lt;/div&gt;
+                                &lt;div class="col-xs-12 col-sm-4 appsDevelopment responsive wow fadeInUp" data-wow-delay="1s"&gt;
+                                  &lt;div class="portfolio-single-content"&gt;
+                                      ...
+                                  &lt;/div&gt;
+                                &lt;/div&gt;
+                                &lt;div class="col-xs-12 col-sm-4 photoGraphy wow fadeInUp" data-wow-delay="1.2s"&gt;
+                                  &lt;div class="portfolio-single-content"&gt;
+                                    ...
+                                  &lt;/div&gt;
+                                &lt;/div&gt;
+                              &lt;/div&gt;
+                            &lt;/div&gt;
+                          &lt;/div&gt;
+                        &lt;/div&gt;
+                      &lt;/div&gt;
+                    &lt;/div> &lt;!-- row --&gt;
+                  &lt;/div> &lt;!-- container --&gt;
+                &lt;/section&gt; &lt;!-- Page Portfolio --&gt;
+               </pre>              
+              </div>
+            </section>
+
+            <section id="css">
+              <div class="section-block text-left">
+                <h3>CSS Structure <span class="backtotop"><a href="#backtotop">#Menu</a></span></h3>
+                <p>All css files are located in css folder:</p>
+                <img src="img/css_jpg.jpg"><strong>style.css</strong> is the main Stylesheet.
+                <h5 class="without-upper">main.css</h5>
+                <p>This file includes all general variables used in this template. If you want to modify any style and color of this template, you can start from files commented ared.</p><strong>Section List</strong>
+                <div class="spacer"></div>
+                <pre>
+                /*-----------------------------------------
+
+                1.  Basic Style
+                   
+                    1.1   Preloader
+                    1.2   Back To Top Button
+
+                2.  Bootstrap and PLugin Customization
+
+                    2.1   Bootstrap
+                    2.2   Owl Carousel Custom Style
+                    2.3   Typed JS
+
+                3.  Header
+
+                    3.1   Home Background
+                    3.2   Section Header
+                    3.3   Hero Page
+
+                4.  About
+
+                    4.1   My Photo
+                    4.2   About Tab
+
+                5.  Services
+
+                6.  Portfolio
+
+                    6.1   Portfolio Menu
+                    6.2   Portfolio Content
+                    6.3   Popup Button
+                    6.4   Portfolio Details
+
+                7.  Progress Counter
+                 
+                8.  Testimonial
+
+                9.  Blog
+
+                    9.1   Blog Details
+
+                10. Contact
+
+                    10.1  Contact Info
+                    10.2  Contact Form
+                    10.3  Google Map
+
+                11. Footer
+
+                    11.1  Social Widget Footer
+                    11.2  Copyright
+
+                12. 404
+
+                13. Responsive Styles
+
+                    13.1  Small Desktop Style
+                    13.2  Tablet or Small Laptop Style 
+                    13.3  Small Phone Style
+
+                -----------------------------------------
+                */
+                </pre>
+              </div>
+            </section>
+
+            <section id="js">
+              <div class="section-block text-left">
+                <h3>JavaScript Structure <span class="backtotop"><a href="#backtotop">#Menu</a></span></h3>
+                <p>All Javacscript files are located in Js folder:</p>
+                <img src="img/js_jpg.jpg">Custom Script is <strong>script.js</strong>
+                <p>This template imports three Javascript files.</p>
+                <ol>
+                  <li>jQuery</li>
+                  <li>Custom script (script.js) file</li>
+                  <li>Some plugin and Plugin Pack (common plugins attached in one file)</li>
+                </ol>
+                <p>In addition to the custom scripts, we implemented a few "tried and true" plugins to create the effects. This plugin is packed, so you won't need to manually edit anything in this file. The only necessary thing to know is how to call the method. For example <strong>(Plugins documentation included in credits section)</strong> :</p>
+                <div class="spacer"></div>
+                <pre>
+                $(document).ready(function() {
+
+
+                    // Tooltip
+
+                    $('[data-toggle="tooltip"]').tooltip();
+
+
+                    // Auto Height Home Page Size
+
+                    function screenheight() {
+                        var homePage = $('#main-header');
+
+                        homePage.css({
+                            'height': $(window).height() + 'px'
+                        });
+                        return false;
+                    }
+
+                    screenheight();
+                    $(window).resize(screenheight);
+
+
+                    // Navbar Auto Change
+
+                    $(window).on('scroll', function () {
+                        if ($(window).scrollTop() > 50) {
+                            $('#navigation').removeClass('animated-header');           
+                        } else {
+                            $('#navigation').addClass('animated-header');            
+                        }
+                        return false;
+                    });
+
+
+                    // Bootstrap Hambarger
+
+                    $('.navbar-toggle').on('click', function(){
+                        $('.burg').toggleClass('activeBurg');
+                    }) 
+
+
+                    // Back To Top
+
+                     $(window).on('scroll', function(){
+                        if ($(this).scrollTop() > 100) {
+                            $('.scroll-top').slideDown();
+                        } else {
+                            $('.scroll-top').slideUp();
+                        }
+                    });
+
+                    $('.scroll-top').on('click', function(){
+                        $('html, body').animate({scrollTop : 0},1000);
+                        return false;
+                    });
+
+
+                    // Typed JS
+
+                    $('#type').typed({
+                        stringsElement: $('#in-details'),
+                        typeSpeed: 100,
+                        backDelay: 500,
+                        loop: true,
+                        contentType: 'html',
+                        loopCount: false
+                    });
+
+
+                    // Fast Scroll For Navigation Menu
+
+                    $('a.fast-scroll').on('click', function (e) {
+                        var anchor = $(this);
+                        $('html, body').stop().animate({
+                            scrollTop: $(anchor.attr('href')).offset().top
+                        }, 1000);
+                        e.preventDefault();
+                    });
+
+
+                    // Wow JS
+
+                    new WOW( {mobile: false} ).init(); 
+
+
+                    // Counter Up
+
+                    $('.countup').counterUp({
+                        delay: 10,
+                        time: 3000
+                    }); 
+
+
+                    // Magnific Popup
+
+                    $('.magni').magnificPopup({
+                        type:'image',
+                        gallery:{enabled:true},
+                        zoom:{enabled: true, duration: 350},
+                        image: {
+                        verticalFit: true,
+                        titleSrc: function(item) {
+                          return item.el.attr('title') + '&lt;a class="image-source-link" href="'+item.el.attr('data-source')+'"&gt;Details&lt;/a&gt;';
+                        }
+                      }
+                    });
+
+                    $('.vid-frame').magnificPopup({
+                        type: 'iframe',
+                        removalDelay: 150
+                    });
+
+                });
+                </pre>
+              </div>       
+            </section>
+
+            <section id="customization">
+              <div class="section-block">
+                <h3>Template Customization <span class="backtotop"><a href="#backtotop">#Menu</a></span></h3>
+                <p>Jason is super handy. A user can customize this template easily.</p>
+              </div>      
+              <div id="background">
+                <div class="section-block text-left">
+                  <h4>Template Background</h4>
+                  <p>Jason has 3 types of home background style. Gradient style, particles style, and video background style.</p>
+                  <div class="how-to-content">
+                    <div>
+                      <h6>Background</h6>
+                      <p>Gradient and particles background image changes option have in the css file.</p>
+                      <p><strong>youtube video bachground:</strong> open <strong>video.html</strong> file in your code editor. Find <strong>"Main Header"</strong> comment. Type or paste the Youtube video URL into highlighted area. <strong>'Youtube Video URL In Here'</strong> </p>
+                      <div class="spacer"></div>
+                      <pre>
+                      &lt;!-- Main Header --&gt;
+                      &lt;header id="main-header" class="background video-background player"  data-property="{videoURL:'Youtube Video URL In Here', containment:'self', showControls:false, ratio:'16/9', quality: 'default', opacity: 0.5, autoPlay:true, mute:true, startAt:0, realfullscreen: true}"&gt; &lt;!-- Youtube Video Background --&gt;
+                        &lt;div class="container"&gt;
+                          &lt;div class="row"&gt;
+                            &lt;!-- Typed JS --&gt;
+                            &lt;div class="typed-content"&gt;
+                              &lt;span>Hi,&lt;/span&gt;
+                              &lt;span>I'm&lt;/span&gt;
+                              &lt;div id="in-details"&gt;
+                                &lt;!-- ^1000 = 1 second stay--&gt;
+                                &lt;span>Jason^1000 D.^200 Smith.&lt;/span&gt;
+                                &lt;span>Web^500 Master.&lt;/span&gt;
+                              &lt;/div&gt;
+                              &lt;span id="type"&gt;&lt;/span&gt;
+                            &lt;/div&gt;
+                            &lt;!-- Social Widget Header --&gt;
+                            &lt;div class="social-widget-header"&gt;
+                              &lt;a href="#"&gt;
+                                  &lt;i class="fa fa-facebook"&gt;&lt;/i&gt;
+                              &lt;/a&gt;
+                              &lt;a href="#"&gt;
+                                  &lt;i class="fa fa-twitter"&gt;&lt;/i&gt;
+                              &lt;/a&gt;
+                              &lt;a href="#"&gt;
+                                  &lt;i class="fa fa-google-plus"&gt;&lt;/i&gt;
+                              &lt;/a&gt;
+                              &lt;a href="#"&gt;
+                                  &lt;i class="fa fa-linkedin"&gt;&lt;/i&gt;
+                              &lt;/a&gt;
+                              &lt;a href="#"&gt;
+                                  &lt;i class="fa fa-github"&gt;&lt;/i&gt;
+                              &lt;/a&gt;
+                            &lt;/div&gt;
+                          &lt;/div&gt;
+                        &lt;/div&gt;
+                      &lt;/header&gt; 
+                    </pre>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </section>
+                              
+            <section id="type-content">
+              <div class="section-block text-left">
+                <h4>Auto Type Content <span class="backtotop"><a href="#backtotop">#Menu</a></span></h4>
+                <p>Open main <strong>HTML</strong> file in your code editor. Find <strong>"Typed JS"</strong> comment. Customize highlighted area. Typing Delay : 1000ms (^1000) after typing content.</p>
+                <div class="spacer"></div> 
+                <pre>
+                &lt;!-- Main Header --&gt;
+                &lt;header id="main-header" class="background video-background player"  data-property="{videoURL:'Youtube Video URL In Here', containment:'self', showControls:false, ratio:'16/9', quality: 'default', opacity: 0.5, autoPlay:true, mute:true, startAt:0, realfullscreen: true}"&gt; 
+                  &lt;!-- Youtube Video Background --&gt;
+                  &lt;div class="container"&gt;
+                    &lt;div class="row"&gt;
+                      &lt;!-- Typed JS --&gt;
+                      &lt;div class="typed-content"&gt;
+                        &lt;span>Hi,&lt;/span&gt;
+                        &lt;span>I'm&lt;/span&gt;
+                        &lt;div id="in-details"&gt;
+                          &lt;!-- ^1000 = 1 second stay--&gt;
+                          &lt;span>Jason^1000 D.^200 Smith.&lt;/span&gt;
+                          &lt;span>Web^500 Master.&lt;/span&gt;
+                        &lt;/div&gt;
+                        &lt;span id="type">&lt;/span&gt;
+                      &lt;/div&gt;
+                      &lt;!-- Social Widget Header --&gt;
+                      &lt;div class="social-widget-header"&gt;
+                        &lt;a href="#"&gt;
+                          &lt;i class="fa fa-facebook"&gt;&lt;/i&gt;
+                        &lt;/a&gt;
+                        &lt;a href="#"&gt;
+                          &lt;i class="fa fa-twitter"&gt;&lt;/i&gt;
+                        &lt;/a&gt;
+                        &lt;a href="#"&gt;
+                          &lt;i class="fa fa-google-plus"&gt;&lt;/i&gt;
+                        &lt;/a&gt;
+                        &lt;a href="#"&gt;
+                          &lt;i class="fa fa-linkedin"&gt;&lt;/i&gt;
+                        &lt;/a&gt;
+                        &lt;a href="#"&gt;
+                          &lt;i class="fa fa-github"&gt;&lt;/i&gt;
+                        &lt;/a&gt;
+                      &lt;/div&gt;
+                    &lt;/div&gt;
+                  &lt;/div&gt;
+                &lt;/header&gt; 
+                </pre>
+              </div>
+            </section>
+                          
+            <section id="icon-font">
+              <div class="section-block text-left">
+                <h4>Icon Font(Font-Awesome) <span class="backtotop"><a href="#backtotop">#Menu</a></span></h4>
+                <p>Jason recommended Font-Awesome for Icon-font. Get all of the font-awesome icon names at here. <a href="http://fontawesome.io/icons/" target="_blank">Font-Awsome.</a> Replace the icon name where has symbol <strong style="font-size: 20px;">( * )</strong>.</p>
+                <div class="spacer"></div>
+                <pre>
+                &lt;i class="fa fa-*"&gt;&lt;/i&gt;
+
+                &lt;!-- Example--&gt;
+
+                &lt;i class="fa fa-facebook"&gt;&lt;/i&gt;
+                </pre>
+              </div> 
+            </section>
+                              
+            <section id="animation">
+              <div class="section-block text-left">
+                <h4>On Scroll Animation <span class="backtotop"><a href="#backtotop">#Menu</a></span></h4>
+                <p>The Animation name can you find on <a href="http://daneden.github.io/animate.css/" target="blank">Animate.css</a>. To change or edit the animation, open the <strong>Html File</strong>and find the <strong>'wow'</strong> class attribute. Change the animation name if you want. You can also change the animation delay. Customize the timing function (data-wow-delay="*"), if you need.</p>
+                <div class="spacer"></div>
+                <pre>
+                &lt;!-- Tab Content --&gt;
+                &lt;div class="tab-content"&gt;
+                  &lt;div class="tab-pane fade in active" id="mydetails"&gt;
+                    &lt;div class="short-story"&gt;
+                      &lt;h2 class="story-title wow fadeIn" data-wow-delay="0.2s"&gt;I'm Creative&lt;/h2&gt;
+                      &lt;p class="story wow fadeInLeft" data-wow-delay="0.3s"&gt;
+                      ctive eget tortor risus. Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Donec sollicitudin molestie malesuada. Quisque velit nisi, pretium ut lacinia in, elementum id enim. Eget tincidunt nibh pulvinar a. Pellentesque in ipsum id orci porta dapibus. Nulla porttitor accumsan tincidunt.
+                      &lt;/p&gt;
+                      &lt;p class="story wow fadeInLeft" data-wow-delay="0.4s"&gt;
+                      Donec sollicitudin molestie malesuada. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Proin eget tortor risus. Nulla porttitor accumsan tincidunt. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Mauris blandit aliquet elit, eget tincidunt nibh pulvinar a. Pellentesque in ipsum id orci porta dapibus. Nulla porttitor accumsan tincidunt. Donec rutrum congue leo eget malesuada.
+                      &lt;/p&gt;
+                      &lt;div class="file-downoload pull-right"&gt;
+                        &lt;a href="#" class="btn btn-lg wow bounceIn" data-wow-delay="0.6s" data-toggle="tooltip" data-placement="left" title="Download CV"&gt;&lt;i class="fa fa-download"&gt;&lt;/i&gt;&lt;/a&gt;
+                      &lt;/div&gt;
+                    &lt;/div&gt;
+                  &lt;/div&gt;
+                &lt;/div&gt;
+                </pre>
+              </div>
+            </section>
+
+            <section id="video-portfolio">
+              <div class="section-block text-left">
+                <h4>Video Portfolio <span class="backtotop"><a href="#backtotop">#Menu</a></span></h4>
+                <p>Version 1.3 has included Youtube and Vimeo video type portfolio option by <a href="http://dimsemenov.com/plugins/magnific-popup/">Magnific Popup</a> jQuery plugin.</p>
+                <div class="spacer"></div>
+                <pre>
+                  &lt;!-- ======= Portfolio ======= --&gt;
+                  &lt;section id="page-portfolio"&gt;
+                    &lt;div class="container"&gt;
+                      &lt;div class="row"&gt;
+                        &lt;div class="col-md-12"&gt;
+                          &lt;div class="section-header text-center"&gt;
+                            &lt;h2 class="special"&gt;&lt;span&gt;Port&lt;/span&gt;Folio&lt;/h2&gt;
+                          &lt;/div&gt;
+                          &lt;div class="portfolio"&gt;
+                            &lt;div class="portfolio-content-area"&gt;
+                              &lt;!-- Portfolio Menu --&gt;
+                              &lt;div class="portfolio-menu" id="filters"&gt;
+                                &lt;ul&gt;
+                                  &lt;li class="active-port"&gt;&lt;a href="#portfolio-menu" data-filter="*"&gt;All&lt;/a&gt;&lt;/li&gt;
+                                  &lt;li&gt;&lt;a href="#portfolio-menu" data-filter=".webDesign"&gt;Web Design&lt;/a&gt;&lt;/li&gt;
+                                  ...
+                                &lt;/ul&gt;
+                              &lt;/div&gt;
+                              &lt;!-- Portfolio Content --&gt;
+                              &lt;div class="portfolio-content"&gt;
+                                &lt;div class="row" id="portfolio"&gt;
+                                  &lt;div class="col-xs-12 col-sm-4 appsDevelopment wow fadeInUp" data-wow-delay="0.2s"&gt;
+                                    &lt;div class="portfolio-single-content"&gt;
+                                      &lt;a href="Video URL In Here" class="vid-frame magni" title=""&gt;
+                                        &lt;img src="images/portfolio/1.png" alt="Item Title"/&gt;
+                                        &lt;div class="text-center portfolio-hover-title"&gt;
+                                          &lt;h3&gt;&lt;i class="fa fa-play"&gt;&lt;/i&gt;&lt;/h3&gt;
+                                        &lt;/div&gt;
+                                      &lt;/a&gt;
+                                    &lt;/div&gt;
+                                  &lt;/div&gt;
+                                &lt;/div&gt;
+                              &lt;/div&gt;
+                            &lt;/div&gt;
+                          &lt;/div&gt;
+                        &lt;/div&gt;
+                      &lt;/div&gt;
+                    &lt;/div&gt;
+                  &lt;/section&gt;
+                </pre>
+              </div> 
+            </section>
+            <section id="change-log">
+              <div class="section-block text-left">
+                <h3>*** Changelog *** <span class="backtotop"><a href="#backtotop">#Menu</a></span></h3>
+                <div class="panel panel-default">
+                  <div class="panel-heading">Version 1.0 <span class="datetime">25 Dec, 2016</span></div>
+                  <div class="panel-body">
+                    <ul>
+                      <li>Intial Release.</li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="panel panel-default">
+                  <div class="panel-heading">Version 1.2 <span class="datetime">31 Mar, 2017</span></div>
+                  <div class="panel-body">
+                    <ul>
+                      <li>
+                        <strong>Added:</strong>
+                        <p>Portfolio details page, blog details page, and 404 error page. Blog and testimonial section on one page, CSS gradient style for home background style. Owl carousel jQuery plugin.</p>
+                      </li>
+                      <li>
+                        <strong>Removed:</strong>
+                        <p>Static image home background style and Gradientify jQuery plugin.</p>
+                      </li>
+                      <li>
+                        <strong>Customized:</strong>
+                        <p>About section HTML code, Bootstrap style, and documentation for making more readability.</p>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="panel panel-default">
+                  <div class="panel-heading">Version 1.2.5 <span class="datetime">19 May, 2017</span></div>
+                  <div class="panel-body">
+                    <ul>
+                      <li>
+                        <strong>Added:</strong>
+                        <p>Blog list page.</p>
+                      </li>
+                      <li>
+                        <strong>Updated:</strong>
+                        <p>Hamburger menu, page loader css style, blog section details and template text content.</p>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="panel panel-default">
+                  <div class="panel-heading">Version 1.3 <span class="datetime">13 November, 2017</span></div>
+                  <div class="panel-body">
+                    <ul>
+                      <li>
+                        <strong>Added:</strong>
+                        <p>Video popup for portfolio section.</p>
+                      </li>
+                      <li>
+                        <strong>Updated:</strong>
+                        <p>Bootstrap version, template text content, and design.</p>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <section id="credits">
+              <div class="section-block text-left">
+                <h3>Credits <span class="backtotop"><a href="#backtotop">#Menu</a></span></h3>
+                <p>Framework, Fonts, Library &amp; Plugins used in template</p>
+                <strong>Framework</strong>
+                <ul>
+                  <li><a href="http://getbootstrap.com/" target="_blank">Bootstrap (3.3.7) </a></li>
+                </ul>
+                <strong>Fonts</strong>
+                <ul>
+                  <li><a href="https://fonts.google.com/specimen/Lato?selection.family=Lato:100,300,400,700,900&selection.subset=latin-ext" target="_blank">Lato (Google font)</a></li>
+                  <li><a href="https://fonts.google.com/specimen/Raleway?selection.family=Raleway:100,300,700,900" target="_blank">Raleway (Google font)</a></li>
+                  <li><a href="http://fontawesome.io/" target="_blank">Font Awesome (For Icon)</a></li>
+                </ul>
+                <strong>Library</strong>
+                <ul>
+                  <li><a href="http://jquery.com/" target="_blank">jQuery (1.12.4)</a></li>
+                </ul>
+                <strong>Plugins</strong>
+                <ul>
+                  <li><a href="http://vincentgarreau.com/particles.js/" target="_blank">Particles</a></li>
+                  <li><a href="http://mynameismatthieu.com/WOW/" target="_blank">Wow</a></li>
+                  <li><a href="http://isotope.metafizzy.co/" target="_blank">Isotope</a></li>
+                  <li><a href="http://dimsemenov.com/plugins/magnific-popup/" target="_blank">Magnific-Popup</a></li>
+                  <li><a href="http://imakewebthings.com/waypoints/guides/getting-started/" target="_blank">Waypoints</a></li>
+                  <li><a href="http://bfintal.github.io/Counter-Up/demo/demo.html" target="_blank">Counter-Up</a></li>
+                  <li><a href="http://pupunzi.com/#mb.components/mb.YTPlayer/YTPlayer.html" target="_blank">Mb.YTPlayer</a></li>
+                  <li><a href="http://www.mattboldt.com/demos/typed-js/" target="_blank">Typed</a></li>
+                  <li><a href="https://owlcarousel2.github.io/OwlCarousel2/docs/started-welcome.html" target="_blank">Owl Carousel</a></li>
+                </ul>
+                <strong>Mockup</strong>
+                <ul>
+                  <li><a href="http://graphicburger.com/" target="_blank">Graphicburger</a></li>
+                </ul>
+                <strong>Images (not included)</strong>
+                <ul>
+                  <li><a href="http://www.raumrot.com/" target="_blank">Raumrot</a></li>
+                  <li><a href="https://www.fotolia.com/" target="_blank">Fotolia</a></li>
+                  <li><a href="http://www.freepik.com/" target="_blank">Freepik</a></li>
+                </ul>
+                <strong>Video (not included)</strong>
+                <ul>
+                  <li><a href="https://www.youtube.com/channel/UCJr72fY4cTaNZv7WPbvjaSw" target="_blank"><strong>Youtube</strong> Envato Channel</a></li>
+                </ul>
+              </div>
+            </section>
+                              
+            <section id="support">
+              <div class="col-lg-8 section-block text-left">
+                <h3>Support <span class="backtotop"><a href="#backtotop">#Menu</a></span></h3>
+                <p style="font-size: 14px;">Once again, thank you so much for purchasing this template. As we said at the beginning, we had be glad to help you if you have any questions relating to this template. No guarantees, but we will do our best to assist. If you have a more general question relating to the templates on ThemeForest, you might consider visiting the forums and asking your question in the <a href="#" target="_blank" data-toggle="tooltip" data-placement="top" title="Jason Item Discussion Page">Item Discussion</a> section.</p>
+                <p class="italic"><strong>Agency Name</strong></p>
+                <div class="support-icon pull-right list-inline">
+                  <a href="https://www.facebook.com/" target="_blank" data-toggle="tooltip" data-placement="top" title="Connect with us for instant support via facebook"><i class="fab fa-facebook"></i></a>
+                  <a href="https://themeforest.net/user/" target="_blank" data-toggle="tooltip" data-placement="top" title="If you want to get support personally via Themeforest"><i class="fa fa-envelope"></i></a>
+                </div>
+              </div>     
+            </section>
+          </main>
+    
+          <footer class="doc-footer col-9 offset-3">     
+            <div class="copyright">
+              &copy; <a href="#" class="copyright-link">Agency Name</a>. 2021 | All Right Reserved
+            </div>     
+          </footer>
+
+        </div>
+      </div>
+    </div>
+
+    <!-- JS -->
+    <script src="assets/js/jquery-3.5.1.min.js"></script>
+    <script src="assets/js/bootstrap.bundle.min.js"></script>
+    <script src="assets/js/script.js"></script>
+
+  </body>
+</html>
