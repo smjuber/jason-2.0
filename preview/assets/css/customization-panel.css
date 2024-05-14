@@ -38,6 +38,7 @@
 
 .control-panel-button:hover {
     cursor: pointer;
+    background-color: rgba(233, 233, 233, 1.0);
 }
 
 .control-panel-button:hover #loading-spinner {
@@ -52,7 +53,7 @@
   position: fixed;
   left: -300px;
   bottom: 0;
-  height: 60vh;
+  height: 67vh;
   width: 220px;
   background-color: #fff;
   padding: 15px;
@@ -104,6 +105,9 @@
 	margin-bottom: 25px;
 }
 
+.panel-note h3 {
+	max-width: 92%;
+}
 
 .template-control-panel h3 {
 	font-size: 15px;
@@ -133,11 +137,12 @@
 
 .template-buy-button {
 	display: flex;
+	flex-direction: column;
 	justify-content: center;
 }
 
 .template-buy-button a {
-	margin: 20px 0;
+	display: block;
 	color: #fff;
 	text-align: center;
 	width: 100%;
@@ -145,10 +150,19 @@
 	background-color: #80b541;
 	border-radius: 0;
 	transition: 0.3s linear;
+	margin-bottom: 10px;
+}
+
+.template-buy-button a:first-child {
+	background-color: #3d77ab;
+}
+
+.template-buy-button a:last-child {
+	margin-bottom: 0;
 }
 
 .template-buy-button a:hover {
-	border-radius: 5px;
+	opacity: 0.75;
 }
 
 

@@ -29,6 +29,15 @@ jQuery(function($) { 'use strict';
 
         jQuery(".video-background").YTPlayer();
 
+        
+        // Last Word Style
+
+        $(".highlight-last-word").html(function() {
+            const highLightText = $(this).text().trim().split(' ');
+            const highLightLastWord = highLightText.pop();
+            return highLightText.join(' ') + (highLightText.length > 0 ? ' <span class="title-last-word">' + highLightLastWord + '</span>' : highLightLastWord);
+        });
+
 
         // Isotope SetUp
 
@@ -37,13 +46,13 @@ jQuery(function($) { 'use strict';
             $(this).addClass('active-port');
         });
 
-        var $container = $('#portfolio');
+        var $container = $('.portfolios-row');
         $container.isotope({
-          itemSelector: '.col-sm-4',
+          itemSelector: '.col',
           layoutMode: 'fitRows'
         });
         
-        $('#filters').on( 'click', 'a', function() {
+        $('.portfolio-menu').on( 'click', 'a', function() {
           var filterValue = $(this).attr('data-filter');
           $container.isotope({ filter: filterValue });
           return false;
@@ -94,7 +103,7 @@ jQuery(function($) { 'use strict';
                 $('.page-header, .main-navbar, .main-content, .page-footer').addClass('background-blur-mode');
                 $('body').addClass('off-canvas-unscroll');
             });
-            $('.off-canvas-sidebar-close-button, .off-canvas-overlay').on('click keydown', function(event) {
+            $('.off-canvas-sidebar-close-button, .off-canvas-overlay, .off-canvas-sidebar-close-button path').on('click', function(event) {
                 if (event.keyCode == 27 || event.target.className == 'close' || event.target == this ) {
                     $('.page-header, .main-navbar, .main-content, .page-footer').removeClass('background-blur-overlay');
                     $('.off-canvas-overlay').removeClass('on');

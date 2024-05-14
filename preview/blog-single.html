@@ -13,11 +13,12 @@
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
         <!-- <link href="https://fonts.googleapis.com/css2?family=Lato:wght@100;300;400;700;900&family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet"> -->
-        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;700;900&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;700;900&display=swap" rel="stylesheet">
         <link href="assets/fonts/fontawesome/css/all.min.css" rel="stylesheet">
         <!-- CSS -->
         <link href="assets/slick/slick.css" rel="stylesheet">
         <link href="assets/slick/slick-theme.css" rel="stylesheet">
+        <link href="assets/css/jquery.mb.YTPlayer.min.css" rel="stylesheet">
         <link href="assets/css/animate.min.css" rel="stylesheet">
         <link href="assets/css/magnific-popup.css" rel="stylesheet">
         <link href="assets/css/bootstrap.min.css" rel="stylesheet">
@@ -33,17 +34,38 @@
             <div class="loader-section section-left"></div>
             <div class="loader-section section-right"></div>
         </div> -->
+        <!-- Main Header -->
         <header class="page-header page-title-bar background parallax-background">
             <div class="container">
                 <div class="row justify-content-end align-content-end vh-50">
                     <div class="hero mb-4">
-                        <div class="page-title">
-                            <h1>Blog <span>Details</span></h1>
+                        <!-- <div class="page-title">
+                            <h2>The Sky Is Not <span>Limited</span></h2>
                         </div>
                         <div class="page-bread-crumb">
                             <span><a href="#">Home</a></span>
                             <span>.</span>
-                            <span class="page-active">Blog Details</span>
+                            <span class="page-active">The Sky Is Not Limited</span>
+                        </div> -->
+                        <div class="post-header">
+                            <h2 class="post-title">The Sky Is Not Limited</h2>
+                            <div class="post-meta">
+                                <a href="#" class="author"> By Admin</a>
+                                <a href="#" class="post-time">
+                                    <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <circle opacity="0.5" cx="12" cy="12" r="10" stroke="#1C274C" stroke-width="1.5"></circle> <path d="M12 8V12L14.5 14.5" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path> </g>
+                                    </svg>
+                                    <time datetime="P365D">January 17, 2017</time>
+                                </a>
+                                <a href="#" class="post-comment">
+                                    <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M10 22C14.4183 22 18 18.4183 18 14C18 9.58172 14.4183 6 10 6C5.58172 6 2 9.58172 2 14C2 15.2355 2.28008 16.4056 2.7802 17.4502C2.95209 17.8093 3.01245 18.2161 2.90955 18.6006L2.58151 19.8267C2.32295 20.793 3.20701 21.677 4.17335 21.4185L5.39939 21.0904C5.78393 20.9876 6.19071 21.0479 6.54976 21.2198C7.5944 21.7199 8.76449 22 10 22Z" stroke="#1C274C" stroke-width="1.5"/>
+                                        <path opacity="0.5" d="M18 14.5018C18.0665 14.4741 18.1324 14.4453 18.1977 14.4155C18.5598 14.2501 18.9661 14.1882 19.3506 14.2911L19.8267 14.4185C20.793 14.677 21.677 13.793 21.4185 12.8267L21.2911 12.3506C21.1882 11.9661 21.2501 11.5598 21.4155 11.1977C21.7908 10.376 22 9.46242 22 8.5C22 4.91015 19.0899 2 15.5 2C12.7977 2 10.4806 3.64899 9.5 5.9956" stroke="#1C274C" stroke-width="1.5"/>
+                                        <path opacity="0.5" d="M6.51828 14H6.52728M10.009 14H10.018M13.5 14H13.509" stroke="#1C274C" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                    </svg>
+                                    <span>2</span>
+                                </a>
+                            </div>
                         </div>
                     </div>            
                 </div>
@@ -76,24 +98,24 @@
         </nav>
         <!-- Blog Details -->
         <main id="main-content" class="main-content">
-            <div class="section-blog-single">
+            <div class="page-blog-single">
                 <div class="container">
                     <div class="row">
-                        <div class="col-lg-8 offset-lg-2 col-md-8 offset-md-2 col-sm-8 offset-sm-2 col-12">
+                        <article class="col-lg-8 offset-lg-2 col-md-8 offset-md-2 col-sm-8 offset-sm-2 col-12 post-single">
                             <!-- Blog Post Description -->
-                            <div class="blog-single">
-                                <div class="blog-post-format image-format">
+                            <div class="post-single-wrapper">
+                                <div class="post-thumbnail post-format image-format">
                                     <img src="https://placehold.co/1400x700" class="img-fluid img-responsive" alt="Post Image">
                                 </div>
-                                <div class="blog-header">
-                                    <h1 class="post-title text-capitalize"> The Sky Is Not Limited</h1>
+                                <!-- <div class="post-header">
+                                    <h1 class="post-title">The Sky Is Not Limited</h1>
                                     <div class="post-meta">
                                         <a href="#" class="author"> By Admin</a>
                                         <a href="#" class="post-time">
                                             <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                 <g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <circle opacity="0.5" cx="12" cy="12" r="10" stroke="#1C274C" stroke-width="1.5"></circle> <path d="M12 8V12L14.5 14.5" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path> </g>
                                             </svg>
-                                            <span>January 17, 2017</span>
+                                            <time datetime="P365D">January 17, 2017</time>
                                         </a>
                                         <a href="#" class="post-comment">
                                             <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -104,8 +126,8 @@
                                             <span>2</span>
                                         </a>
                                     </div>
-                                </div>
-                                <div class="blog-content">    
+                                </div> -->
+                                <div class="post-content">    
                                     <p class="drop-cap">Lorem eget consectetur sed, convallis at tellus. Sed porttitor lectus nibh. Quisque velit nisi, pretium ut lacinia in, elementum id enim. Cras ultricies ligula sed magna dictum porta. Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Vivamus suscipit tortor eget felis porttitor volutpat. Donec sollicitudin molestie malesuada. Cras ultricies ligula sed magna dictum porta. Curabitur arcu erat, accumsan id imperdiet et, porttitor at sem. Lorem ipsum dolor sit amet, consectetur adipiscing elit.</p>
                                     <blockquote>
                                         <p>Curabitur non nulla sit amet nisl tempus convallis quis ac lectus. Viamus suscipit tortor eget felis porttitor volutpat. Donec sollicitudin molestie malesuada. Praesent sapien massa.</p>
@@ -115,15 +137,17 @@
                                     </p>
                                     <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia Curae; Donec velit neque, auctor sit amet aliquam vel, ullamcorper sit amet ligula. Nulla quis lorem ut libero malesuada feugiat.
                                     </p>
-                                    <div class="post-widgets">
-                                        <div class="tag-cloud">
-                                            <a href="#">Photography.</a>
-                                            <a href="#">Stock.</a>
-                                            <a href="#">Premium.</a>
-                                            <a href="#">Origin.</a>
-                                            <a href="#">New Design.</a>
-                                        </div>
-                                        <div class="social-share-widget">
+                                </div>
+                                <div class="post-widgets">
+                                    <div class="tag-cloud">
+                                        <a href="#">Photography.</a>
+                                        <a href="#">Stock.</a>
+                                        <a href="#">Premium.</a>
+                                        <a href="#">Origin.</a>
+                                        <a href="#">New Design.</a>
+                                    </div>
+                                    <div class="social-share-widget">
+                                        <div class="social-share-widget-wrapper">
                                             <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
                                             <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
                                             <a href="#"><i class="fa-brands fa-linkedin-in"></i></a>
@@ -135,26 +159,24 @@
                             </div>
                             <!-- Blog Related Post -->
                             <div class="related-post">
-                                <div class="related-post-title">
-                                    <h3 style="">Related Post</h3>
-                                </div>
-                                <div class="row">
-                                    <article class="col-lg-4 col-md-4 col-sm-6 col-12 blog-box">
+                                <h3 class="title">You Might Also Like...</h3>
+                                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-3 row-cols-xl-3 g-1 g-lg-4 related-post-content">
+                                    <article class="col post-article">
                                         <div class="post-thumbnail">
                                             <a href="blog-details.html">
                                                 <img src="assets/images/blog/post-images/b1.jpg" class="img-fluid" alt="Old Car">
                                             </a>
                                         </div>
-                                        <div class="post-content">
+                                        <div class="post-header">
                                             <h4 class="post-title">
                                                 <a href="#">Top 10 Old Object History</a>
                                             </h4>
-                                            <div class="post-meta post-meta-list">
+                                            <div class="post-meta">
                                                 <a href="#" class="post-time">
                                                     <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                         <g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <circle opacity="0.5" cx="12" cy="12" r="10" stroke="#1C274C" stroke-width="1.5"></circle> <path d="M12 8V12L14.5 14.5" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path> </g>
                                                     </svg>
-                                                    <span>Apr 20, 2024</span>
+                                                    <time datetime="P365D">Apr 20, 2024</time>
                                                 </a>
                                                 <a href="#" class="post-comment">
                                                     <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -167,22 +189,22 @@
                                             </div>
                                         </div>
                                     </article>
-                                    <article class="col-lg-4 col-md-4 col-sm-6 col-12 blog-box">
+                                    <article class="col post-article">
                                         <div class="post-thumbnail">
                                             <a href="blog-details.html">
                                                 <img src="assets/images/blog/post-images/b2.jpg" class="img-fluid" alt="Nature and Man">
                                             </a>
                                         </div>
-                                        <div class="post-content">
+                                        <div class="post-header">
                                             <h4 class="post-title">
                                                 <a href="#">The Sky Is Not Limit</a>
                                             </h4>
-                                            <div class="post-meta post-meta-list">
+                                            <div class="post-meta">
                                                 <a href="#" class="post-time">
                                                     <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                         <g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <circle opacity="0.5" cx="12" cy="12" r="10" stroke="#1C274C" stroke-width="1.5"></circle> <path d="M12 8V12L14.5 14.5" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path> </g>
                                                     </svg>
-                                                    <span>Jan 18, 2019</span>
+                                                    <time datetime="P365D">Jan 18, 2019</time>
                                                 </a>
                                                 <a href="#" class="post-comment">
                                                     <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -195,22 +217,22 @@
                                             </div>
                                         </div>
                                     </article>
-                                    <article class="col-lg-4 col-md-4 col-sm-6 col-12 blog-box">
+                                    <article class="col post-article">
                                         <div class="post-thumbnail">
                                             <a href="blog-details.html">
                                                 <img src="assets/images/blog/post-images/b3.jpg" class="img-fluid" alt="Happy Boy">
                                             </a>
                                         </div>
-                                        <div class="post-content">
+                                        <div class="post-header">
                                             <h4 class="post-title">
                                                 <a href="#">The Story Is So Fuuny</a>
                                             </h4>
-                                            <div class="post-meta post-meta-list">
+                                            <div class="post-meta">
                                                 <a href="#" class="post-time">
                                                     <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                                         <g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <circle opacity="0.5" cx="12" cy="12" r="10" stroke="#1C274C" stroke-width="1.5"></circle> <path d="M12 8V12L14.5 14.5" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path> </g>
                                                     </svg>
-                                                    <span>Aug 28, 2016</span>
+                                                    <time datetime="P365D">Aug 28, 2016</time>
                                                 </a>
                                                 <a href="#" class="post-comment">
                                                     <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
@@ -227,77 +249,84 @@
                             </div>
                             <!-- Post Comments -->
                             <div class="blog-comments">
-                                <h3 style="">2 <span>Comments</span></h3>
-                                <ol class="comment-list">
-                                    <li class="comment-list-wrapper">
-                                        <article class="comment">   
-                                            <div class="comment-avatar">
-                                                <img src="assets/images/testimonial/testimonial-1.jpg" class="" alt="Commenter Image">
-                                            </div>
-                                            <div class="comment-content">
-                                                <div class="comment-meta">
-                                                    <span class="comment-author-name">Devid Rick</span>
-                                                    <span class="post-time">
-                                                        <time datetime="P365D">17 January, 2017 at 12:08 am</time>
-                                                    </span>
-                                                    <span class="reply">
-                                                        <a href="#">Reply</a>
-                                                    </span>
+                                <div class="comments">
+                                    <h3 class="title">2 Comments</h3>
+                                    <ol class="comment-list">
+                                        <li class="comment-list-wrapper">
+                                            <article class="comment">   
+                                                <div class="comment-avatar">
+                                                    <img src="assets/images/testimonial/testimonial-1.jpg" class="" alt="Commenter Image">
                                                 </div>
-                                                <div class="comment-text">
-                                                    <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Cras ultri ligul sed magna dictum porta. Donec rutrum congue leo eget malesuada.</p>
-                                                </div>
-                                            </div>
-                                        </article>
-                                        <ul class="comment-list-reply">
-                                            <li class="comment-list-wrapper">
-                                                <article class="comment">   
-                                                    <div class="comment-avatar">
-                                                        <img src="assets/images/testimonial/testimonial-1.jpg" class="" alt="Commenter Image">
+                                                <div class="comment-content">
+                                                    <div class="comment-meta-info">
+                                                        <div class="comment-meta">
+                                                            <span class="comment-author-name">Devid Rick</span>
+                                                            <span class="post-time">
+                                                                <time datetime="P365D">17 January, 2017 at 12:08 am</time>
+                                                            </span>
+                                                        </div>
+                                                        <span class="reply">
+                                                            <a href="#">Reply</a>
+                                                        </span>
                                                     </div>
-                                                    <div class="comment-content">
+                                                    <div class="comment-text">
+                                                        <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Cras ultri ligul sed magna dictum porta. Donec rutrum congue leo eget malesuada.</p>
+                                                    </div>
+                                                </div>
+                                            </article>
+                                            <ul class="comment-list-reply">
+                                                <li class="comment-list-wrapper">
+                                                    <article class="comment">   
+                                                        <div class="comment-avatar">
+                                                            <img src="assets/images/testimonial/testimonial-1.jpg" class="" alt="Commenter Image">
+                                                        </div>
+                                                        <div class="comment-content">
+                                                            <div class="comment-meta-info">
+                                                                <div class="comment-meta">
+                                                                    <span class="comment-author-name">John Doe</span>
+                                                                    <span class="post-time">
+                                                                        <time datetime="P365D">17 January, 2017 at 1:10 am</time>
+                                                                    </span>
+                                                                </div>
+                                                                <span class="reply">
+                                                                    <a href="#">Reply</a>
+                                                                </span>
+                                                            </div>
+                                                            <div class="comment-text">
+                                                                <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Cras ultri ligul sed magna dictum porta. Donec rutrum congue leo eget malesuada.</p>
+                                                            </div>
+                                                        </div>
+                                                    </article>
+                                                </li>
+                                            </ul>
+                                        </li>
+                                        <li class="comment-list-wrapper">
+                                            <article class="comment">   
+                                                <div class="comment-avatar">
+                                                    <img src="assets/images/testimonial/testimonial-1.jpg" class="" alt="Commenter Image">
+                                                </div>
+                                                <div class="comment-content">
+                                                    <div class="comment-meta-info">
                                                         <div class="comment-meta">
                                                             <span class="comment-author-name">John Doe</span>
                                                             <span class="post-time">
-                                                                <time datetime="P365D">17 January, 2017 at 1:10 am</time>
-                                                            </span>
-                                                            <span class="reply">
-                                                                <a href="#">Reply</a>
+                                                                <time datetime="P365D">17 January, 2017 at 3:40 am</time>
                                                             </span>
                                                         </div>
-                                                        <div class="comment-text">
-                                                            <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Cras ultri ligul sed magna dictum porta. Donec rutrum congue leo eget malesuada.</p>
-                                                        </div>
+                                                        <span class="reply">
+                                                            <a href="#">Reply</a>
+                                                        </span>
                                                     </div>
-                                                </article>
-                                            </li>
-                                        </ul>
-                                    </li>
-                                    <li class="comment-list-wrapper">
-                                        <article class="comment">   
-                                            <div class="comment-avatar">
-                                                <img src="assets/images/testimonial/testimonial-1.jpg" class="" alt="Commenter Image">
-                                            </div>
-                                            <div class="comment-content">
-                                                <div class="comment-meta">
-                                                    <span class="comment-author-name">John Doe</span>
-                                                    <span class="post-time">
-                                                        <time datetime="P365D">17 January, 2017 at 3:40 am</time>
-                                                    </span>
-                                                    <span class="reply">
-                                                        <a href="#">Reply</a>
-                                                    </span>
+                                                    <div class="comment-text">
+                                                        <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Cras ultri ligul sed magna dictum porta. Donec rutrum congue leo eget malesuada.</p>
+                                                    </div>
                                                 </div>
-                                                <div class="comment-text">
-                                                    <p>Praesent sapien massa, convallis a pellentesque nec, egestas non nisi. Cras ultri ligul sed magna dictum porta. Donec rutrum congue leo eget malesuada.</p>
-                                                </div>
-                                            </div>
-                                        </article>
-                                    </li>
-                                </ol>
-                                <!-- Comment Form -->
+                                            </article>
+                                        </li>
+                                    </ol>
+                                </div>
                                 <div id="comment-form" class="comment-form">
-                                    <h3>Leave A Reply</h3>
+                                    <h3 class="title">Leave A Reply</h3>
                                     <form class="comment-form-wrapper">
                                         <div class="row mb-4">
                                             <div class="col-lg-4">
@@ -331,18 +360,18 @@
                                                 </div>
                                             </div>
                                         </div>
-                                        <div class="row justify-content-start">
-                                            <div class="col-lg-12">
+                                        <div class="row">
+                                            <div class="col-lg-12 text-center">
                                                 <button type="submit" id="form-submit" class="btn btn-lg" data-wow-delay="1s">Post</button>
                                             </div>
                                         </div>
                                     </form>
                                 </div>
-                            </div> <!-- Comment Box -->
-                        </div>         
-                    </div> <!-- row -->
-                </div> <!-- container -->
-            </div> <!-- Page Blog Details -->
+                            </div>
+                        </article>         
+                    </div>
+                </div>
+            </div>
         </main>
         <!-- Footer -->
         <footer id="page-footer" class="page-footer">
@@ -558,6 +587,7 @@
         <script src="assets/js/typed.min.js"></script>
         <script src="assets/js/purecounter_vanilla.js"></script>
         <script src="assets/js/jquery.fitvids.js"></script>
+        <script src="assets/js/jquery.mb.YTPlayer.min.js"></script>
         <script src="assets/js/customization-panel.js"></script>
         <script src="assets/js/script.js"></script>
     </body>
