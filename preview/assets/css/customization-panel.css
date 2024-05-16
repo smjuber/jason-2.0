@@ -37,8 +37,8 @@
 }
 
 .control-panel-button:hover {
-    cursor: pointer;
-    background-color: rgba(233, 233, 233, 1.0);
+  cursor: pointer;
+  background-color: rgba(233, 233, 233, 1.0);
 }
 
 .control-panel-button:hover #loading-spinner {
@@ -53,7 +53,7 @@
   position: fixed;
   left: -300px;
   bottom: 0;
-  height: 67vh;
+  height: 68vh;
   width: 220px;
   background-color: #fff;
   padding: 15px;
@@ -112,11 +112,14 @@
 .template-control-panel h3 {
 	font-size: 15px;
 	margin-bottom: 10px;
+	color: #777;
 }
 
 .template-control-panel h4 {
-	font-size: 13px;
+	font-size: 14px;
+	color: #777;
 	margin-bottom: 10px;
+	letter-spacing: 1.5px;
 }
 
 .template-control-panel h3,
@@ -125,8 +128,9 @@
 }
 
 .panel-note p {
-	font-size: 12px;
+	font-size: 13px;
 	line-height: 1.2;
+	color: #121212;
 }
  
 .template-accent-colors,
@@ -231,6 +235,11 @@
 .background-color-switch label, 
 .text-direction-switch label {
 	margin:0;
+}
+
+.background-color-switch>span,
+.text-direction-switch>span {
+	color: #121212;
 }
 
 .background-color-switch>span:first-child,

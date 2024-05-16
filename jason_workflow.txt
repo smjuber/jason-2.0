@@ -7,20 +7,20 @@ Due Tasks-
 -- 04. Blog Grid & Page -------------------- Due: Post Date, Image and Title
 -- 05. Contact
 -- 06. Headers Background [Gradient, Particles, Video, Slider]
-07. Spacing, Font Style & Color
+-- 07. Spacing, Font Style & Color & Hover - 12:30 - 12:45
 
+08. Responsive - 2:30 - 3:00
+09. Themne Text Review [Except Description/Details] - 3:00 - 3:45
+10. Images - 5:00 - 6:00
+11. Proper Theming & Format [Table Of Contents, CSS oot, Rearrenge, Fonts, Color, RTL] - 7:00 - 10:00
 
-08. Images
-09. Responsive
-10. Proper Theming & Format [Table Of Contents, Rearrenge, Fonts, Color, RTL]
-11. Themne Text Review [Except Description/Details]
+12. Preview File & Product File - 10:00 - 10:45
+13. Final Review - 11:00 - 11:30
+14. Documentation - 12:00 - 02:00
 
-12. Preview File & Product File
-13. Final Review
-14. Documentation
-
-15. New Cntent for Themestore
-16. Upload
+15. New Content for Themestore [ Support-ChangeLog-Feature-Request -  Item Description, Features, Creddits ] - 02:15 - 04:00am
+-- 17. Setup & Upload - 10:00 - 11:00 
+18. Envato Upload - 12:00
 
 
 
@@ -79,8 +79,9 @@ Version - 2.0
 
 Version - 2.1 - May
 
-04. Services - Main
-05. Pricing - Main
+01. Services - Main
+02. Pricing - Main
+03. Pager for Portfolio & Blog [If Needed]
 
 Version - 2.2 - May
 01. Demo Preview Page - Tab Buttons (Multi Page/One Page)

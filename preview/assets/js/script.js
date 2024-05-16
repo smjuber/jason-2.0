@@ -35,7 +35,7 @@ jQuery(function($) { 'use strict';
         $(".highlight-last-word").html(function() {
             const highLightText = $(this).text().trim().split(' ');
             const highLightLastWord = highLightText.pop();
-            return highLightText.join(' ') + (highLightText.length > 0 ? ' <span class="title-last-word">' + highLightLastWord + '</span>' : highLightLastWord);
+            return highLightText.join(' ') + (highLightText.length > 0 ? ' <strong>' + highLightLastWord + '</strong>' : highLightLastWord);
         });
 
 
