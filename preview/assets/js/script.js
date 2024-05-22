@@ -190,7 +190,6 @@ jQuery(function($) { 'use strict';
 
         $('.video-popup, .map-popup').magnificPopup({
             type: 'iframe',
-            disableOn: 700,
             mainClass: 'mfp-fade',
             removalDelay: 150,
             preloader: false,
@@ -273,7 +272,7 @@ jQuery(function($) { 'use strict';
             infinite: true,
             speed: 500,
             cssEase: 'linear',
-            arrows: true,
+            arrows: false,
             autoplay: false,
             autoplaySpeed: 3000,
             pauseOnHover: true

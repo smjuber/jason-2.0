@@ -7,21 +7,20 @@ Due Tasks-
 -- 04. Blog Grid & Page -------------------- Due: Post Date, Image and Title
 -- 05. Contact
 -- 06. Headers Background [Gradient, Particles, Video, Slider]
--- 07. Spacing, Font Style & Color & Hover - 12:30 - 12:45
+-- 07. Spacing, Color - Font Style & Hover
 
-08. Responsive - 2:30 - 3:00
-09. Themne Text Review [Except Description/Details] - 3:00 - 3:45
-10. Images - 5:00 - 6:00
-11. Proper Theming & Format [Table Of Contents, CSS oot, Rearrenge, Fonts, Color, RTL] - 7:00 - 10:00
+08. Responsive - 08:00 - 10:30
+- 09. Theme Text Review [Except Description/Details] - 10:30 - 11:00
+10. Images collect & optimization - 11:00 - 12:00
+11. Proper Theming & Format [Table Of Contents, Structure-shorting-Rearrenge, CSS root, Fonts, Color, Background & RTL] - 12:00 - 02:30
 
-12. Preview File & Product File - 10:00 - 10:45
-13. Final Review - 11:00 - 11:30
-14. Documentation - 12:00 - 02:00
+12. Preview File & Product File - 02:45 - 03:30
+13. Final Review & Upload - 03:30 - 4:00
+14. Documentation - 04:30 - 06:00
 
-15. New Content for Themestore [ Support-ChangeLog-Feature-Request -  Item Description, Features, Creddits ] - 02:15 - 04:00am
--- 17. Setup & Upload - 10:00 - 11:00 
-18. Envato Upload - 12:00
-
+15. New Content for Themestore [ Support-ChangeLog-Feature-Request-Logo-Poster -  Item Description, Features, Creddits ] - 10:30 - 12:45
+-- 16. Setup & Upload
+17. Envato Upload - 01:00 PM
 
 
 
