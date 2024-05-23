@@ -76,27 +76,29 @@ Version - 2.0
 	PureCounter 			-  https://github.com/srexi/purecounterjs
 	MultiCountdown 			-  https://github.com/pablog1/JS-Multi-Countdown
 
-Version - 2.1 - May
-
+Version - 2.1 - June - 2
 01. Services - Main
-02. Pricing - Main
-03. Pager for Portfolio & Blog [If Needed]
+02. Pager for Portfolio
 
-Version - 2.2 - May
-01. Demo Preview Page - Tab Buttons (Multi Page/One Page)
-02. WooCommerce (Shop, Cart, Checkout, Order Success, My Account)
-03. WP Structure Followed [Shop & Blog]
+Version - 2.2 - June - 10
+01. Pricing - Main
+02. Pager for Blog
+03. WooCommerce (Shop, Cart, Checkout, Order Success, My Account)
+04. WP Structure Followed [Shop & Blog]
 
 Version - 2.3 - May
 01. Clients - Main 
 02. Team - Main
 03. FAQ - Main
-04. Elements - Bootstrap
+01. Demo Preview Page - Tab Buttons (Multi Page/One Page)
+
+------------------------------------
 
 Version - 2.4 - June
-02. Elements - More Elements
+04. Elements - Bootstrap
 
 Version - 2.5 - June
+02. Elements - More Elements
 Template By Category
 	- Photographer
 	- PhotoSwipe
