@@ -144,7 +144,7 @@ jQuery(function($) { 'use strict';
 
         // Fast Scroll For Navigation Menu
 
-        $('.single-page-nav-item').on('click', function (e) {
+        $('.home-page .single-page-nav-item').on('click', function (e) {
             var anchor = $(this);
             $('html, body').stop().animate({
                 scrollTop: $(anchor.attr('href')).offset().top

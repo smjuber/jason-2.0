@@ -443,7 +443,6 @@ header {
     .copyright-info {
       text-align: left;
     }
-
 }
 
 /****** Small Devices ( landscape phones, 576px and up ) ******/
@@ -453,5 +452,4 @@ header {
       padding-top: 90px;
       padding-bottom: 90px;
     }
-
 }

@@ -1,8 +1,8 @@
 /*
 Template:    Template Name - Template Category
-Author:      Agency Name
-Author URI:  https://agencyname.com
-Version:     1.0.0
+Author:      SMJUBER
+Author URI:  https://smjuber.site
+Version:     2.0
 Description: Documentaiton Page
 ---------------------------------------*/
 
@@ -13,7 +13,7 @@ Description: Documentaiton Page
 	// your code here
 
 	// Page scroll animation 
-	$('a.page-scroll').on("click", function (e) {
+	$('.page-scroll').on("click", function (e) {
         var anchor = $(this);
         $('html, body').stop().animate({
             scrollTop: $(anchor.attr('href')).offset().top

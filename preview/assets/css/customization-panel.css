@@ -315,10 +315,24 @@ input:checked + .toggle-slider:before {
 /** Extra Small Devices ( portrait phones, less than 576px ) **/
 @media only screen and ( max-width: 575.98px ) {
 
-.control-panel-button,
+	.control-panel-button,
   .template-control-panel {
     display: none;
   }
+
+}
+
+/****** Small & Medium Devices ( landscape phones, 576px and up ) ******/
+@media screen and ( min-width: 576px ) and ( max-width: 991.98px ) {
+
+	.control-panel-button {
+		width: 34px;
+		height: 34px;
+	}
+
+	.control-panel-button svg {
+		max-width: 22px;
+	}
 
 }
 
