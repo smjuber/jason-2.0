@@ -2,36 +2,35 @@
 *
 * ---------------------------------------------------------------------------
 *
-* Template :    Jason Multipurpose Template
-* Author :      SMJUBER
-* Author URI :  https://smjuber.site
-* Version :     2.0
-*
+* Template:     Jason Multipurpose Template
+* Author:       SMJUBER
+* Author URI:   https://smjuber.site
+* Version:      2.0
+* File:         Main Script
+* Last Update:  May 29, 2024
+* 
 * --------------------------------------------------------------------------- 
 *
 */
 
 /* Custom Js - All Pages */
 
-jQuery(function($) { 'use strict';
+jQuery(function($) { 
+    'use strict';
 
     $(document).ready(function () {
 
-        
-        // loader setting
-
+        // Preloader setting
         setTimeout(function() {
             $('body').addClass('loaded');
         }, 3500);
         
         
         // Video Background
-
         jQuery(".video-background").YTPlayer();
 
         
         // Last Word Style
-
         $(".highlight-last-word").html(function() {
             const highLightText = $(this).text().trim().split(' ');
             const highLightLastWord = highLightText.pop();
@@ -40,7 +39,6 @@ jQuery(function($) { 'use strict';
 
 
         // Isotope SetUp
-
         $('.portfolio-menu li').on('click', function(){
             $('.portfolio-menu li').removeClass('active-port');
             $(this).addClass('active-port');
@@ -60,27 +58,22 @@ jQuery(function($) { 'use strict';
 
 
         // Popover
-
         document.querySelectorAll('[data-bs-toggle="popover"]').forEach(popoverEl => new bootstrap.Popover(popoverEl))
     
 
         // Auto Height Home Page Size
-
+        screenheight();
         function screenheight() {
             var homePage = $('#page-header');
-
             homePage.css({
                 'height': $(window).height() + 'px'
             });
             return false;
         }
-
-        screenheight();
         $(window).resize(screenheight);
 
 
         // Navbar Auto Change
-
         $(window).on('scroll', function () {
             if ($(window).scrollTop() > 50) {
                 $('.main-navbar').removeClass('animated-header');           
@@ -92,9 +85,7 @@ jQuery(function($) { 'use strict';
 
 
         // Off Canvas Sidebar
-
         jasonOffCanvasSidebar();
-
         function jasonOffCanvasSidebar() {
             $('#sidebar-toggle').on('click', function(event) {
                 event.preventDefault();
@@ -115,7 +106,6 @@ jQuery(function($) { 'use strict';
         
 
         // Back To Top
-
         $(window).on('scroll', function(){
             if ($(this).scrollTop() > 100) {
                 $('.scroll-top').slideDown();
@@ -123,7 +113,6 @@ jQuery(function($) { 'use strict';
                 $('.scroll-top').slideUp();
             }
         });
-
         $('.scroll-top').on('click', function(){
             $('html, body').animate({scrollTop : 0},1000);
             return false;
@@ -131,7 +120,6 @@ jQuery(function($) { 'use strict';
 
 
         // Typed JS
-
         $('#type').typed({
             stringsElement: $('#in-details'),
             typeSpeed: 100,
@@ -143,7 +131,6 @@ jQuery(function($) { 'use strict';
 
 
         // Fast Scroll For Navigation Menu
-
         $('.home-page .single-page-nav-item').on('click', function (e) {
             var anchor = $(this);
             $('html, body').stop().animate({
@@ -154,12 +141,10 @@ jQuery(function($) { 'use strict';
 
 
         // Wow JS
-
         new WOW( {mobile: false} ).init(); 
 
 
         // PureCounter
-
         new PureCounter({
             selector: '.purecounter'
         });
@@ -175,19 +160,21 @@ jQuery(function($) { 'use strict';
         });
 
 
-        // Magnific Popup
-
+        /* Magnific Popup */
+        // Profile Gallery Slider Image
         $('.profile-gallery-slider-popup').magnificPopup({
             type:'image',
             gallery:{enabled:true}
         });
 
+        // Profile Gallery Masonry Grid Image
         $('.profile-gallery-masonry-popup').magnificPopup({
             type:'image',
             gallery:{enabled:true},
             zoom:{enabled: true, duration: 350}
         });
 
+        // Profile Gallery Video Popup & Contact Form Map Popup
         $('.video-popup, .map-popup').magnificPopup({
             type: 'iframe',
             mainClass: 'mfp-fade',
@@ -196,14 +183,13 @@ jQuery(function($) { 'use strict';
             fixedContentPos: false
         });
 
-        // Fit Vids
 
+        // Fit Vids
         var jasonPageBody = $( 'body' );
         jasonPageBody.fitVids();
 
 
         // Scroll Progress
-        
         var progressPath = document.querySelector('.progress-wrap path');
         var pathLength = progressPath.getTotalLength();
         progressPath.style.transition = progressPath.style.WebkitTransition = 'none';
@@ -234,8 +220,9 @@ jQuery(function($) { 'use strict';
             return false;
         });
 
-        // Header Slider Background
- 
+
+        /* Slick Slider */
+        // Header Slider
         $('.header-slider').slick({
             dots: false,
             infinite: true,
@@ -249,7 +236,6 @@ jQuery(function($) { 'use strict';
         });
 
         // Profile Galelry Slider
-
         var slickOpts = {
             slidesToShow: 1,
             slidesToScroll: 1,
@@ -266,7 +252,6 @@ jQuery(function($) { 'use strict';
         $('.profile-gallery-slider-wrapper').slick(slickOpts);
 
         // Testimonial Slider 
-
         $('.testimonial-slider').slick({
             dots: true,
             infinite: true,
@@ -278,41 +263,8 @@ jQuery(function($) { 'use strict';
             pauseOnHover: true
         });
 
-        // $('.portfolio-carousel').slick({
-        //     slidesToShow: 4,
-        //     slidesToScroll: 1,
-        //     dots: false,
-        //     arrows: true,
-        //     infinite: true,
-        //     speed: 500,
-        //     // fade: true,
-        //     cssEase: 'linear',
-        //     autoplay: true,
-        //     autoplaySpeed: 3000,
-        //     centerMode: true
-        //     // draggable: false,
-        //     // pauseOnHover: false,
-        //     // prevArrow: $('.prev-arrow'),
-        //     // nextArrow: $('.next-arrow')
-        // });
-
-        // $('.post-carousel').slick({
-        //     slidesToShow: 3,
-        //     slidesToScroll: 1,
-        //     dots: false,
-        //     arrows: true,
-        //     infinite: false,
-        //     speed: 500,
-        //     // fade: true,
-        //     cssEase: 'linear',
-        //     autoplay: false,
-        //     autoplaySpeed: 3000
-        //     // draggable: false,
-        //     // pauseOnHover: false
-        // });
-
     });
 
 });
 
-////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////////
+////////////////////////////////

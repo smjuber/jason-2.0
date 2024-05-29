@@ -3,26 +3,28 @@
 *
 * ---------------------------------------------------------------------------
 *
-* Template :    Jason Multipurpose Template
-* Author :      SMJUBER
-* Author URI :  https://smjuber.site
-* Version :     2.0
-*
+* Template:     Jason Multipurpose Template
+* Author:       SMJUBER
+* Author URI:   https://smjuber.site
+* Version:      2.0
+* File:         Demo Preview Script
+* Last Update:  May 29, 2024
+* 
+* 
 * --------------------------------------------------------------------------- 
 *
 */
 
 /* Custom Js */
 
-jQuery(function($) { 'use strict';
+jQuery(function($) { 
+    'use strict';
 
     $(document).ready(function () {
 
     	// Scroll Down
-    	
         var smjuberScrollDown = $('.scroll-down');
         var smjuberScrollUp = $('.scroll-progress');
-
         smjuberScrollDown.on('click', function(e) {
             e.preventDefault();
             $('html, body').animate({ scrollTop: $('#page-main').offset().top}, 1500, 'linear');
@@ -30,7 +32,6 @@ jQuery(function($) { 'use strict';
 
 
         // Scroll Progress
-
         var progressPath = document.querySelector('.progress-wrap path');
         var pathLength = progressPath.getTotalLength();
         progressPath.style.transition = progressPath.style.WebkitTransition = 'none';
@@ -60,6 +61,7 @@ jQuery(function($) { 'use strict';
             jQuery('html, body').animate({scrollTop: 0}, duration);
             return false;
         })
+
     });
 
 });

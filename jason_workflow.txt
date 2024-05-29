@@ -11,15 +11,35 @@ Due Tasks-
 
 -- 08. Responsive - 08:00 - 10:30
 -- 09. Checking
-10. Theme Text Review [Except Description/Details] - 10:30 - 11:00
-11. Images collect & optimization - 11:00 - 12:00
-12. Proper Theming & Format [Table Of Contents, Structure-shorting-Rearrenge, CSS root, Fonts, Color, Background & RTL] - 12:00 - 02:30
+-- 10. Theme Text Review [Except Description/Details] - 10:30 - 11:00 [Only Post & portfolio]
+-- 11. Images collect & optimization - 11:00 - 12:00 [Post, portfolio, tstimonial/commenter]
+12. Proper Theming & Format  
+	HTML Commenting,
+	JS Commenting,
+	Table Of Contents - CSS, 
+	Structure-shorting-Rearrenge - CSS, 
+	CSS root [Color, bg-color, font-size, font-weight, transition, box-shadow, margin, padding] - CSS,  
+	RTL - CSS
+
+	12:00 - 02:30
 
 13. Preview File & Product File - 02:45 - 03:30
 14. Final Review & Server Upload - 03:30 - 4:00
-15. Documentation - 04:30 - 06:00
+15. Documentation [
+					// Page Desing Review- 
+					// Credits- 
+					Other Content,
+					Images] - 04:30 - 06:00
 
-16. New Content for Themestore [ Support-ChangeLog-Feature-Request-Logo-Poster -  Item Description, Features, Creddits ] - 10:30 - 12:45
+16. New Content for Themestore [ Support card-
+								 ChangeLog card-
+								 Feature-Request card-
+								 Item Logo & Poster-  
+								 Item Description - 
+								 Features (Text)- 
+								 Credits
+								 Social Icons
+								 ] - 10:30 - 12:45
 -- 17. Setup & Upload
 18. Envato Upload - 01:00 PM
 
@@ -78,6 +98,7 @@ Version - 2.0
 Version - 2.1 - June - 2
 01. Services - Main
 02. Pager for Portfolio
+03. Video html - Video Plugin Latest Versin Check & Implement
 
 Version - 2.2 - June - 10
 01. Pricing - Main
