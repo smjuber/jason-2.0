@@ -13,11 +13,14 @@ Due Tasks-
 -- 09. Checking
 -- 10. Theme Text Review [Except Description/Details] - 10:30 - 11:00 [Only Post & portfolio]
 -- 11. Images collect & optimization - 11:00 - 12:00 [Post, portfolio, tstimonial/commenter]
-12. Proper Theming & Format  
-	HTML Commenting,
+12. Proper Theming & Format
+
+	// HTML Commenting,
 	JS Commenting,
 	Table Of Contents - CSS, 
+
 	Structure-shorting-Rearrenge - CSS, 
+
 	CSS root [Color, bg-color, font-size, font-weight, transition, box-shadow, margin, padding] - CSS,  
 	RTL - CSS
 
@@ -27,16 +30,19 @@ Due Tasks-
 14. Final Review & Server Upload - 03:30 - 4:00
 15. Documentation [
 					// Page Desing Review- 
-					// Credits- 
+					// Credits-
+
 					Other Content,
 					Images] - 04:30 - 06:00
 
-16. New Content for Themestore [ Support card-
+16. New Content for Themestore [ 
+								 Support card-
 								 ChangeLog card-
 								 Feature-Request card-
 								 Item Logo & Poster-  
 								 Item Description - 
 								 Features (Text)- 
+								 
 								 Credits
 								 Social Icons
 								 ] - 10:30 - 12:45
