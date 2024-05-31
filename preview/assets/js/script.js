@@ -44,14 +44,14 @@ jQuery(function($) {
             $(this).addClass('active-port');
         });
 
-        var $container = $('.portfolios-row');
+        const $container = $('.portfolios-row');
         $container.isotope({
           itemSelector: '.col',
           layoutMode: 'fitRows'
         });
         
         $('.portfolio-menu').on( 'click', 'a', function() {
-          var filterValue = $(this).attr('data-filter');
+          const filterValue = $(this).attr('data-filter');
           $container.isotope({ filter: filterValue });
           return false;
         });
@@ -64,7 +64,7 @@ jQuery(function($) {
         // Auto Height Home Page Size
         screenheight();
         function screenheight() {
-            var homePage = $('#page-header');
+            const homePage = $('#page-header');
             homePage.css({
                 'height': $(window).height() + 'px'
             });
@@ -132,7 +132,7 @@ jQuery(function($) {
 
         // Fast Scroll For Navigation Menu
         $('.home-page .single-page-nav-item').on('click', function (e) {
-            var anchor = $(this);
+            const anchor = $(this);
             $('html, body').stop().animate({
                 scrollTop: $(anchor.attr('href')).offset().top
             }, 1000);
@@ -185,28 +185,28 @@ jQuery(function($) {
 
 
         // Fit Vids
-        var jasonPageBody = $( 'body' );
+        const jasonPageBody = $( 'body' );
         jasonPageBody.fitVids();
 
 
         // Scroll Progress
-        var progressPath = document.querySelector('.progress-wrap path');
-        var pathLength = progressPath.getTotalLength();
+        const progressPath = document.querySelector('.progress-wrap path');
+        const pathLength = progressPath.getTotalLength();
         progressPath.style.transition = progressPath.style.WebkitTransition = 'none';
         progressPath.style.strokeDasharray = pathLength + ' ' + pathLength;
         progressPath.style.strokeDashoffset = pathLength;
         progressPath.getBoundingClientRect();
         progressPath.style.transition = progressPath.style.WebkitTransition = 'stroke-dashoffset 10ms linear';      
-        var updateProgress = function () {
-            var scroll = $(window).scrollTop();
-            var height = $(document).height() - $(window).height();
-            var progress = pathLength - (scroll * pathLength / height);
+        const updateProgress = function () {
+            const scroll = $(window).scrollTop();
+            const height = $(document).height() - $(window).height();
+            const progress = pathLength - (scroll * pathLength / height);
             progressPath.style.strokeDashoffset = progress;
         }
         updateProgress();
         $(window).scroll(updateProgress);   
-        var offset = 50;
-        var duration = 550;
+        const offset = 50;
+        const duration = 550;
         jQuery(window).on('scroll', function() {
             if (jQuery(this).scrollTop() > offset) {
                 jQuery('.progress-wrap').addClass('active-progress');
@@ -236,19 +236,19 @@ jQuery(function($) {
         });
 
         // Profile Galelry Slider
-        var slickOpts = {
-            slidesToShow: 1,
-            slidesToScroll: 1,
-            cssEase: 'linear',
-            speed: 700,
-            arrows: false,
-            autoplay: true,
-            autoplaySpeed: 3000,
-            dots: true,
-            customPaging: function(slick,index) {
+        const slickOpts = {
+              slidesToShow: 1,
+              slidesToScroll: 1,
+              cssEase: 'linear',
+              speed: 700,
+              arrows: false,
+              autoplay: true,
+              autoplaySpeed: 3000,
+              dots: true,
+              customPaging: function(slick,index) {
                 return '<a>' + (index + 1) + '</a>';
-            }
-        };
+              }
+            };
         $('.profile-gallery-slider-wrapper').slick(slickOpts);
 
         // Testimonial Slider 
@@ -258,7 +258,7 @@ jQuery(function($) {
             speed: 500,
             cssEase: 'linear',
             arrows: false,
-            autoplay: false,
+            autoplay: true,
             autoplaySpeed: 3000,
             pauseOnHover: true
         });

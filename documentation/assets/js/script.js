@@ -24,11 +24,11 @@ jQuery(function($) {
 
 		// Page scroll animation 
 		$('.page-scroll').on("click", function (e) {
-	        var anchor = $(this);
-	        $('html, body').stop().animate({
-	            scrollTop: $(anchor.attr('href')).offset().top
-	        }, 1000);
-	        e.preventDefault();
+			var anchor = $(this);
+	    	$('html, body').stop().animate({
+	    		scrollTop: $(anchor.attr('href')).offset().top
+	    	}, 1000);
+	    	e.preventDefault();
 	    });
 
 		// Popover

@@ -16,8 +16,8 @@ Due Tasks-
 12. Proper Theming & Format
 
 	// HTML Commenting,
-	JS Commenting,
-	Table Of Contents - CSS, 
+	// JS Commenting,
+	// Table Of Contents - CSS, 
 
 	Structure-shorting-Rearrenge - CSS, 
 
