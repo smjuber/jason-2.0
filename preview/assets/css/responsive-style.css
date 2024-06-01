@@ -40,7 +40,8 @@
         padding-left: 1.5rem;
         padding-right: 1.5rem;
     }
-    p {
+    p,
+    .form-group label {
         font-size: 15px;
     }
 
@@ -133,8 +134,8 @@
     /* About Details */
     
     .profile-gallery-slider .slick-dots {
-        top: 21%;
         right: 30px;
+        top: 21%;
     }
     .profile-gallery-slider .slick-dots li a {
         font-size: 55px;
@@ -149,8 +150,8 @@
         margin-bottom: 2rem;
     }
     .story-title {
-        margin-bottom: 15px;
         font-size: 20px;
+        margin-bottom: 15px;
     }
     .identity li > strong {
         font-size: 16px;
@@ -177,11 +178,11 @@
         margin-top: 2rem;
     }
     .portfolio-menu ul {
+        align-items: start;
         flex-direction: row;
         flex-wrap: wrap;
-        justify-content: start;
-        align-items: start;
         font-size: 14px;
+        justify-content: start;
     }
     .portfolio-menu ul li {
         margin-bottom: 5px;
@@ -199,8 +200,8 @@
         font-size: 24px;
     }
     .section-portfolio-single {
-        padding-top: 1.5rem;
         padding-bottom: 4.667rem;
+        padding-top: 1.5rem;
     }
     .portfolio-gallery .item,
     .portfolio-gallery {
@@ -268,8 +269,8 @@
     }
 
     .page-blog {
-        padding-top: 1.5rem;
         padding-bottom: 4.667rem;
+        padding-top: 1.5rem;
     }
     .page-blog .post-grid-style:last-child {
         margin-bottom: 0;
@@ -281,9 +282,9 @@
         font-size: 15px;
     }
     .pagination svg {
-        max-width: 18px;
         height: auto;
         margin-bottom: 2px;
+        max-width: 18px;
     }
 
     .hero .post-title {
@@ -293,16 +294,16 @@
         margin-top: 10px;
     }
     .section-blog-single {
-        padding-top: 1.5rem;
         padding-bottom: 4.667rem;
+        padding-top: 1.5rem;
     }
     .post-single-wrapper {
         margin-bottom: 40px;
     }
     .post-format {
+        margin-bottom: 15px;
         margin-left: 0;
         margin-right: 0;
-        margin-bottom: 15px;
         width: auto;
     }
     .post-single-wrapper .post-content blockquote {
@@ -310,8 +311,8 @@
         padding: 5px 0 5px 20px;
     }
     .post-widgets {
-        margin-top: 30px;
         align-items: start;
+        margin-top: 30px;
     }
     .post-widgets .tag-cloud a {
         font-size: 15px;
@@ -323,18 +324,19 @@
         font-size: 14px;
     }
     .post-widgets .social-share-widget svg {
-        max-width: 16px;
         margin-bottom: 4px;
+        max-width: 16px;
     }
+
     .related-post {
+        margin-bottom: 60px;
         margin-left: 0;
         margin-right: 0;
-        margin-bottom: 60px;
         width: auto;
     }
     .related-post .title {
-        padding-top: 40px;
         margin-bottom: 25px;
+        padding-top: 40px;
     }
     .related-post-content {
         padding-bottom: 40px;
@@ -348,6 +350,7 @@
     .related-post-content article:last-child {
         margin-bottom: 0;
     }
+
     .post-comments .title {
         margin-bottom: 28px;
     }
@@ -358,8 +361,8 @@
         margin-right: 15px;
     }
     .comment img {
-        width: 60px;
         height: 60px;
+        width: 60px;
     }
     .comment-meta-info {
         margin-bottom: 5px;
@@ -388,10 +391,6 @@
     .box-details address,
     .box-details p {
         margin-top: 15px;
-    }
-    .contact-form-wrapper .form-group label, 
-    .comment-form-wrapper .form-group label {
-        font-size: 15px;
     }
 
     /***** 404 Error Page *****/
@@ -433,8 +432,8 @@
         padding: 4.667rem 0;
     }
     footer .widget {
-        padding: 0;
         margin-bottom: 10px;
+        padding: 0;
     }
     .social-widget-footer a {
         font-size: 15px;
@@ -450,8 +449,8 @@
         width: 34px;
     }
     .progress-wrap svg:last-child {
-        top: 7px;
         left: 8px;
+        top: 7px;
     }
 
 }
@@ -464,7 +463,8 @@
 
     /* Bootstrap Reset */
 
-    p {
+    p,
+    .form-group label {
         font-size: 15px;
     }
 
@@ -491,7 +491,7 @@
     .off-canvas-sidebar-wrapper .topbar, 
     .off-canvas-sidebar-wrapper .menubar, 
     .off-canvas-sidebar-wrapper .widgets {
-    --bs-gutter-x: 1.5rem;
+        --bs-gutter-x: 1.5rem;
         padding: 20px 10px;
         padding-left: calc(var(--bs-gutter-x)* .5);
         padding-right: calc(var(--bs-gutter-x)* .5);
@@ -565,8 +565,8 @@
         margin-bottom: 2rem;
     }
     .story-title {
-        margin-bottom: 15px;
         font-size: 20px;
+        margin-bottom: 15px;
     }
     .identity li > strong {
         font-size: 16px;
@@ -608,12 +608,13 @@
     .post-comment {
         font-size: 12px;
     }
+
     .hero .portfolio-title {
         font-size: 27px;
     }
     .section-portfolio-single {
-        padding-top: 1.5rem;
         padding-bottom: 4.667rem;
+        padding-top: 1.5rem;
     }
     .portfolio-gallery .item,
     .portfolio-gallery {
@@ -681,8 +682,8 @@
     }
 
     .page-blog {
-        padding-top: 1.5rem;
         padding-bottom: 4.667rem;
+        padding-top: 1.5rem;
     }
     .pagination {
         margin-top: 30px;
@@ -691,25 +692,25 @@
         font-size: 15px;
     }
     .pagination svg {
-        max-width: 18px;
         height: auto;
         margin-bottom: 2px;
+        max-width: 18px;
     }
 
     .hero .post-title {
         font-size: 27px;
     }
     .section-blog-single {
-        padding-top: 1.5rem;
         padding-bottom: 4.667rem;
+        padding-top: 1.5rem;
     }
     .post-single-wrapper {
         margin-bottom: 40px;
     }
     .post-format {
+        margin-bottom: 15px;
         margin-left: 0;
         margin-right: 0;
-        margin-bottom: 15px;
         width: auto;
     }
     .post-single-wrapper .post-content blockquote {
@@ -717,8 +718,8 @@
         padding: 5px 0 5px 20px;
     }
     .post-widgets {
-        margin-top: 30px;
         align-items: start;
+        margin-top: 30px;
     }
     .post-widgets .tag-cloud a {
         font-size: 15px;
@@ -730,18 +731,19 @@
         font-size: 14px;
     }
     .post-widgets .social-share-widget svg {
-        max-width: 16px;
         margin-bottom: 4px;
+        max-width: 16px;
     }
+
     .related-post {
+        margin-bottom: 60px;
         margin-left: 0;
         margin-right: 0;
-        margin-bottom: 60px;
         width: auto;
     }
     .related-post .title {
-        padding-top: 40px;
         margin-bottom: 25px;
+        padding-top: 40px;
     }
     .related-post-content {
         padding-bottom: 40px;
@@ -755,6 +757,7 @@
     .related-post-content article:last-child {
         margin-bottom: 0;
     }
+
     .post-comments .title {
         margin-bottom: 28px;
     }
@@ -765,8 +768,8 @@
         margin-right: 15px;
     }
     .comment img {
-        width: 60px;
         height: 60px;
+        width: 60px;
     }
     .comment-meta-info {
         margin-bottom: 5px;
@@ -795,10 +798,6 @@
     .box-details address,
     .box-details p {
         margin-top: 15px;
-    }
-    .contact-form-wrapper .form-group label, 
-    .comment-form-wrapper .form-group label {
-        font-size: 15px;
     }
 
     /***** 404 Error Page *****/
@@ -840,8 +839,8 @@
         width: 34px;
     }
     .progress-wrap svg:last-child {
-        top: 7px;
         left: 8px;
+        top: 7px;
     }
 
 }
@@ -851,6 +850,12 @@
 @media screen and ( min-width: 768px ) and ( max-width: 991.98px ) {
 
     /***** Basic Style *****/
+
+    /* Bootstrap Reset */
+
+    .form-group label {
+        font-size: 15px;
+    }
 
     /* Plugins */
 
@@ -916,8 +921,8 @@
         padding-top: 2.25rem;
     }
     .profile-gallery-slider .slick-dots {
-        top: 21%;
         right: 30px;
+        top: 21%;
     }
     .profile-gallery-slider .slick-dots li a {
         font-size: 55px;
@@ -932,8 +937,8 @@
         margin-bottom: 2rem;
     }
     .story-title {
-        margin-bottom: 15px;
         font-size: 24px;
+        margin-bottom: 15px;
     }
     .identity li > strong {
         font-size: 16px;
@@ -978,8 +983,8 @@
         font-size: 32px;
     }
     .section-portfolio-single {
-        padding-top: 2.25rem;
         padding-bottom: 6.25rem;
+        padding-top: 2.25rem;
     }
     .portfolio-gallery .item,
     .portfolio-gallery {
@@ -998,6 +1003,7 @@
     .portfolio-details .portfolio-meta svg {
         margin-top: 1px;
     }
+
     .related-portfolio {
         margin-top: 65px;
     }
@@ -1037,8 +1043,8 @@
     }
 
     .page-blog {
-        padding-top: 2.25rem;
         padding-bottom: 6.25rem;
+        padding-top: 2.25rem;
     }
     .page-blog .post-grid-style:last-child {
         margin-bottom: 0;
@@ -1050,9 +1056,9 @@
         font-size: 16px;
     }
     .pagination svg {
-        max-width: 18px;
         height: auto;
         margin-bottom: 3px;
+        max-width: 18px;
     }
 
     .hero .post-title {
@@ -1062,16 +1068,16 @@
         margin-top: 10px;
     }
     .section-blog-single {
-        padding-top: 2.25rem;
         padding-bottom: 4.667rem;
+        padding-top: 2.25rem;
     }
     .post-single-w  rapper {
         margin-bottom: 40px;
     }
     .post-format {
+        margin-bottom: 15px;
         margin-left: -60px;
         margin-right: -60px;
-        margin-bottom: 15px;
         width: auto;
     }
     .post-single-wrapper .post-content blockquote {
@@ -1079,8 +1085,8 @@
         padding: 5px 0 5px 20px;
     }
     .post-widgets {
-        margin-top: 30px;
         align-items: start;
+        margin-top: 30px;
     }
     .post-widgets .tag-cloud a {
         font-size: 15px;
@@ -1092,26 +1098,27 @@
         font-size: 15px;
     }
     .post-widgets .social-share-widget svg {
-        max-width: 16px;
         margin-bottom: 4px;
+        max-width: 16px;
     }
+
     .related-post {
         margin-bottom: 60px;
-        width: 100vw;
-        max-width: 100vw;
         margin-left: calc(50% - 50vw);
+        max-width: 100vw;
+        width: 100vw;
     }
     .related-post:before {
         margin-left: calc(48% - 48vw);
     }
     .related-post .title {
-        padding-top: 40px;
         margin-bottom: 25px;
+        padding-top: 40px;
     }
     .related-post-content {
-        padding-bottom: 40px;
-        max-width: 95vw;
         margin-left: calc(50% - 47.5vw);
+        max-width: 95vw;
+        padding-bottom: 40px;
     }
     .related-post .post-header {
         padding-top: 15px;
@@ -1119,6 +1126,7 @@
     .related-post-content article:last-child {
         margin-bottom: 0;
     }
+
     .post-comments .title {
         margin-bottom: 28px;
     }
@@ -1129,8 +1137,8 @@
         margin-right: 15px;
     }
     .comment img {
-        width: 60px;
         height: 60px;
+        width: 60px;
     }
     .comment-meta-info {
         margin-bottom: 5px;
@@ -1159,10 +1167,6 @@
     .box-details address,
     .box-details p {
         margin-top: 15px;
-    }
-    .contact-form-wrapper .form-group label, 
-    .comment-form-wrapper .form-group label {
-        font-size: 15px;
     }
 
     /***** 404 Error Page *****/
@@ -1204,8 +1208,8 @@
         padding: 6.25rem 0;
     }
     footer .widget {
-        padding: 0;
         margin-bottom: 10px;
+        padding: 0;
     }
     .social-widget-footer a {
         font-size: 15px;
@@ -1221,8 +1225,8 @@
         width: 34px;
     }
     .progress-wrap svg:last-child {
-        top: 7px;
         left: 8px;
+        top: 7px;
     }
 
 }
@@ -1267,8 +1271,8 @@
         padding-top: 2.5rem;
     }
     .profile-gallery-slider .slick-dots {
-        top: 21%;
         right: 30px;
+        top: 21%;
     }
     .profile-gallery-slider .slick-dots li a {
         font-size: 55px;
@@ -1283,8 +1287,8 @@
         margin-bottom: 2rem;
     }
     .story-title {
-        margin-bottom: 15px;
         font-size: 24px;
+        margin-bottom: 15px;
     }
     .identity li > strong {
         font-size: 16px;
@@ -1326,24 +1330,25 @@
         padding-top: 2.50rem;
     }
     .post-format {
+        margin-bottom: 15px;
         margin-left: -160px;
         margin-right: -160px;
-        margin-bottom: 15px;
         width: auto;
     }
+
     .related-post {
         margin-bottom: 60px;
-        width: 100vw;
-        max-width: 100vw;
         margin-left: calc(50% - 50vw);
+        max-width: 100vw;
+        width: 100vw;
     }
     .related-post:before {
         margin-left: calc(48% - 48vw);
     }
     .related-post-content {
-        padding-bottom: 40px;
-        max-width: 95vw;
         margin-left: calc(50% - 47.5vw);
+        max-width: 95vw;
+        padding-bottom: 40px;
     }
 
     /***** Contact Section *****/
@@ -1401,14 +1406,14 @@
     .post-format {
         margin-left: -220px;
         margin-right: -220px;
-        width: calc(100% + 441px);
         max-width: 100vw;
+        width: calc(100% + 441px);
     }
     .related-post-content {
         margin-left: -40px;
         margin-right: -40px;
-        width: calc(100% + 83px);
         max-width: 100vw;
+        width: calc(100% + 83px);
     }
 
 }

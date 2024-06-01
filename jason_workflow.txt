@@ -18,33 +18,35 @@ Due Tasks-
 	// HTML Commenting,
 	// JS Commenting,
 	// Table Of Contents - CSS, 
-
-	Structure-shorting-Rearrenge - CSS, 
+	// Structure-shorting-Rearrenge - CSS, 
 
 	CSS root [Color, bg-color, font-size, font-weight, transition, box-shadow, margin, padding] - CSS,  
 	RTL - CSS
+
+	Demo Preview Page - Title with Verson Need to add
 
 	12:00 - 02:30
 
 13. Preview File & Product File - 02:45 - 03:30
 14. Final Review & Server Upload - 03:30 - 4:00
 15. Documentation [
-					// Page Desing Review- 
+					// Page Desing Review-             
 					// Credits-
 
-					Other Content,
+					Other Text &
 					Images] - 04:30 - 06:00
 
 16. New Content for Themestore [ 
-								 Support card-
+								 Get Suport & Feature Request Card
 								 ChangeLog card-
-								 Feature-Request card-
-								 Item Logo & Poster-  
+								 Social Icons - Facebook | Linkedin | Youtube
+
+								 - Item Logo & Poster-  
 								 Item Description - 
 								 Features (Text)- 
 								 
-								 Credits
-								 Social Icons
+								 - Credits
+
 								 ] - 10:30 - 12:45
 -- 17. Setup & Upload
 18. Envato Upload - 01:00 PM
