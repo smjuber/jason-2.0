@@ -203,11 +203,13 @@ _________________________________
 body {
     background-color: #fff;
     color: #000;
+    direction: ltr;
     font-family: 'Poppins', sans-serif;
-    font-size: 14px;
+    font-size: 16px;
     font-weight: 400;
     letter-spacing: 1px;
     line-height: 1.42857143;
+    text-align: left;
     vertical-align: baseline;
 }
 a {
@@ -263,9 +265,6 @@ mark,
 .mark {
     background-color: #ccc;
 }
-.title strong {
-    font-weight: 800;
-}
 blockquote {
     margin: 0 0 40px;
     padding: 0;
@@ -277,7 +276,7 @@ blockquote {
     background-color: #f4f4f4;
     border-radius: 0;
     color: #121212;
-    font-weight: normal;
+    font-weight: 400;
 }
 .btn {
     background-color: #121212;
@@ -322,6 +321,7 @@ canvas {
     left: 0;
     position: absolute;
     top: 0;
+    text-align: left;
     transition: 0.2s all;
 }
 .form-group input[type="text"],
@@ -339,6 +339,7 @@ canvas {
     letter-spacing: 2px;
     outline: none;
     padding: 5px 12px 5px 0;
+    text-align: left;
     word-spacing: 1px;
 }
 .form-group input[type="text"],
@@ -397,14 +398,13 @@ form button:active:focus {
     margin-bottom: 40px;
     text-transform: uppercase;
 }
+.title strong,
 .highlight-last-word strong {
     font-weight: 800;
 }
 .btn-gradient-box-shadow {
     -webkit-animation: GradientiFy 40s ease infinite;
     animation: GradientiFy 40s ease infinite;
-    -webkit-background-clip: text;
-    -webkit-text-fill-color: transparent;
     background: linear-gradient( 270deg, 
         rgba(220, 22, 126, 0.9), 
         rgba(28, 149, 220, 0.9), 
@@ -412,6 +412,8 @@ form button:active:focus {
         rgba(239, 153, 47, 0.9), 
         rgba(28, 149, 220, 0.9));
     background-size: 250% 250%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
     box-shadow: 0 0 20px 1px rgba(0, 0, 0, 0.11);
 }
 .btn-gradient-box-shadow:hover {
@@ -561,6 +563,7 @@ form button:active:focus {
 .off-canvas-sidebar-wrapper .menubar,
 .off-canvas-sidebar-wrapper .widgets {
     padding: 20px 15px ;
+    text-align: left;
 }
 .off-canvas-overlay {
     background: rgba(0, 0, 0, 0.8);
@@ -650,6 +653,7 @@ form button:active:focus {
     font-size: 18px;
     font-weight: 500;
     margin-bottom: 20px;
+    text-align: left;
 }
 
 /* Search Widget */
@@ -665,6 +669,7 @@ form button:active:focus {
     border: none;
     font-size: 16px;
     padding: 10px 0 10px 20px;
+    text-align: left;
     width: 87%;
 }
 .widget-search-box .search-box-wrapper button {
@@ -692,6 +697,7 @@ form button:active:focus {
 .widget-post-categories .post-category-list-wrapper {
     align-items: center;
     display: flex;
+    flex-direction: row;
     justify-content: space-between;
 }
 .widget-post-categories .post-category-list {
@@ -749,6 +755,7 @@ form button:active:focus {
 }
 .widget-recent-post .recent-post-content {
     display: inline-block;
+    text-align: left;
 }
 .widget-recent-post .recent-post-content .post-title {
     font-size: 14px;
@@ -2083,12 +2090,30 @@ form button:active:focus {
     font-weight: 400;
     text-transform: uppercase;
 }
-.post-time svg,
+/*.post-time svg,
 .post-comment svg {
     height: auto;
     margin: 0 3px 3px 0;
     max-width: 15px;
+}*/
+
+.post-time:before,
+.post-comment:before {
+    color: #7e7e7e;
+      display: inline-block;
+  text-rendering: auto;
+  -webkit-font-smoothing: antialiased;
+    font: var(--fa-font-regular);
 }
+
+.post-time:before {
+    content: '\f017';
+}
+
+.post-comment:before {
+    content: '\f086';
+}
+
 .post-meta a {
     margin-right: 8px;
 }
@@ -2148,7 +2173,6 @@ form button:active:focus {
 .page-not-found h1 {
     -webkit-animation: GradientiFy 40s ease infinite;
     animation: GradientiFy 40s ease infinite;
-    -webkit-background-clip: text;
     background: linear-gradient(270deg, 
         rgba(220, 22, 126, 0.9), 
         rgba(28, 149, 220, 0.9), 
@@ -2156,11 +2180,12 @@ form button:active:focus {
         rgba(239, 153, 47, 0.9), 
         rgba(28, 149, 220, 0.9));
     background-size: 250% 250%;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
     color: #121212;
     font-family: 'Poppins', sans-serif; 
     font-size: 220px; 
     font-weight: 600; 
-    -webkit-text-fill-color: transparent;
 }
 .error-page-back-button {
     border: none;

@@ -5,6 +5,17 @@ Description----------------------------------
 
 Features-------------------------------------
 
+- W3C Validate, SEO Friendly & COding Standard
+- Clean Code
+- Light & Dark Theme
+- Multiple Color Skin
+- RTL Support
+- Bootstrap 5 Supported
+- 100% Responsive
+- Multipurpose Structure
+- One & Multi Page
+- SVG Icon
+
 Credits--------------------------------------
 Framework, Fonts, Vector Graphics, Library & Plugins used in template
 

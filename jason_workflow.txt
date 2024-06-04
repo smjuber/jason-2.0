@@ -20,9 +20,16 @@ Due Tasks-
 	// Table Of Contents - CSS, 
 	// Structure-shorting-Rearrenge - CSS, 
 
-	CSS root [Color, bg-color, font-size, font-weight, transition, box-shadow, margin, padding] - CSS,  
-	RTL - CSS
+	CSS root [Color, bg-color, font-size, font-weight, transition, box-shadow, margin, padding] - CSS
 
+	font-size [small, medium, large, x large, huge]
+	font-family [primary, secondary]
+
+	Accent-Color []
+	Background [Light, Dark]
+
+	,  
+	RTL - CSS [Directional, Text-align, Float, Flexbox, Spacing If Needed] [Consider letter spacing, opacity/RGBA, ]
 	Demo Preview Page - Title with Verson Need to add
 
 	12:00 - 02:30
@@ -37,16 +44,13 @@ Due Tasks-
 					Images] - 04:30 - 06:00
 
 16. New Content for Themestore [ 
-								 Get Suport & Feature Request Card
-								 ChangeLog card-
-								 Social Icons - Facebook | Linkedin | Youtube
 
-								 - Item Logo & Poster-  
-								 Item Description - 
-								 Features (Text)- 
-								 
+								 - Item Logo & Poster  
+								 Item Description 
+								 - Features [Text]
 								 - Credits
-
+								 Support [Text][Email, Facebook Group, Item Comments]
+								 Changelog [Text]
 								 ] - 10:30 - 12:45
 -- 17. Setup & Upload
 18. Envato Upload - 01:00 PM
@@ -94,14 +98,7 @@ Version - 2.0
  	- Added:  Pure Counter Plugin Instead Of Counter UP JS Plugin
  	- Update: Several section and element style
  	- Update: Code Style
- 	- Added:  New Page - Comming soon
-
-	Carousel
-
-	// Credeits
-	Solar Line Duotone Icon -  https://www.svgrepo.com/collection/solar-line-duotone-icons/
-	PureCounter 			-  https://github.com/srexi/purecounterjs
-	MultiCountdown 			-  https://github.com/pablog1/JS-Multi-Countdown
+ 	- Added:  New Page - Home Page [Slider Background] & Comming soon
 
 Version - 2.1 - June - 2
 01. Services - Main
