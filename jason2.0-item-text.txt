@@ -3,79 +3,120 @@ Jason - Multipurpose Template
 
 Description----------------------------------
 
+<h3 id="item-description__jason-multipurpose-template">Jason Multipurpose Template</h3>
+<p>Jason is a multipurpose template for creating personal and corporate sites quickly and perfectly. The informative but clean and minimal design makes it quite usable. There are also versatile features, clean code, and good documentation that make it suitable for end-development.</p>
+
+
 Features-------------------------------------
 
-- W3C Validate, SEO Friendly & COding Standard
-- Clean Code
-- Light & Dark Theme
-- Multiple Color Skin
-- RTL Support
-- Bootstrap 5 Supported
-- 100% Responsive
-- Multipurpose Structure
-- One & Multi Page
-- SVG Icon
+<h3 id="item-description__features">Features</h3>
+<ul>
+      <li>W3C Validate, SEO Friendly & Coding Standard.</li>
+      <li>Clean Code.</li>
+      <li>Retina-Ready</li>
+      <li>Cross Browser Compatible.</li>
+      <li>Light & Dark Theme.</li>
+      <li>Multiple Color Skins</li>
+      <li>RTL Support.</li>
+      <li>Bootstrap 5 Supported.</li>
+      <li>100% Responsive.</li>
+      <li>Multipurpose Structure.</li>
+      <li>One & Multi Page.</li>
+      <li>SVG Icon.</li>
+      <li>Well Documentation.</li>
+</ul>
+
+
 
 Credits--------------------------------------
-Framework, Fonts, Vector Graphics, Library & Plugins used in template
 
-Framework
-	Bootstrap (5.3.3)
-	https://getbootstrap.com/
+<h3 id="item-description__credits">Credits</h3>
+<strong>Framework</strong>
+<ul>
+	<li><a href="https://getbootstrap.com/" rel="nofollow">Bootstrap (5.3.3)</a></li>
+</ul>
+<strong>Fonts</strong>
+<ul>
+	<li><a href="https://fonts.google.com/specimen/Poppins?selection.family=Lato:100,300,400,700,900&selection.subset=latin-ext&query=poppins" rel="nofollow">Poppins (Google font)</a></li>
+	<li><a href="https://fontawesome.com/" rel="nofollow">Font Awesome Free (For Icon Font)</a></li>
+</ul>
+<strong>Vector Graphics (SVG)</strong>
+<ul>
+	<li><a href="https://www.svgrepo.com/collection/solar-line-duotone-icons/" rel="nofollow">SVG Repo - Duo Tone Icons</a></li>
+</ul>
+<strong>Library</strong>
+<ul>
+	<li><a href="https://jquery.com/" rel="nofollow">jQuery (3.7.1)</a></li>
+</ul>
+<strong>Plugins</strong>
+<ul>
+	<li><a href="https://vincentgarreau.com/particles.js/" rel="nofollow">Particles</a></li>
+	<li><a href="https://wowjs.uk/" rel="nofollow">Wow</a></li>
+	<li><a href="https://isotope.metafizzy.co/" rel="nofollow">Isotope</a></li>
+	<li><a href="https://dimsemenov.com/plugins/magnific-popup/" rel="nofollow">Magnific-Popup</a></li>
+	<li><a href="https://github.com/davatron5000/FitVids.js" rel="nofollow">FitVids JS</a></li>
+	<li><a href="https://github.com/srexi/purecounterjs" rel="nofollow">Purecounter</a></li>
+	<li><a href="https://pupunzi.com/mb.components/mb.YTPlayer/demo/demo.html" rel="nofollow">Mb.YTPlayer</a></li>
+	<li><a href="https://mattboldt.com/demos/typed-js/" rel="nofollow">Typed</a></li>
+	<li><a href="https://kenwheeler.github.io/slick/" rel="nofollow">Slick Slider</a></li>
+	<li><a href="https://github.com/pablog1/JS-Multi-Countdown" rel="nofollow">JS Multi Countdown</a></li>
+</ul>
+<strong>Images (not included)</strong>
+<ul>
+	<li><a href="https://unsplash.com/" rel="nofollow">Unsplash</a></li>
+	<li><a href="https://www.freepik.com/" rel="nofollow">Freepik</a></li>
+</ul>
+<strong>Video (not included)</strong>
+<ul>
+	<li><a href="https://www.youtube.com/watch?v=C5j0YFYGmuE" rel="nofollow">Youtube Christian Sommer Channel</a></li>
+</ul>
 
-Fonts
-	Poppins (Google font)
-	https://fonts.google.com/specimen/Poppins?selection.family=Lato:100,300,400,700,900&selection.subset=latin-ext&query=poppins
 
-	Font Awesome Free (For Icon Font)
-	https://fontawesome.com/
 
-Vector Graphics (SVG)
-	SVG Repo - Duo Tone Icons
-	https://www.svgrepo.com/collection/solar-line-duotone-icons/
+Support--------------------------------------------------
 
-Library
-	jQuery (3.7.1)
-	https://jquery.com/
+<h3 id="item-description__support">Support</h3>
+<p><strong>Everyday</strong>, 7:00 to 20:00 <a href="https://www.timeanddate.com/time/zones/cet" rel="nofollow"><strong>CET</strong></a> time zones. The average response time on emails or comments is within 8 hours.</p>
+<p><a href="https://themeforest.net/item/jason-personal-portfolio-html-template/19172304/comments" rel="nofollow"><strong>Item Comments</strong></a> | <a href="mailto:hismjuber@gmail.com" rel="nofollow"><strong>SUPPORT BY EMAIL</strong></a> | <a href="https://www.facebook.com/groups/smjubersupport" rel="nofollow"><strong>FACEBOOK GROUP</strong></a></p>
 
-Plugins
-	Particles
-	https://vincentgarreau.com/particles.js/
 
-	Wow
-	https://wowjs.uk/
+Changelog------------------------------------------------
 
-	Isotope
-	https://isotope.metafizzy.co/	
+<h3 id="item-description__changelog">Changelog</h3>
+<p><strong>Version 2.0 - June 05, 2024</strong></p>
+<pre>
+- Updated: Framework - BS 5
+- Added:   New background style - Slider
+- Changed: Slick Slider JS plugin instead of Owl Carousel JS plugin
+- Added:   SVG Icons
+- Updated: Font Aweseom 6 - Free Version
+- Updated: Jquery Version
+- Changed: Pure Counter Plugin Instead Of Counter UP JS Plugin
+- Updated: Several Section and element style
+- Updated: Code Style
+- Added:   New Page - Home Page [Slider Background] & Comming soon
+- Added:   RTL Support
+- Added:   Dark Theme Style
+- Added:   Multiple Color Skins
+</pre>
+<p><strong>Version 1.3 - November 14, 2017</strong></p>
+<pre>
+- Added:   Video popup for portfolio section.
+- Updated: Bootstrap version, theme text content, and design.
+</pre>
+<p><strong>Version 1.2.5 - May 19, 2017</strong></p>
+<pre>
+- Added:   Blog list page.
+- Updated: Hamburger menu, page loader CSS style, blog section details, and theme text content.
+</pre>
+<p><strong>Version 1.2 - April 01, 2017</strong></p>
+<pre>
+- Added:   Portfolio details page, blog details page, and 404 error page. Blog and testimonial section on one page, CSS gradient style for home background style. Owl carousel jQuery plugin.
+- Removed: Static image home background style and Gradientify jQuery plugin.
+- Changed: About section HTML code, Bootstrap style, and documentation for making more readability.
+</pre>
+<p><strong>Version 1.0 - December 25, 2016</strong></p>
+<pre>
+- Initial Release!
+</pre>
 
-	Magnific-Popup
-	https://dimsemenov.com/plugins/magnific-popup/
-
-	FitVids JS
-	https://github.com/davatron5000/FitVids.js
-
-	Purecounter
-	https://github.com/srexi/purecounterjs
-
-	Mb.YTPlayer	
-	https://pupunzi.com/mb.components/mb.YTPlayer/demo/demo.html
-	
-	Typed
-	https://mattboldt.com/demos/typed-js/
-	
-	Slick Slider
-	https://kenwheeler.github.io/slick/
-	
-	JS Multi Countdown
-	https://github.com/pablog1/JS-Multi-Countdown
-
-Images (not included)
-	Unsplash
-	https://unsplash.com/
-
-	Freepik
-	https://www.freepik.com/
-
-Video (not included)
-	Youtube Christian Sommer Channel
-	https://www.youtube.com/watch?v=C5j0YFYGmuE
