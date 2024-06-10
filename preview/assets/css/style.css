@@ -14,105 +14,87 @@
 */
 
 
-/*
-_________________________________
-  
-  Color Usage (Hexadecimal Code)
-_________________________________
-
-1. #ffffff 
-2. #f4f4f4
-3. #cccccc
-4. #7e7e7e
-5. #121212 
-6. #000000
-_________________________________
-*/
-
-
 /*  Table Of Content
 -----------------------------------------
 
 01. Basic Style
-
-    1.1 Preloader
-    1.2 Bootstrap reset
+    1.1 Variables
+    1.2 Preloader
+    1.3 Bootstrap reset
             Typography
             Form
             Link
             List
             Button
             Media
-    
-    1.3 Plugins
-    1.4 Sidebar
-    1.5 Widgets
-
+    1.4 Plugins
+    1.5 Sidebar
+    1.6 Widgets
 02. Header
-
     2.1 Main Navigaiton
     2.2 Header Background
     2.3 Page Header
     2.4 Section Header
     2.5 Hero Section
-
 03. About Section
-
     3.1 About Details
-        
         3.1.1 Profile Gallery
         3.1.2 About Information
-    
     3.2 Features
-
 04. Portfolio Section
-
     4.1 Portfolio
-
         4.1.1 Portfolio Menu
         4.1.2 Portfolio Grid
         4.1.3 Portfolio Single
-            
             4.1.3.1 Portfolio Description
             4.1.3.2 Related Portfolio
-    
     4.2 Work Progress
     4.3 Testimonial
-        
         4.3.1 Testimonial Section Title
         4.3.2 Testimonial Slider
-
 05. Blog Section
-
     5.1 Post Grid
-
         5.1.1 Post Grid Section
         5.1.2 Post Grid Page
-    
     5.2 Post Single
-       
         5.2.1 Post Description
         5.2.2 Related Post
         5.2.3 Post Comments
         5.2.4 Post Comment Form
-
 06. Contact Section
-
     6.1 Contact Information
     6.2 Contact Comment Form
-
 07. 404 Error Page
 08. Comming Soon Page
 09. Footer
-
     09.1 Footer Content
-    09.2 Scroll To Top
+    09.2 Scroll To Top & Progress
+
 ---------------------------------------*/
 
 /* 01.  Basic Style
 ---------------------------------------*/
 
-/****** 1.1 Preloader ******/
+/****** 1.1 Variables ******/
+
+:root {
+
+    --font-family: "Poppins", sans-serif;
+    --font-family-alt: "Poppins", sans-serif;
+    --padding-section-y: 7.188rem;    
+    --color-light: #f4f4f4;
+    --color-light-gray: #ccc;
+    --color-gray: #7e7e7e;
+    --color-dark-gray: #232323;
+    --color-dark: #121212;
+    --color-accent-1: #000;
+    --color-accent-2: #000;
+    --color-accent-3: #000;
+}
+
+
+
+/****** 1.2 Preloader ******/
 
 #preloader {
     align-items: center;
@@ -169,7 +151,7 @@ _________________________________
 }
 
 #preloader .loader-section {
-    background: #000;
+    background-color: #000;
     height: 100%;
     position: fixed;
     top: 0;
@@ -211,13 +193,13 @@ _________________________________
     visibility: hidden;
 }
 
-/****** 1.2 Bootstrap Reset ******/
+/****** 1.3 Bootstrap Reset ******/
 
 body {
     background-color: #fff;
     color: #000;
     direction: ltr;
-    font-family: 'Poppins', sans-serif;
+    font-family: var(--font-family);
     font-size: 16px;
     font-weight: 400;
     letter-spacing: 1px;
@@ -240,19 +222,19 @@ a:focus,
 }
 
 ::selection {
-    background-color: #ccc;
+    background-color: var(--color-light-gray);
 }
 
 ::-moz-selection {
-    background-color: #ccc;
+    background-color: var(--color-light-gray);
 }
 
 img::selection {
-    background-color: #ccc;
+    background-color: var(--color-light-gray);
 }
 
 img::-moz-selection {
-    background-color: #ccc;
+    background-color: var(--color-light-gray);
 }
 
 h1, 
@@ -267,14 +249,14 @@ h6,
 .h4, 
 .h5, 
 .h6 {
-    color: #121212;
-    font-family: 'Poppins', sans-serif;
+    color: var(--color-dark);
+    font-family: var(--font-family);
     margin: 0;
 }
 
 p {
-    color: #121212;
-    font-family: 'Poppins', sans-serif;
+    color: var(--color-dark);
+    font-family: var(--font-family);
     font-size: 16px;
     line-height: 30px;
 }
@@ -286,7 +268,7 @@ small {
 
 mark, 
 .mark {
-    background-color: #ccc;
+    background-color: var(--color-light-gray);
 }
 
 blockquote {
@@ -299,18 +281,18 @@ blockquote {
 }
 
 .label {
-    background-color: #f4f4f4;
+    background-color: var(--color-light);
     border-radius: 0;
-    color: #121212;
+    color: var(--color-dark);
     font-weight: 400;
 }
 
 .btn {
-    background-color: #121212;
+    background-color: var(--color-dark);
     border: none;
     border-radius: 0;
     color: #fff;
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-family);
     font-size: 13px;
     font-weight: 500;
     letter-spacing: 2px;
@@ -327,13 +309,13 @@ blockquote {
 .btn.focus,
 .btn:active.focus,
 .btn.active.focus {
-    background-color: #121212;
+    background-color: var(--color-dark);
     opacity: 0.75;
     outline: 0;
 }
 
 .btn:hover {
-    background-color: #121212;
+    background-color: var(--color-dark);
     opacity: 0.75;
 }
 
@@ -348,7 +330,7 @@ canvas {
 }
 
 .form-group label {
-    color: #7e7e7e;
+    color: var(--color-gray);
     font-size: 16px;
     left: 0;
     position: absolute;
@@ -362,10 +344,10 @@ canvas {
 .form-group textarea {
     background-color: transparent;
     border: none;
-    border-bottom: 1px solid #ccc;
+    border-bottom: 1px solid var(--color-light-gray);
     border-radius: 0;
     box-shadow: none;
-    color: #121212;  
+    color: var(--color-dark);  
     font-family: 'Poppins', sans-serif;
     font-size: 16px;
     font-weight: 400;
@@ -382,7 +364,7 @@ canvas {
 }
 
 .form-group .focus-highlight {
-    background: #121212;
+    background-color: var(--color-dark);
     bottom: 0;
     content: "";
     display: block;
@@ -397,7 +379,7 @@ canvas {
 .form-group textarea:focus {
     border-radius: 0;
     box-shadow: none;
-    color: #121212; 
+    color: var(--color-dark); 
 }
 
 .form-control:focus ~ .focus-highlight, 
@@ -407,13 +389,13 @@ canvas {
 
 .form-control:focus~label,
 .hasValue~label {
-    color: #7e7e7e;
+    color: var(--color-gray);
     font-size: 11px;
     top: -12px;
 }
 
 form button {
-    background-color: #121212;
+    background-color: var(--color-dark);
     border: none;
     color: #fff;
     margin-top: 10px;
@@ -433,7 +415,7 @@ form button:active:focus {
 }
 
 .title {
-    color: #121212;
+    color: var(--color-dark);
     font-size: 20px;
     font-weight: 300;
     margin-bottom: 40px;
@@ -464,7 +446,7 @@ form button:active:focus {
     box-shadow: none;
 }
 
-/****** 1.3 PLugins ******/
+/****** 1.4 PLugins ******/
 
 /*** Popover ***/
 
@@ -530,7 +512,7 @@ form button:active:focus {
 
 #type {
     color: #fff;
-    font-family: 'Poppins', sans-serif;
+    font-family: var(--font-family);
     font-size: 90px;
     font-weight: 700;    
     line-height: 1.4;
@@ -573,7 +555,7 @@ form button:active:focus {
 }
 
 
-/***** 1.4 Sidebar *****/
+/***** 1.5 Sidebar *****/
 
 /*** Off Canvas Sidebar ***/
 
@@ -629,7 +611,7 @@ form button:active:focus {
 }
 
 .off-canvas-overlay {
-    background: rgba(0, 0, 0, 0.8);
+    background-color: rgba(0, 0, 0, 0.8);
     display: block;
     height: 100vh;
     opacity: 0;
@@ -660,7 +642,7 @@ form button:active:focus {
 /* Off Canvas Sidebar Topbar */
 
 .off-canvas-sidebar-wrapper .topbar {
-    background-color: #f4f4f4;
+    background-color: var(--color-light);
 }
 
 .off-canvas-sidebar-wrapper .topbar-wrapper {
@@ -671,7 +653,7 @@ form button:active:focus {
 }
 
 .off-canvas-sidebar-wrapper .topbar .brand-name {
-    color: #121212;
+    color: var(--color-dark);
     font-size: 18px;
     font-weight: 600;
 }
@@ -700,7 +682,7 @@ form button:active:focus {
 }
 
 .off-canvas-navmenu-item:hover {
-    color: #7e7e7e;
+    color: var(--color-gray);
 }
 
 /* Off Canvase Sidebar Widgets */
@@ -717,7 +699,7 @@ form button:active:focus {
     margin-bottom: 0;
 }
 
-/***** 1.5 Widgets *****/
+/***** 1.6 Widgets *****/
 
 /*** Widgets ***/
 
@@ -740,7 +722,7 @@ form button:active:focus {
 }
 
 .widget-search-box .search-box-wrapper input {
-    background: #f4f4f4;
+    background-color: var(--color-light);
     border: none;
     font-size: 16px;
     padding: 10px 0 10px 20px;
@@ -749,7 +731,7 @@ form button:active:focus {
 }
 
 .widget-search-box .search-box-wrapper button {
-    background-color: #f4f4f4;
+    background-color: var(--color-light);
     border: none;
     margin: 0;
     padding: 12px;
@@ -790,15 +772,15 @@ form button:active:focus {
 }
 
 .widget-post-categories .post-counter {
-    color: #7e7e7e;
+    color: var(--color-gray);
 }
 
 .widget-post-categories a:hover {
-    color: #7e7e7e;
+    color: var(--color-gray);
 }
 
 .widget-post-categories a:hover+.post-counter {
-    color: #121212;
+    color: var(--color-dark);
 }
 
 /* Recent Post Widget */
@@ -821,9 +803,9 @@ form button:active:focus {
 
 .widget-recent-post .post-image-wrapper .side-counter {
     align-items: center;
-    background-color: #f4f4f4;
+    background-color: var(--color-light);
     border-radius: 50px;
-    color: #121212;
+    color: var(--color-dark);
     display: flex;
     font-size: 10px;
     height: 20px;
@@ -850,7 +832,7 @@ form button:active:focus {
 }
 
 .widget-recent-post .recent-post-content .post-title a:hover {
-    color: #7e7e7e;
+    color: var(--color-gray);
 }
 
 /* Tag Cloud Widget */
@@ -866,15 +848,15 @@ form button:active:focus {
 }
 
 .widget-tag-cloud .tag-list a {
-    background-color: #f4f4f4;
-    color: #121212;
+    background-color: var(--color-light);
+    color: var(--color-dark);
     display: inline-block;
     font-size: 14px;
     padding: 6px 13px;
 }
 
 .widget-tag-cloud .tag-list a:hover {
-    background-color: #121212;
+    background-color: var(--color-dark);
     color: #fff;
 }
 
@@ -937,7 +919,7 @@ form button:active:focus {
 .navbar-nav>.active>a, 
 .navbar-nav>.active>a:focus, 
 .navbar-nav>.active>a:hover {
-    color: #ccc;
+    color: var(--color-light-gray);
 }
 
 .animated-header {
@@ -964,7 +946,7 @@ form button:active:focus {
 
 .single-page-nav-menu > li > a {
     color: #000;
-    font-family: 'Poppins', sans-serif;
+    font-family: var(--font-family);
     font-size: 15px;
     font-weight: 500;
     letter-spacing: 1px;
@@ -995,7 +977,7 @@ form button:active:focus {
 
 .single-page-nav-menu li:focus {
     background-color: transparent;
-    color: #f4f4f4;
+    color: var(--color-light);
 }
 
 .single-page-nav .dropdown-menu {
@@ -1005,19 +987,19 @@ form button:active:focus {
 
 .single-page-nav .navbar-nav > .open > a {
     background-color: transparent;
-    color: #f4f4f4;
+    color: var(--color-light);
 }
 
 .single-page-nav .navbar-nav > .open > a:focus,
 .single-page-nav .navbar-nav > .open > a:hover {
     background-color: transparent;
-    color: #f4f4f4;
+    color: var(--color-light);
 }
 
 .navbar-brand-wrapper a {
-    color: #121212;
+    color: var(--color-dark);
     display: flex;
-    font-family: 'Poppins', sans-serif;
+    font-family: var(--font-family);
     font-size: 24px; 
     font-weight: 700;
 }
@@ -1043,7 +1025,7 @@ form button:active:focus {
 }
 
 .menu-icon {
-    background: #000;
+    background-color: #000;
     display: block;
     height: 2px;
     position: relative;
@@ -1052,7 +1034,7 @@ form button:active:focus {
 }
 
 .menu-icon:before {
-    background: #000;
+    background-color: #000;
     content: '';
     height: 2px;
     position: absolute;
@@ -1062,7 +1044,7 @@ form button:active:focus {
 }
 
 .menu-icon:after {
-    background: #000;
+    background-color: #000;
     content: '';
     height: 2px;
     position: absolute;
@@ -1267,7 +1249,7 @@ form button:active:focus {
 /* Home Page Sections */
 
 .home-page > main > section {
-    padding: 7.188rem 0;
+    padding: var(--padding-section-y) 0;
 }
 
 /***** 2.4 Section Header *****/
@@ -1275,7 +1257,7 @@ form button:active:focus {
 /*** Section Title ***/
 
 .section-title-wrapper h2 {
-    font-family: 'Poppins', sans-serif;
+    font-family: var(--font-family);
     font-size: 36px;
     font-weight: 300;
     margin: 0;
@@ -1288,7 +1270,7 @@ form button:active:focus {
 }
 
 .section-title-wrapper p {
-    color: #7e7e7e;
+    color: var(--color-gray);
     font-size: 13px;
     font-weight: 500;
     line-height: 1.6;
@@ -1321,8 +1303,8 @@ form button:active:focus {
     text-align: right;
 }
 
-.page-bread-crumb span{
-    color: #ccc;
+.page-bread-crumb span {
+    color: var(--color-light-gray);
     font-size: 14px;
     font-weight: 500;
     text-transform: uppercase;
@@ -1333,16 +1315,15 @@ form button:active:focus {
 }
 
 .page-bread-crumb span a {
-    color: #ccc;
+    color: var(--color-light-gray);
 }
 
 .page-bread-crumb span a:hover {
-    color: #7e7e7e;
+    color: var(--color-gray);
 }
 
-
 .page-bread-crumb .page-active {
-    color: #7e7e7e;
+    color: var(--color-gray);
 }
 
 
@@ -1400,10 +1381,7 @@ form button:active:focus {
     line-height: 1;
 }
 
-.profile-gallery-slider .slick-dots .slick-active a {
-    color: rgba(255, 255, 255, 1.0);
-}
-
+.profile-gallery-slider .slick-dots .slick-active a,
 .profile-gallery-slider .slick-dots li a:hover {
     color: rgba(255, 255, 255, 1.0);
 }
@@ -1479,7 +1457,7 @@ form button:active:focus {
 }
 
 .my-short-details .nav-pills {
-    border-bottom: 1px solid #f4f4f4;
+    border-bottom: 1px solid var(--color-light);
     display: flex;
     margin-bottom: 30px;
 }
@@ -1489,19 +1467,19 @@ form button:active:focus {
 }
 
 .my-short-details .nav-pills > li > .active {
-    background-color: transparent;  
-    border-bottom: 1px solid #7e7e7e;
+    background-color: transparent;
+    border-bottom: 1px solid var(--color-gray);
     border-radius: 0;
-    color: #121212;
+    color: var(--color-dark);
 }
 
 .my-short-details .nav-pills > li > a {
     background-color: transparent;
     border-bottom: 1px solid transparent; 
     border-radius: 0;
-    color: #7e7e7e;
+    color: var(--color-gray);
     display: inline-block;
-    font-family: 'Poppins', sans-serif;
+    font-family: var(--font-family);
     font-size: 16px;
     font-weight: 500;
     letter-spacing: 1px;
@@ -1510,7 +1488,7 @@ form button:active:focus {
 }
 
 .my-short-details .nav-pills > li > a:hover {
-    border-bottom: 1px solid #7e7e7e;
+    border-bottom: 1px solid var(--color-gray);
 }
 
 .my-short-details .nav-pills > li {
@@ -1529,7 +1507,7 @@ form button:active:focus {
 }
 
 .story-title {
-    font-family: 'Poppins', sans-serif;
+    font-family: var(--font-family);
     font-weight: 600;
     margin-bottom: 20px;
 }
@@ -1551,7 +1529,7 @@ form button:active:focus {
 }
 
 .identity li > strong {
-    color: #7e7e7e;
+    color: var(--color-gray);
     display: block;
     font-size: 18px;
     font-weight: 500;
@@ -1559,7 +1537,7 @@ form button:active:focus {
 }
 
 .identity li > span {
-    color: #121212;
+    color: var(--color-dark);
     font-size: 16px;
 }
 
@@ -1576,7 +1554,7 @@ form button:active:focus {
 /***** 3.2 Features *****/
 
 .features {
-    background-color: #f4f4f4;
+    background-color: var(--color-light);
     margin-top: 5rem;
     padding: 5rem 0;
 }
@@ -1604,8 +1582,8 @@ form button:active:focus {
 }
 
 .feature-title {
-    color: #121212;
-    font-family: 'Poppins', sans-serif;
+    color: var(--color-dark);
+    font-family: var(--font-family);
     font-size: 14px;
     font-weight: 600;
     letter-spacing: 1px;
@@ -1615,7 +1593,7 @@ form button:active:focus {
 }
 
 .feature-details {
-    color: #121212;
+    color: var(--color-dark);
     font-weight: 400;
     letter-spacing: 1px;
     line-height: 1.5;
@@ -1643,7 +1621,7 @@ form button:active:focus {
 
 .portfolio-menu ul {
     display: flex;
-    font-family: 'Poppins', sans-serif;
+    font-family: var(--font-family);
     font-size: 15px;
     font-weight: 500;
     justify-content: center;
@@ -1662,8 +1640,8 @@ form button:active:focus {
 }
 
 .portfolio-menu a {
-    background: transparent;
-    color: #7e7e7e;
+    background-color: transparent;
+    color: var(--color-gray);
     display: inline-block;
     text-decoration: none;
     text-transform: capitalize;
@@ -1671,7 +1649,7 @@ form button:active:focus {
 
 .portfolio-menu a:hover,
 .active-port > a {
-    color: #121212;
+    color: var(--color-dark);
 }
 
 /*** 4.1.2 Portfolio Grid ***/
@@ -1709,7 +1687,7 @@ form button:active:focus {
 }
 
 .portfolio-header .portfolio-title {
-    color: #121212;
+    color: var(--color-dark);
     font-size: 20px;
     font-weight: 500;
     transition: all 0.2s ease-in-out;
@@ -1736,19 +1714,13 @@ form button:active:focus {
 }
 
 .hero .portfolio-meta time {
-    color: #ccc;
-}
-
-.hero .portfolio-meta svg path, 
-.hero .portfolio-meta svg circle {
-    stroke: #ccc;
+    color: var(--color-light-gray);
 }
 
 /** 4.1.3.1 Portoflio Description **/
 
 .section-portfolio-single {
-    padding-bottom: 7.188rem;
-    padding-top: 7.188rem;
+    padding: var(--padding-section-y) 0;
 }
 
 .portfolio-gallery .item {
@@ -1765,7 +1737,7 @@ form button:active:focus {
 
 .portfolio-description h3,
 .portfolio-description p {
-    font-family: 'Poppins', sans-serif; 
+    font-family: var(--font-family);
 }
 
 .portfolio-description h3 {
@@ -1792,30 +1764,25 @@ form button:active:focus {
 
 .portfolio-details .portfolio-meta span,
 .portfolio-details .portfolio-meta a {
-    color: #121212;
+    color: var(--color-dark);
     font-size: 16px;
     line-height: 20px;
     padding-bottom: 5px;
     padding-right: 8px;
 }
 
-.portfolio-details .portfolio-meta span,
-.portfolio-details .portfolio-meta a {
-    color: #121212;
-}
-
 .portfolio-details .portfolio-meta .element-list-wrapper:hover a,
 .portfolio-details .portfolio-meta .social-share-widget-wrapper:hover a {
-    color: #7e7e7e;
+    color: var(--color-gray);
 }
 
 .portfolio-details .portfolio-meta .element-list-wrapper a:hover,
 .portfolio-details .portfolio-meta .social-share-widget-wrapper a:hover {
-    color: #121212;
+    color: var(--color-dark);
 }
 
 .portfolio-details .portfolio-meta .client-site a:hover {
-    color: #7e7e7e;
+    color: var(--color-gray);
 }
 
 .portfolio-details .portfolio-meta svg {
@@ -1840,7 +1807,7 @@ form button:active:focus {
 }
 
 .portfolio-details .social-share-widget-wrapper a {
-    color: #7e7e7e;
+    color: var(--color-gray);
     padding-right: 0;
 }
 
@@ -1849,7 +1816,7 @@ form button:active:focus {
 }
 
 .portfolio-details .social-share-widget-wrapper a:hover {
-    color: #121212;
+    color: var(--color-dark);
 }
 
 /** 4.1.3.2 Related Portfolio **/
@@ -1865,21 +1832,21 @@ form button:active:focus {
 /***** 4.2 Work Progress *****/
 
 .work-progress {
-    background-color: #f4f4f4; 
+    background-color: var(--color-light); 
     margin-top: 5rem;
     padding: 5rem 0;
 }
 
 .purecounter {
-    color: #121212;
-    font-family: 'Poppins', sans-serif;
+    color: var(--color-dark);
+    font-family: var(--font-family);
     font-size: 60px;
     font-weight: 100;
     line-height: 1.4;
 }
 
 .counter p {
-    color: #121212;
+    color: var(--color-dark);
     font-size: 18px;
     font-weight: 500;
     margin-bottom: 0;
@@ -1899,13 +1866,13 @@ form button:active:focus {
 }
 
 .testimonials .section-title h2 {
-    color: #121212;
+    color: var(--color-dark);
     font-size: 48px;
     line-height: 1.4;
 }
 
 .testimonials .section-title strong {
-    color: #7e7e7e;
+    color: var(--color-gray);
 }
 
 /*** 4.3.2 Testimonial Slider ***/
@@ -1940,13 +1907,13 @@ form button:active:focus {
 }
 
 .testimonial-slider .client-info a {
-    color: #121212; 
+    color: var(--color-dark); 
     display: block;
     font-weight: 700;
 }
 
 .testimonial-slider .client-info a:hover {
-    color: #7e7e7e;
+    color: var(--color-gray);
 }
 
 .testimonial-slider img {
@@ -1972,7 +1939,7 @@ form button:active:focus {
 ---------------------------------------*/
        
 .section-blog {
-    background-color: #f4f4f4;
+    background-color: var(--color-light);
 }
 
 /***** 5.1 Post Grid *****/
@@ -2021,14 +1988,14 @@ form button:active:focus {
 
 .blog-post .post-title a,
 .related-post .post-title a {
-    color: #121212;
+    color: var(--color-dark);
     font-size: 20px;
     transition: color ease-in-out 0.3s;
 }
 
 .blog-post .post-title a:hover,
 .related-post .post-title a:hover {
-    color: #7e7e7e;
+    color: var(--color-gray);
 }
 
 .blog-post .post-excerpt p {
@@ -2045,8 +2012,8 @@ form button:active:focus {
 }
 
 .load-more-button a {
-    background: #fff;
-    color: #121212;
+    background-color: #fff;
+    color: var(--color-dark);
     display: inline-block;
     opacity: 0.5;
 }
@@ -2102,7 +2069,7 @@ form button:active:focus {
 }
 
 .pagination .page-item .page-link {
-    color: #7e7e7e;
+    color: var(--color-gray);
     font-size: 18px;
     font-weight: 500;
     transition: 0.3s linear;
@@ -2126,7 +2093,7 @@ form button:active:focus {
 
 .pagination .page-item > .active {
     background-color: transparent;
-    color: #121212;
+    color: var(--color-dark);
 }
 
 .pagination .page-item > .active:hover {
@@ -2147,7 +2114,7 @@ form button:active:focus {
 }
 
 .hero .post-meta a {
-    color: #ccc;
+    color: var(--color-light-gray);
 }
 
 .hero .post-meta svg path,
@@ -2158,8 +2125,7 @@ form button:active:focus {
 /*** 5.2.1 Post Description ***/
 
 .section-blog-single {
-    padding-bottom: 7.188rem;
-    padding-top: 7.188rem;
+    padding: var(--padding-section-y) 0;
 }
 
 .post-format {
@@ -2180,7 +2146,7 @@ form button:active:focus {
 }
 
 .post-single-wrapper .post-content blockquote {
-    border-left: 10px solid #f4f4f4;
+    border-left: 10px solid var(--color-light);
     font-weight: 700; 
     margin: 40px 0; 
     padding: 10px 0 10px 30px;
@@ -2201,7 +2167,7 @@ form button:active:focus {
 }
 
 .tag-cloud a {
-    color: #7e7e7e; 
+    color: var(--color-gray); 
     font-size: 16px;
     font-weight: 500;
     line-height: 24px;
@@ -2209,7 +2175,7 @@ form button:active:focus {
 }
 
 .tag-cloud a:hover {
-    color: #121212;
+    color: var(--color-dark);
 }
 
 /* Single Post Social Share */
@@ -2219,7 +2185,7 @@ form button:active:focus {
 }
 
 .social-share-widget a {
-    color: #7e7e7e; 
+    color: var(--color-gray); 
     font-size: 16px;
     line-height: 24px;
     margin-right: 15px;
@@ -2230,11 +2196,11 @@ form button:active:focus {
 }
 
 .social-share-widget a:hover {
-    color: #121212; 
+    color: var(--color-dark); 
 }
 
 .post-widgets .social-share-widget svg path {
-    stroke: #ccc;
+    stroke: var(--color-light-gray);
 }    
 
 /*** 5.2.2 Related Post ***/
@@ -2249,7 +2215,7 @@ form button:active:focus {
 }
 
 .related-post:before {
-    background: #f4f4f4;
+    background-color: var(--color-light);
     bottom: auto;
     content: "";
     height: 100%;
@@ -2329,13 +2295,13 @@ form button:active:focus {
 }
 
 .comment-content .reply a {
-    color: #121212;
+    color: var(--color-dark);
     font-weight: 600;
     text-transform: uppercase;
 }
 
 .comment-content .reply a:hover {
-    color: #7e7e7e;
+    color: var(--color-gray);
 }
 
 .comment img {
@@ -2364,7 +2330,7 @@ form button:active:focus {
 .author,
 .post-time,
 .post-comment {
-    color: #7e7e7e;
+    color: var(--color-gray);
     font-size: 14px;
     font-weight: 400;
     text-transform: uppercase;
@@ -2372,7 +2338,7 @@ form button:active:focus {
 
 .post-time:before,
 .post-comment:before {
-    color: #7e7e7e;
+    color: var(--color-gray);
     display: inline-block;
     -webkit-font-smoothing: antialiased;
     font: var(--fa-font-regular);
@@ -2423,13 +2389,13 @@ form button:active:focus {
 }
 
 .box-details a {
-    color: #121212;
-    font-family: 'Poppins', sans-serif;
+    color: var(--color-dark);
+    font-family: var(--font-family);
     font-weight: 400;
 }
 
 .box-details a:hover {
-    color: #7e7e7e;
+    color: var(--color-gray);
 }
 
 /***** 6.2 Contact Form *****/
@@ -2443,7 +2409,7 @@ form button:active:focus {
 ---------------------------------------*/
 
 .page-not-found p {
-    color: #7e7e7e;
+    color: var(--color-gray);
     font-size: 16px;
     font-weight: 400; 
     margin: 10px 0;
@@ -2462,15 +2428,15 @@ form button:active:focus {
     background-size: 250% 250%;
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
-    color: #121212;
-    font-family: 'Poppins', sans-serif; 
+    color: var(--color-dark);
+    font-family: var(--font-family);
     font-size: 220px; 
     font-weight: 600; 
 }
 
 .error-page-back-button {
     border: none;
-    color: #7e7e7e;
+    color: var(--color-gray);
     font-size: 14px;
     line-height: 1.4;
     margin-top: 10px;
@@ -2480,16 +2446,6 @@ form button:active:focus {
 
 .error-page-back-button:hover {
     color: #fff;
-}
-
-.error-page-back-button svg {
-    height: auto;
-    margin-bottom: 4px;
-    max-width: 20px;
-}
-
-.error-page-back-button:hover svg {
-    margin-right: 5px;
 }
 
 
@@ -2535,14 +2491,14 @@ form button:active:focus {
 
 .section-comming-soon-status a {
     background-color: #fff;
-    color: #121212;
+    color: var(--color-dark);
     display: inline-block;
     font-size: 16px;
     padding: 8px 14px;
 }
 
 .section-comming-soon-status a:hover {
-    background-color: #121212;
+    background-color: var(--color-dark);
     color: #fff;
     transition: 0.3s linear;
 }
@@ -2563,7 +2519,7 @@ timer > div:last-child {
 timer span,
 timer p {
     color: #fff;
-    font-family: 'Poppins', sans-serif;
+    font-family: var(--font-family);
     text-align: center;
 }
 
@@ -2582,7 +2538,7 @@ timer p {
 ---------------------------------------*/
     
 .page-footer {
-    background-color: #121212;
+    background-color: var(--color-dark);
     bottom: 0;
     left: 0;
     padding: 7.188rem 0;
@@ -2620,14 +2576,14 @@ footer .widget {
 }
 
 .copyright span {
-    color: #7e7e7e;
-    font-family: 'Poppins', sans-serif;
+    color: var(--color-gray);
+    font-family: var(--font-family);
     font-size: 12px;
     font-weight: 400;
     padding-right: 6px;
 }
 
-/***** 9.1 Scroll To Top & Progress  *****/
+/***** 9.2 Scroll To Top & Progress  *****/
 
 .scroll-up-progress {
     bottom: 0;

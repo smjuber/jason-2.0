@@ -20,7 +20,7 @@ Due Tasks-
 	// Table Of Contents - CSS, 
 	// Structure-shorting-Rearrenge - CSS, 
 
-	CSS root [Color, bg-color, font-size, font-weight, transition, box-shadow, margin, padding] - CSS
+	CSS root [Color, bg-color, font-family, margin, padding] - CSS
 
 	font-size [small, medium, large, x large, huge]
 	font-family [primary, secondary]
@@ -104,29 +104,31 @@ Version - 2.0
  	- Added:  Multiple Color Skins
 
 Version - 2.1 - June - 2
-01. Services - Main
+01. Elements
 02. Pager for Portfolio
 03. Video html - Video Plugin Latest Versin Check & Implement
+04. Pages - Menu
+05. Home - Portfolio - Blog - Pages - Elements - Menu Set For Demo Preview & General Style
+06. Home - About - Services - Portfolio - Blog - Contact - Menu Set For Multi/One Page
 
 Version - 2.2 - June - 10
-01. Pricing - Main
+01. Elements
 02. Pager for Blog
-03. WooCommerce (Shop, Cart, Checkout, Order Success, My Account)
-04. WP Structure Followed [Shop & Blog]
+03. Demo Preview Page - Tab Buttons (Multi Page/One Page)
 
 Version - 2.3 - May
-01. Clients - Main 
-02. Team - Main
-03. FAQ - Main
-01. Demo Preview Page - Tab Buttons (Multi Page/One Page)
+01. Elements
+03. Pages - Pricing, Client, Team
 
 ------------------------------------
 
 Version - 2.4 - June
-04. Elements - Bootstrap
+01. Elements
+02. Pages - FAQ, Shop, Cart, Checkout
 
 Version - 2.5 - June
-02. Elements - More Elements
+01. Elements
+01. Pages - Order Success, My Account
 Template By Category
 	- Photographer
 	- PhotoSwipe

@@ -1,0 +1,601 @@
+/**
+*
+* ---------------------------------------------------------------------------
+*
+* Template:     Jason Multipurpose Template
+* Author:       SMJUBER
+* Author URI:   https://smjuber.site
+* Version:      2.0
+* File:         Template Colors Stylesheet
+* Last Update:  May 29, 2024
+*
+* --------------------------------------------------------------------------- 
+*
+*/
+
+/*
+	Color Skins
+		Dark Background
+		Accent Colors
+*/
+
+/* Color Skins
+---------------------------------------*/
+
+/****** Dark Background ******/
+
+/*.dark-background */
+
+.dark-background .preloader-plane {
+	background-color: #fff;
+	border-color: #000;
+}
+
+.dark-background #preloader .loader-section {
+    background-color: #fff;
+}
+
+.dark-background {
+	background-color: var(--color-dark);
+	color: #fff;
+}
+
+.dark-background a {
+	color: #000;
+}
+
+.dark-background h1, 
+.dark-background h2, 
+.dark-background h3, 
+.dark-background h4, 
+.dark-background h5, 
+.dark-background h6,
+.dark-background .h1, 
+.dark-background .h2, 
+.dark-background .h3, 
+.dark-background .h4, 
+.dark-background .h5, 
+.dark-background .h6 {
+	color: #fff;
+}
+
+.dark-background p {
+	color: #fff;
+}
+
+.dark-background ::selection {
+    background-color: var(--color-dark-gray);
+}
+
+.dark-background ::-moz-selection {
+    background-color: var(--color-dark-gray);
+}
+
+.dark-background img::selection {
+    background-color: var(--color-dark-gray);
+}
+
+.dark-background img::-moz-selection {
+    background-color: var(--color-dark-gray);
+}
+
+.dark-background mark, 
+.dark-background .mark {
+    background-color: var(--color-dark-gray);
+}
+
+.dark-background .label {
+    background-color: var(--color-dark);
+    color: #fff;
+}
+
+.dark-background .btn {
+    background-color: var(--color-light);
+    color: #000;
+}
+
+.dark-background .btn:focus,
+.dark-background .btn:active:focus,
+.dark-background .btn.active:focus,
+.dark-background .btn.focus,
+.dark-background .btn:active.focus,
+.dark-background .btn.active.focus {
+    background-color: var(--color-dark);
+}
+
+.dark-background .btn:hover {
+    background-color: var(--color-dark);
+}
+
+.form-group label {
+	color: var(--color-dark-gray);
+}
+
+.dark-background .form-group input[type="text"],
+.dark-background .form-group input[type="email"],
+.dark-background .form-group textarea {
+    background-color: transparent;
+    border-bottom-color: var(--color-dark-gray);
+    color: var(--color-light);
+}
+
+.dark-background .form-group .focus-highlight {
+    background-color: var(--color-light-gray);
+}
+
+.dark-background .form-group input[type="text"]:focus,
+.dark-background .form-group input[type="email"]:focus,
+.dark-background .form-group textarea:focus {
+    color: var(--color-light);
+}
+
+.dark-background .form-control:focus~label,
+.dark-background .hasValue~label {
+	color: var(--color-dark-gray);
+}
+
+.dark-background form button {
+    background-color: var(--color-dark);
+    color: #fff;
+}
+
+.dark-background form button:hover,
+.dark-background form button:focus,
+.dark-background form button:active:focus {
+	color: #fff;
+}
+
+.dark-background .title {
+    color: var(--color-light);
+}
+
+.dark-background .slick-arrow {
+    color: #fff;
+}
+
+.dark-background .typed-content span,
+.dark-background .typed-content span:first-child,
+.dark-background #type {
+	color: #fff;
+}
+
+.dark-background .off-canvas-sidebar {
+    background-color: #000;
+}
+
+.dark-background .off-canvas-sidebar a {
+	color: #fff;
+}
+
+.dark-background .off-canvas-overlay {
+    background-color: rgba(255, 255, 255, 0.8);
+}
+
+.dark-background .off-canvas-sidebar-wrapper .topbar {
+    background-color: var(--color-dark);
+}
+
+.dark-background .off-canvas-sidebar-wrapper .topbar .brand-name {
+	color: var(--color-light);
+}
+
+.dark-background .off-canvas-navmenu-item:hover {
+    color: var(--color-light);
+}
+
+.dark-background .widget-search-box .search-box-wrapper input {
+    background-color: var(--color-dark);
+}
+
+.dark-background .widget-search-box .search-box-wrapper button {
+    background-color: var(--color-dark);
+}
+
+.dark-background .widget-search-box .search-box-wrapper input:focus,
+.dark-background .widget-search-box .search-box-wrapper button:hover {
+    background-color: #000;
+}
+
+.dark-background .widget-post-categories .post-counter,
+.dark-background .widget-post-categories a:hover,
+.dark-background .widget-post-categories a:hover+.post-counter {
+    color: var(--color-light);
+}
+
+.dark-background .widget-recent-post .post-image-wrapper .side-counter {
+	background-color: var(--color-dark);
+	color: var(--color-light);
+}
+
+.dark-background .widget-recent-post .recent-post-content .post-title a:hover {
+    color: var(--color-light-gray);
+}
+
+.dark-background .widget-tag-cloud .tag-list a {
+    background-color: var(--color-dark);
+    color: var(--color-light);
+}
+
+.dark-background .widget-tag-cloud .tag-list a:hover {
+    background-color: var(--color-light);
+    color: #fff;
+}
+
+.dark-background .main-navbar {
+    background-color: rgb(0, 0, 0);
+}
+
+.dark-background .navbar-nav>.active>a, 
+.dark-background .navbar-nav>.active>a:focus, 
+.dark-background .navbar-nav>.active>a:hover {
+    color: var(--color-dark-gray);
+}
+
+.dark-background .animated-header {
+    background-color: transparent;
+}
+
+.dark-background .single-page-nav-menu > li > a {
+	color: #fff;
+}
+
+.dark-background .single-page-nav-menu li:focus {
+    background-color: transparent;
+    color: var(--color-dark);
+}
+
+.dark-background .single-page-nav .navbar-nav > .open > a {
+    background-color: transparent;
+	color: var(--color-dark);
+}
+
+.dark-background .single-page-nav .navbar-nav > .open > a:focus,
+.dark-background .single-page-nav .navbar-nav > .open > a:hover {
+    background-color: transparent;
+    color: var(--color-dark);
+}
+
+.dark-background .navbar-brand-wrapper a {
+    color: var(--color-light);
+}
+
+.dark-background .animated-header .navbar-brand-wrapper a {
+    color: #000;
+}
+
+.dark-background .menu-icon {
+    background-color: #fff;
+}
+
+.dark-background .menu-icon:before {
+    background-color: #fff;
+}
+
+.dark-background .menu-icon:after {
+    background-color: #fff;
+}
+
+.dark-background .animated-header .menu-icon,
+.dark-background .animated-header .menu-icon:before,
+.dark-background .animated-header .menu-icon:after {
+    background-color: #000;
+}
+
+.dark-background #particles-js {
+    background-color: transparent;
+}
+
+.dark-background #particles-js:after {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.dark-background .parallax-background:before {
+    background-color: rgba(255, 255, 255, 0.85);
+}
+
+.dark-background .video-background {
+    background-color: #fff;
+}
+
+.dark-background .slider-background:after {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.dark-background .sticky-footer-reveal header:not(.video-background),
+.dark-background .sticky-footer-reveal main {
+    background-color: var(--color-dark);
+}
+
+.dark-background .social-widget-header a {
+    color: #fff;
+}
+
+.dark-background .section-title-wrapper p {
+    color: var(--color-dark-gray);
+}
+
+.dark-background .hero .title {
+    color: #000;
+}
+
+.dark-background .page-bread-crumb span,
+.dark-background .page-bread-crumb span a {
+    color: var(--color-light-gray);
+}
+
+.dark-background .page-bread-crumb span a:hover,
+.dark-background .page-bread-crumb .page-active {
+    color: var(--color-gray);
+}
+
+.dark-background .profile-gallery-slider .slick-dots li a {
+    color: rgba(0, 0, 0, 0.5);
+}
+
+.dark-background .profile-gallery-slider .slick-dots .slick-active a,
+.dark-background .profile-gallery-slider .slick-dots li a:hover {
+    color: rgba(0, 0, 0, 1.0);
+}
+
+.dark-background .icon-overlay {
+    background-color: rgba(255, 255, 255, 0.5);
+}
+
+.dark-background .my-short-details .nav-pills {
+	border-bottom-color: var(--color-dark-gray);
+}
+
+.dark-background .my-short-details .nav-pills > li > .active {
+    background-color: transparent;
+    border-bottom-color: var(--color-dark-gray);
+	color: var(--color-gray);
+}
+
+.dark-background .my-short-details .nav-pills > li > a {
+    background-color: transparent;
+    border-bottom-color: transparent;
+    color: var(--color-dark-gray);
+}
+
+.dark-background .my-short-details .nav-pills > li > a:hover {
+    border-bottom-color: var(--color-dark-gray);
+}
+
+.dark-background .identity li > strong {
+    color: var(--color-dark-gray);
+}
+
+.dark-background .identity li > span {
+    color: var(--color-light);
+}
+
+.dark-background .features {
+    background-color: var(--color-dark-gray);
+}
+
+.dark-background .feature-title,
+.dark-background .feature-details {
+    color: var(--color-light);
+}
+
+.dark-background .section-portfolio {
+    background-color: transparent;
+}
+
+.dark-background .portfolio-menu a {
+    background-color: transparent;
+    color: var(--color-dark-gray);
+}
+
+.dark-background .portfolio-menu a:hover,
+.dark-background .active-port > a {
+    color: var(--color-gray);
+}
+
+.dark-background .portfolio-header .portfolio-title {
+    color: var(--color-light);
+}
+
+.dark-background .hero .portfolio-meta time {
+    color: var(--color-light-gray);
+}
+
+.dark-background .portfolio-details .portfolio-meta span,
+.dark-background .portfolio-details .portfolio-meta a {
+    color: var(--color-light);
+}
+
+.dark-background .portfolio-details .portfolio-meta .element-list-wrapper:hover a,
+.dark-background .portfolio-details .portfolio-meta .social-share-widget-wrapper:hover a {
+    color: var(--color-dark-gray);
+}
+
+.dark-background .portfolio-details .portfolio-meta .element-list-wrapper a:hover,
+.dark-background .portfolio-details .portfolio-meta .social-share-widget-wrapper a:hover {
+    color: var(--color-light);
+}
+
+.dark-background .portfolio-details .portfolio-meta .client-site a:hover {
+    color: var(--color-dark-gray);
+}
+
+.dark-background .portfolio-details .social-share-widget-wrapper a {
+    color: var(--color-dark-gray);
+}
+
+.dark-background .portfolio-details .social-share-widget-wrapper a:hover {
+    color: var(--color-light);
+}
+
+.dark-background .work-progress {
+    background-color: var(--color-dark-gray); 
+}
+
+.dark-background .purecounter,
+.dark-background .counter p {
+    color: var(--color-light);
+}
+
+.dark-background .testimonials .section-title h2 {
+    color: var(--color-light);
+}
+
+.dark-background .testimonials .section-title strong {
+    color: var(--color-gray);
+}
+
+.dark-background .testimonial-slider .client-info a {
+    color: var(--color-light); 
+}
+
+.dark-background .testimonial-slider .client-info a:hover {
+    color: var(--color-gray);
+}
+
+.dark-background .section-blog {
+    background-color: var(--color-dark-gray);
+}
+
+.dark-background .section-blog .post-grid-style-wrapper {
+    background-color: #000;
+}
+
+.dark-background .blog-post .post-title a,
+.dark-background .related-post .post-title a {
+    color: var(--color-light);
+}
+
+.dark-background .blog-post .post-title a:hover,
+.dark-background .related-post .post-title a:hover {
+    color: var(--color-gray);
+}
+
+.dark-background .load-more-button a {
+    background-color: var(--color-dark-gray);
+    color: var(--color-light);
+}
+
+.dark-background .load-more-button a:hover,
+.dark-background .load-more-button a:focus,
+.dark-background .load-more-button a:active:focus {
+    color: #000;
+}
+
+.dark-background .pagination .page-item .page-link {
+    color: var(--color-gray);
+}
+
+.dark-background .pagination .page-item .page-link:hover {
+    background-color: transparent;
+}
+
+.dark-background .pagination .page-item > .active {
+    background-color: transparent;
+    color: var(--color-light);
+}
+
+.dark-background .pagination .page-item > .active:hover {
+    background-color: transparent;
+}
+
+.dark-background .hero .post-meta a {
+    color: var(--color-light-gray);
+}
+
+.dark-background .post-single-wrapper .post-content blockquote {
+	border-left-color: var(--color-dark-gray);
+}
+
+.dark-background .tag-cloud a {
+    color: var(--color-gray);
+}
+
+.dark-background .tag-cloud a:hover {
+    color: var(--color-light);
+}
+
+.dark-background .social-share-widget a {
+    color: var(--color-gray); 
+}
+
+.dark-background .social-share-widget a:hover {
+    color: var(--color-light); 
+}
+
+.dark-background .related-post:before {
+    background-color: var(--color-dark-gray);
+}
+
+.dark-background .comment-content .reply a {
+    color: var(--color-light);
+}
+
+.dark-background .comment-content .reply a:hover {
+    color: var(--color-gray);
+}
+
+.dark-background .author,
+.dark-background .post-time,
+.dark-background .post-comment {
+    color: var(--color-dark-gray);
+}
+
+.dark-background .post-time:before,
+.dark-background .post-comment:before {
+    color: var(--color-dark-gray);
+}
+
+.dark-background .box-details a {
+    color: var(--color-light);
+}
+
+.dark-background .box-details a:hover {
+    color: var(--color-gray);
+}
+
+.dark-background .page-not-found p {
+    color: var(--color-gray);
+}
+
+.dark-background .error-page-back-button {
+    color: var(--color-light);
+}
+
+.dark-background .error-page-back-button:hover {
+    color: #fff;
+}
+
+.dark-background .section-comming-soon-title,
+.dark-background .section-comming-soon-subtitle {
+    color: #fff;
+}
+
+.dark-background .section-comming-soon-status a {
+    background-color: #fff;
+    color: var(--color-dark);
+}
+
+.dark-background .section-comming-soon-status a:hover {
+    background-color: var(--color-dark);
+    color: #fff;
+}
+
+.dark-background timer span,
+.dark-background timer p {
+    color: #fff;
+}
+
+.dark-background .page-footer {
+    background-color: var(--color-dark-gray);
+}
+
+.social-widget-footer a {
+    color: #000;
+}
+
+.copyright span {
+    color: var(--color-dark-gray);
+}
+
+
+/****** Accent Colors ******/
