@@ -1,4 +1,8 @@
 
+Bugs:-
+
+# Service section
+
 Due Tasks-
 
 -- 01. Sliders/Carousel
@@ -17,18 +21,14 @@ Due Tasks-
 
 	// HTML Commenting,
 	// JS Commenting,
-	// Table Of Contents - CSS, 
-	// Structure-shorting-Rearrenge - CSS, 
+	 Table Of Contents - CSS, 
+	 Structure-shorting-Rearrenge - CSS, 
 
-	CSS root [Color, bg-color, font-family, margin, padding] - CSS
-
-	font-size [small, medium, large, x large, huge]
-	font-family [primary, secondary]
+	// CSS root [Color, bg-color, font-family, margin, padding] - CSS
 
 	Accent-Color []
-	Background [Light, Dark]
+	// Background [Light, Dark]
 
-	,  
 	RTL - CSS [Directional, Text-align, Float, Flexbox, Spacing If Needed] [Consider letter spacing, opacity/RGBA, ]
 	Demo Preview Page - Title with Verson Need to add
 
@@ -103,15 +103,15 @@ Version - 2.0
  	- Added:  Dark Theme Style
  	- Added:  Multiple Color Skins
 
-Version - 2.1 - June - 2
+Version - 2.1 - June - 17
 01. Elements
 02. Pager for Portfolio
-03. Video html - Video Plugin Latest Versin Check & Implement
+03. Video html - Video Plugin Latest Version Check & Implement
 04. Pages - Menu
 05. Home - Portfolio - Blog - Pages - Elements - Menu Set For Demo Preview & General Style
 06. Home - About - Services - Portfolio - Blog - Contact - Menu Set For Multi/One Page
 
-Version - 2.2 - June - 10
+Version - 2.2 - June - 25
 01. Elements
 02. Pager for Blog
 03. Demo Preview Page - Tab Buttons (Multi Page/One Page)

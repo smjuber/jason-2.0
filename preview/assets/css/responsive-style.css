@@ -131,8 +131,7 @@
     /* About Details */
     
     .profile-gallery-slider .slick-dots {
-        right: 30px;
-        top: 21%;
+        right: 15px;
     }
     .profile-gallery-slider .slick-dots li a {
         font-size: 55px;
@@ -157,13 +156,13 @@
         font-size: 15px;
     }
 
-    /* Features */
+    /***** Services Section *****/
 
-    .features {
+    .services {
         margin-top: 3rem;
         padding: 3rem 0;
     }
-    .feature-title {
+    .service-title {
         margin-top: 10px;
     }
 
@@ -572,13 +571,13 @@
         font-size: 15px;
     }
 
-    /*** Features ***/
+    /***** Services Section *****/
 
-    .features {
+    .services {
         margin-top: 3rem;
         padding: 3rem 0;
     }
-    .feature-title {
+    .service-title {
         margin-top: 10px;
     }
 
@@ -918,8 +917,7 @@
         padding-top: 2.25rem;
     }
     .profile-gallery-slider .slick-dots {
-        right: 30px;
-        top: 21%;
+        right: 15px;
     }
     .profile-gallery-slider .slick-dots li a {
         font-size: 55px;
@@ -944,13 +942,13 @@
         font-size: 15px;
     }
 
-    /*** Features ***/
+    /***** Services Section *****/
 
-    .features {
+    .services {
         margin-top: 3rem;
         padding: 3rem 0;
     }
-    .feature-title {
+    .service-title {
         margin-top: 10px;
     }
 
@@ -1268,8 +1266,7 @@
         padding-top: 2.5rem;
     }
     .profile-gallery-slider .slick-dots {
-        right: 30px;
-        top: 21%;
+        right: 15px;
     }
     .profile-gallery-slider .slick-dots li a {
         font-size: 55px;
@@ -1294,16 +1291,16 @@
         font-size: 15px;
     }
 
-    /*** Features ***/
+    /***** Services Section *****/
 
-    .features {
+    .services {
         margin-top: 3rem;
         padding: 3rem 0;
     }
-    .feature-title {
+    .service-title {
         margin-top: 10px;
     }
-    .feature-wrapper {
+    .service-wrapper {
         padding-left: 0;
         padding-right: 0;
     }
