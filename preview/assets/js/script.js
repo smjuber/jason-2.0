@@ -58,7 +58,7 @@ jQuery(function($) {
 
 
         // Popover
-        document.querySelectorAll('[data-bs-toggle="popover"]').forEach(popoverEl => new bootstrap.Popover(popoverEl))
+        $('[data-bs-toggle="popover"]').popover({ trigger: "hover" });
     
 
         // Auto Height Home Page Size

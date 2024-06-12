@@ -96,18 +96,18 @@ jQuery(function($) { 'use strict';
                 toggleTheme.checked = true;
             }
             if (localStorage.theme === 'dark') {
-                element.classList.toggle('dark-background')
+                element.classList.toggle('dark-style')
             }
         }
         function switchTheme(e) {
             if (e.target.checked) {
                 document.documentElement.setAttribute('data-theme', 'dark');
                 localStorage.setItem('theme', 'dark');
-                element.classList.toggle('dark-background')
+                element.classList.toggle('dark-style')
             } else {
                 document.documentElement.setAttribute('data-theme', 'light');
                 localStorage.setItem('theme', 'light');
-                element.classList.toggle('dark-background')
+                element.classList.toggle('dark-style')
             }
         }
         toggleTheme.addEventListener('change', switchTheme, false);

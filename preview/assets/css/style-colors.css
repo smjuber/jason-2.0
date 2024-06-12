@@ -18,9 +18,7 @@
 		Dark Background
 		Accent Colors
 
-
-		#0e0e0e
-		#161616
+		accent-color
 */
 
 /* Color Skins
@@ -28,89 +26,93 @@
 
 /****** Dark Background ******/
 
-.dark-background .preloader-plane {
+.dark-style .preloader-plane {
 	background-color: #fff;
 	border-color: #000;
 }
 
-.dark-background #preloader .loader-section {
+.dark-style #preloader .loader-section {
     background-color: #fff;
 }
 
-.dark-background {
+.dark-style {
 	background-color: var(--color-dark);
 	color: var(--color-light);
 }
 
-.dark-background a {
+.dark-style a {
 	color: #000;
 }
 
-.dark-background h1, 
-.dark-background h2, 
-.dark-background h3, 
-.dark-background h4, 
-.dark-background h5, 
-.dark-background h6,
-.dark-background .h1, 
-.dark-background .h2, 
-.dark-background .h3, 
-.dark-background .h4, 
-.dark-background .h5, 
-.dark-background .h6 {
+.dark-style h1, 
+.dark-style h2, 
+.dark-style h3, 
+.dark-style h4, 
+.dark-style h5, 
+.dark-style h6,
+.dark-style .h1, 
+.dark-style .h2, 
+.dark-style .h3, 
+.dark-style .h4, 
+.dark-style .h5, 
+.dark-style .h6 {
 	color: var(--color-light);
 }
 
-.dark-background p {
+.dark-style p {
 	color: var(--color-light);
 }
 
-.dark-background ::selection {
+.dark-style ::selection {
     background-color: var(--color-dark-gray);
 }
 
-.dark-background ::-moz-selection {
+.dark-style ::-moz-selection {
     background-color: var(--color-dark-gray);
 }
 
-.dark-background img::selection {
+.dark-style img::selection {
     background-color: var(--color-dark-gray);
 }
 
-.dark-background img::-moz-selection {
+.dark-style img::-moz-selection {
     background-color: var(--color-dark-gray);
 }
 
-.dark-background mark, 
-.dark-background .mark {
+.dark-style mark, 
+.dark-style .mark {
     background-color: var(--color-dark-gray);
 }
 
-.dark-background .label {
+.dark-style .label {
     background-color: var(--color-dark-gray-bg);
     color: #fff;
 }
 
-.dark-background .page-link {
+.dark-style .label:hover {
+    background-color: var(--color-gray);
+}
+
+.dark-style .page-link {
     background-color: transparent;
 }
 
-.dark-background .btn {
+.dark-style .btn {
     background-color: var(--color-light);
     color: #000;
 }
 
-.dark-background .btn:focus,
-.dark-background .btn:active:focus,
-.dark-background .btn.active:focus,
-.dark-background .btn.focus,
-.dark-background .btn:active.focus,
-.dark-background .btn.active.focus {
+.dark-style .btn:focus,
+.dark-style .btn:active:focus,
+.dark-style .btn.active:focus,
+.dark-style .btn.focus,
+.dark-style .btn:active.focus,
+.dark-style .btn.active.focus {
     background-color: var(--color-light);
     color: var(--color-dark);
 }
 
-.dark-background .btn:hover {
+.dark-style .btn:hover {
     background-color: var(--color-light);
     color: var(--color-dark);
 }
@@ -119,499 +121,469 @@
 	color: var(--color-gray);
 }
 
-.dark-background .form-group input[type="text"],
-.dark-background .form-group input[type="email"],
-.dark-background .form-group textarea {
+.dark-style .form-group input[type="text"],
+.dark-style .form-group input[type="email"],
+.dark-style .form-group textarea {
     background-color: transparent;
     border-bottom-color: var(--color-dark-gray);
     color: var(--color-light);
 }
 
-.dark-background .form-group .focus-highlight {
+.dark-style .form-group .focus-highlight {
     background-color: var(--color-gray);
 }
 
-.dark-background .form-group input[type="text"]:focus,
-.dark-background .form-group input[type="email"]:focus,
-.dark-background .form-group textarea:focus {
+.dark-style .form-group input[type="text"]:focus,
+.dark-style .form-group input[type="email"]:focus,
+.dark-style .form-group textarea:focus {
     color: var(--color-light);
 }
 
-.dark-background .form-control:focus~label,
-.dark-background .hasValue~label {
+.dark-style .form-control:focus~label,
+.dark-style .hasValue~label {
 	color: var(--color-gray);
 }
 
-.dark-background form button {
+.dark-style form button {
     background-color: var(--color-dark);
     color: #fff;
 }
 
-.dark-background form button:hover,
-.dark-background form button:focus,
-.dark-background form button:active:focus {
+.dark-style form button:hover,
+.dark-style form button:focus,
+.dark-style form button:active:focus {
     background-color: var(--color-light);
     color: var(--color-dark);
 }
 
-.dark-background .title {
+.dark-style .title {
     color: var(--color-light);
 }
 
-.dark-background .btn-gradient-box-shadow {
+.dark-style .btn-gradient-box-shadow {
 	box-shadow: 0 0 20px 1px rgba(27, 27, 27, 0.5);
 }
 
-.dark-background .btn-gradient-box-shadow:hover {
+.dark-style .btn-gradient-box-shadow:hover {
 	box-shadow: none;
 }
 
-.dark-background .slick-arrow {
+.dark-style .slick-arrow {
     color: #fff;
 }
 
-.dark-background .typed-content span,
-.dark-background .typed-content span:first-child,
-.dark-background #type {
+.dark-style .typed-content span,
+.dark-style .typed-content span:first-child,
+.dark-style #type {
 	color: #fff;
 }
 
-.dark-background .off-canvas-sidebar {
+.dark-style .off-canvas-sidebar {
     background-color: #000;
 }
 
-.dark-background .off-canvas-sidebar a {
+.dark-style .off-canvas-sidebar a {
 	color: #fff;
 }
 
-.dark-background .off-canvas-overlay {
+.dark-style .off-canvas-overlay {
     background-color: rgba(80, 80, 80, 0.95);
 }
 
-.dark-background .off-canvas-sidebar-wrapper .topbar {
+.dark-style .off-canvas-sidebar-wrapper .topbar {
     background-color: var(--color-dark);
 }
 
-.dark-background .off-canvas-sidebar-wrapper .topbar .brand-name {
+.dark-style .off-canvas-sidebar-wrapper .topbar .brand-name {
 	color: var(--color-light);
 }
 
-.dark-background .off-canvas-navmenu-item:hover {
-    color: var(--color-light);
-}
-
-.dark-background .widget-search-box .search-box-wrapper input {
+.dark-style .widget-search-box .search-box-wrapper input {
     background-color: var(--color-dark);
     color: var(--color-light);
 }
 
-.dark-background .widget-search-box .search-box-wrapper button {
+.dark-style .widget-search-box .search-box-wrapper button {
     background-color: var(--color-dark);
 }
 
-.dark-background .widget-search-box .search-box-wrapper input:focus,
-.dark-background .widget-search-box .search-box-wrapper button:hover {
+.dark-style .widget-search-box .search-box-wrapper input:focus,
+.dark-style .widget-search-box .search-box-wrapper button:hover {
     background-color: var(--color-dark-gray);
 }
 
-.dark-background .widget-post-categories a:hover {
+.dark-style .widget-post-categories a:hover {
 	color: var(--color-gray);
 }
 
-.dark-background .widget-post-categories a:hover + .post-counter {
+.dark-style .widget-post-categories a:hover + .post-counter {
     color: var(--color-light);
 }
 
-.dark-background .widget-recent-post .post-image-wrapper .side-counter {
+.dark-style .widget-recent-post .post-image-wrapper .side-counter {
 	background-color: var(--color-dark);
 	color: var(--color-light);
 }
 
-.dark-background .widget-recent-post .recent-post-content .post-title a:hover {
+.dark-style .widget-recent-post .recent-post-content .post-title a:hover {
     color: var(--color-light-gray);
 }
 
-.dark-background .widget-tag-cloud .tag-list a {
+.dark-style .widget-tag-cloud .tag-list a {
     background-color: var(--color-dark);
     color: var(--color-light);
 }
 
-.dark-background .widget-tag-cloud .tag-list a:hover {
+.dark-style .widget-tag-cloud .tag-list a:hover {
     background-color: var(--color-gray);
     color: #fff;
 }
 
-.dark-background .main-navbar {
+.dark-style .main-navbar {
     background-color: rgb(0, 0, 0);
     box-shadow: -5px 10px 12px -10px rgba(0, 0, 0, 0.9);
 }
 
-.dark-background .navbar-nav>.active>a, 
-.dark-background .navbar-nav>.active>a:focus, 
-.dark-background .navbar-nav>.active>a:hover {
+.dark-style .navbar-nav>.active>a, 
+.dark-style .navbar-nav>.active>a:focus, 
+.dark-style .navbar-nav>.active>a:hover {
     color: var(--color-dark-gray);
 }
 
-.dark-background .animated-header {
+.dark-style .animated-header {
     background-color: transparent;
     box-shadow: none;
 }
 
-.dark-background .single-page-nav-menu > li > a {
+.dark-style .single-page-nav-menu > li > a {
 	color: #fff;
 }
 
-.dark-background .single-page-nav-menu li:focus {
+.dark-style .single-page-nav-menu li:focus {
     background-color: transparent;
     color: var(--color-dark);
 }
 
-.dark-background .single-page-nav .navbar-nav > .open > a {
-    background-color: transparent;
-	color: var(--color-dark);
-}
-
-.dark-background .single-page-nav .navbar-nav > .open > a:focus,
-.dark-background .single-page-nav .navbar-nav > .open > a:hover {
-    background-color: transparent;
-    color: var(--color-dark);
-}
-
-.dark-background .navbar-brand-wrapper a {
+.dark-style .navbar-brand-wrapper a {
     color: var(--color-light);
 }
 
-.dark-background .animated-header .navbar-brand-wrapper a {
+.dark-style .animated-header .navbar-brand-wrapper a {
     color: #fff;
 }
 
-.dark-background .menu-icon {
+.dark-style .menu-icon {
     background-color: #fff;
 }
 
-.dark-background .menu-icon:before {
+.dark-style .menu-icon:before {
     background-color: #fff;
 }
 
-.dark-background .menu-icon:after {
+.dark-style .menu-icon:after {
     background-color: #fff;
 }
 
-.dark-background .animated-header .menu-icon,
-.dark-background .animated-header .menu-icon:before,
-.dark-background .animated-header .menu-icon:after {
+.dark-style .animated-header .menu-icon,
+.dark-style .animated-header .menu-icon:before,
+.dark-style .animated-header .menu-icon:after {
     background-color: #fff;
 }
 
-.dark-background #particles-js {
+.dark-style #particles-js {
     background-color: transparent;
 }
 
-.dark-background #particles-js:after {
+.dark-style #particles-js:after {
     background-color: rgba(0, 0, 0, 0.5);
 }
 
-.dark-background .parallax-background:before {
+.dark-style .parallax-background:before {
     background-color: rgba(0, 0, 0, 0.85);
 }
 
-.dark-background .video-background {
+.dark-style .video-background {
     background-color: #000;
 }
 
-.dark-background .slider-background:after {
+.dark-style .slider-background:after {
     background-color: rgba(0, 0, 0, 0.5);
 }
 
-.dark-background header:not(.video-background),
-.dark-background main {
+.dark-style header:not(.video-background),
+.dark-style main {
     background-color: var(--color-dark-bg);
 }
 
-.dark-background .social-widget-header a {
+.dark-style .social-widget-header a {
     color: #fff;
 }
 
-.dark-background .home-page > main > section {
-	background-color: #121212;
-}
-
-.dark-background .section-title-wrapper p {
+.dark-style .section-title-wrapper p {
     color: var(--color-gray);
 }
 
-.dark-background .hero .title {
+.dark-style .hero .title {
     color: #fff;
 }
 
-.dark-background .page-bread-crumb span,
-.dark-background .page-bread-crumb span a {
+.dark-style .page-bread-crumb span,
+.dark-style .page-bread-crumb span a {
     color: var(--color-light-gray);
 }
 
-.dark-background .page-bread-crumb span a:hover,
-.dark-background .page-bread-crumb .page-active {
-    color: var(--color-gray);
-}
-
-.dark-background .profile-gallery-slider .slick-dots li a {
+.dark-style .profile-gallery-slider .slick-dots li a {
     color: rgba(0, 0, 0, 0.5);
 }
 
-.dark-background .profile-gallery-slider .slick-dots .slick-active a,
-.dark-background .profile-gallery-slider .slick-dots li a:hover {
+.dark-style .profile-gallery-slider .slick-dots .slick-active a,
+.dark-style .profile-gallery-slider .slick-dots li a:hover {
     color: rgba(0, 0, 0, 1.0);
 }
 
-.dark-background .icon-overlay {
+.dark-style .icon-overlay {
     background-color: rgba(0, 0, 0, 0.75);
 }
 
-.dark-background .my-short-details .nav-pills {
+.dark-style .my-short-details .nav-pills {
 	border-bottom-color: var(--color-dark-gray);
 }
 
-.dark-background .my-short-details .nav-pills > li > .active {
+.dark-style .my-short-details .nav-pills > li > .active {
     background-color: transparent;
     border-bottom-color: var(--color-light);
 	color: var(--color-light);
 }
 
-.dark-background .my-short-details .nav-pills > li > a {
+.dark-style .my-short-details .nav-pills > li > a {
     background-color: transparent;
     border-bottom-color: transparent;
     color: var(--color-gray);
 }
 
-.dark-background .my-short-details .nav-pills > li > a:hover {
+.dark-style .my-short-details .nav-pills > li > a:hover {
     border-bottom-color: var(--color-light);
 }
 
-.dark-background .identity li > strong {
+.dark-style .identity li > strong {
     color: var(--color-gray);
 }
 
-.dark-background .identity li > span {
+.dark-style .identity li > span {
     color: var(--color-light);
 }
 
-.dark-background .section-services {
+.dark-style .section-services {
     background-color: var(--color-dark-gray-bg);
 }
 
-.dark-background .service-title,
-.dark-background .service-details {
+.dark-style .service-title,
+.dark-style .service-details {
     color: var(--color-light);
 }
 
-.dark-background .section-portfolio {
+.dark-style .section-portfolio {
     background-color: transparent;
 }
 
-.dark-background .portfolio-menu a {
+.dark-style .portfolio-menu a {
     background-color: transparent;
     color: var(--color-gray);
 }
 
-.dark-background .portfolio-menu a:hover,
-.dark-background .active-port > a {
+.dark-style .portfolio-menu a:hover,
+.dark-style .active-port > a {
     color: var(--color-light);
 }
 
-.dark-background .portfolio-header .portfolio-title {
+.dark-style .portfolio-header .portfolio-title {
     color: var(--color-light);
 }
 
-.dark-background .hero .portfolio-meta time {
+.dark-style .hero .portfolio-meta time {
     color: var(--color-light-gray);
 }
 
-.dark-background .portfolio-details .portfolio-meta span,
-.dark-background .portfolio-details .portfolio-meta a {
+.dark-style .portfolio-details .portfolio-meta span,
+.dark-style .portfolio-details .portfolio-meta a {
     color: var(--color-light);
 }
 
-.dark-background .portfolio-details .portfolio-meta .element-list-wrapper:hover,
-.dark-background .portfolio-details .portfolio-meta .social-share-widget-wrapper:hover a {
+.dark-style .portfolio-details .portfolio-meta .element-list-wrapper:hover a,
+.dark-style .portfolio-details .portfolio-meta .social-share-widget-wrapper:hover a,
+.dark-style .portfolio-details .portfolio-meta .client-site a:hover {
     color: var(--color-gray);
 }
 
-.dark-background .portfolio-details .portfolio-meta .element-list-wrapper a:hover,
-.dark-background .portfolio-details .portfolio-meta .social-share-widget-wrapper a:hover {
+.dark-style .portfolio-details .portfolio-meta .element-list-wrapper a:hover,
+.dark-style .portfolio-details .portfolio-meta .social-share-widget-wrapper a:hover,
+.dark-style .portfolio-details .social-share-widget-wrapper a {
     color: var(--color-light);
 }
 
-.dark-background .portfolio-details .portfolio-meta .client-site a:hover {
+.dark-style .portfolio-details .social-share-widget-wrapper a:hover {
     color: var(--color-gray);
 }
 
-.dark-background .portfolio-details .social-share-widget-wrapper a {
-    color: var(--color-light);
-}
-
-.dark-background .portfolio-details .social-share-widget-wrapper a:hover {
-    color: var(--color-gray);
-}
-
-.dark-background .work-progress {
+.dark-style .work-progress {
     background-color: var(--color-dark-gray-bg); 
 }
 
-.dark-background .purecounter,
-.dark-background .counter p {
+.dark-style .purecounter,
+.dark-style .counter p {
     color: var(--color-light);
 }
 
-.dark-background .testimonials .section-title h2 {
+.dark-style .testimonials .section-title h2 {
     color: var(--color-light);
 }
 
-.dark-background .testimonials .section-title strong {
+.dark-style .testimonials .section-title strong {
     color: var(--color-gray);
 }
 
-.dark-background .testimonial-slider .client-info a {
+.dark-style .testimonial-slider .client-info a {
     color: var(--color-light); 
 }
 
-.dark-background .testimonial-slider .client-info a:hover {
+.dark-style .testimonial-slider .client-info a:hover {
     color: var(--color-gray);
 }
 
-.dark-background .section-blog {
+.dark-style .section-blog {
     background-color: var(--color-dark-gray-bg);
 }
 
-.dark-background .section-blog .post-grid-style-wrapper {
+.dark-style .section-blog .post-grid-style-wrapper {
     background-color: var(--color-dark-bg);
 }
 
-.dark-background .blog-post .post-title a,
-.dark-background .related-post .post-title a {
+.dark-style .blog-post .post-title a,
+.dark-style .related-post .post-title a {
     color: var(--color-light);
 }
 
-.dark-background .blog-post .post-title a:hover,
-.dark-background .related-post .post-title a:hover {
+.dark-style .blog-post .post-title a:hover,
+.dark-style .related-post .post-title a:hover {
     color: var(--color-gray);
 }
 
-.dark-background .load-more-button a {
+.dark-style .load-more-button a {
     background-color: var(--color-dark-gray);
     color: var(--color-light);
 }
 
-.dark-background .load-more-button a:hover,
-.dark-background .load-more-button a:focus,
-.dark-background .load-more-button a:active:focus {
+.dark-style .load-more-button a:hover,
+.dark-style .load-more-button a:focus,
+.dark-style .load-more-button a:active:focus {
     color: #000;
 }
 
-.dark-background .pagination .page-item .page-link {
+.dark-style .pagination .page-item .page-link {
     color: var(--color-gray);
 }
 
-.dark-background .pagination .page-item .page-link:hover {
+.dark-style .pagination .page-item .page-link:hover {
     background-color: transparent;
 }
 
-.dark-background .pagination .page-item > .active {
+.dark-style .pagination .page-item > .active {
     background-color: transparent;
     color: var(--color-light);
 }
 
-.dark-background .pagination .page-item > .active:hover {
+.dark-style .pagination .page-item > .active:hover {
     background-color: transparent;
 }
 
-.dark-background .hero .post-meta a {
+.dark-style .hero .post-meta a {
     color: var(--color-light-gray);
 }
 
-.dark-background .post-single-wrapper .post-content blockquote {
+.dark-style .post-single-wrapper .post-content blockquote {
 	border-left-color: var(--color-dark-gray);
 }
 
-.dark-background .tag-cloud a {
+.dark-style .tag-cloud a {
     color: var(--color-gray);
 }
 
-.dark-background .tag-cloud a:hover {
+.dark-style .tag-cloud a:hover {
     color: var(--color-light);
 }
 
-.dark-background .social-share-widget a {
+.dark-style .social-share-widget a {
     color: var(--color-gray); 
 }
 
-.dark-background .social-share-widget a:hover {
+.dark-style .social-share-widget a:hover {
     color: var(--color-light); 
 }
 
-.dark-background .related-post:before {
+.dark-style .related-post:before {
     background-color: var(--color-dark-gray-bg);
 }
 
-.dark-background .comment-content .reply a {
+.dark-style .comment-content .reply a {
     color: var(--color-light);
 }
 
-.dark-background .comment-content .reply a:hover {
+.dark-style .comment-content .reply a:hover {
     color: var(--color-gray);
 }
 
-.dark-background .author,
-.dark-background .post-time,
-.dark-background .post-comment {
+.dark-style .author,
+.dark-style .post-time,
+.dark-style .post-comment {
     color: var(--color-gray);
 }
 
-.dark-background .post-time:before,
-.dark-background .post-comment:before {
+.dark-style .post-time:before,
+.dark-style .post-comment:before {
     color: var(--color-gray);
 }
 
-.dark-background .box-details a {
+.dark-style .box-details a {
     color: var(--color-light);
 }
 
-.dark-background .box-details a:hover {
+.dark-style .box-details a:hover {
     color: var(--color-gray);
 }
 
-.dark-background .page-not-found p {
+.dark-style .page-not-found p {
     color: var(--color-gray);
 }
 
-.dark-background .error-page-back-button {
+.dark-style .error-page-back-button {
     color: var(--color-light);
 }
 
-.dark-background .error-page-back-button:hover {
+.dark-style .error-page-back-button:hover {
     color: #fff;
 }
 
-.dark-background .section-comming-soon-title,
-.dark-background .section-comming-soon-subtitle {
+.dark-style .section-comming-soon-title,
+.dark-style .section-comming-soon-subtitle {
     color: #fff;
 }
 
-.dark-background .section-comming-soon-status a {
+.dark-style .section-comming-soon-status a {
     background-color: #fff;
     color: var(--color-dark);
 }
 
-.dark-background .section-comming-soon-status a:hover {
+.dark-style .section-comming-soon-status a:hover {
     background-color: var(--color-dark);
     color: #fff;
 }
 
-.dark-background timer span,
-.dark-background timer p {
+.dark-style timer span,
+.dark-style timer p {
     color: #fff;
 }
 
-.dark-background .page-footer {
+.dark-style .page-footer {
     background-color: #000;
 }
 
@@ -625,3 +597,237 @@
 
 
 /****** Accent Colors ******/
+
+.accent-color .preloader-plane {
+	border-color: #000;
+}
+
+.accent-color ::selection {
+    background-color: var(--color-dark-gray);
+}
+
+.accent-color ::-moz-selection {
+    background-color: var(--color-dark-gray);
+}
+
+.accent-color img::selection {
+    background-color: var(--color-dark-gray);
+}
+
+.accent-color img::-moz-selection {
+    background-color: var(--color-dark-gray);
+}
+
+.accent-color mark, 
+.accent-color .mark {
+    background-color: var(--color-dark-gray);
+}
+
+.dark-style .label:hover {
+    background-color: var(--color-gray);
+}
+
+.accent-color .btn {
+    background-color: var(--color-light);
+    color: #000;
+}
+
+.accent-color .btn:focus,
+.accent-color .btn:active:focus,
+.accent-color .btn.active:focus,
+.accent-color .btn.focus,
+.accent-color .btn:active.focus,
+.accent-color .btn.active.focus {
+    background-color: var(--color-light);
+    color: var(--color-dark);
+}
+
+.accent-color .btn:hover {
+    background-color: var(--color-light);
+    color: var(--color-dark);
+}
+
+.accent-color form button {
+    background-color: var(--color-dark);
+    color: #fff;
+}
+
+.accent-color form button:hover,
+.accent-color form button:focus,
+.accent-color form button:active:focus {
+    background-color: var(--color-light);
+    color: var(--color-dark);
+}
+
+.accent-color .off-canvas-sidebar-wrapper .topbar {
+    background-color: var(--color-dark);
+}
+
+.accent-color .off-canvas-sidebar-wrapper .topbar .brand-name {
+	color: var(--color-light);
+}
+
+.accent-color .widget-search-box .search-box-wrapper input {
+    background-color: var(--color-dark);
+    color: var(--color-light);
+}
+
+.accent-color .widget-search-box .search-box-wrapper button {
+    background-color: var(--color-dark);
+}
+
+.accent-color .widget-search-box .search-box-wrapper input:focus,
+.accent-color .widget-search-box .search-box-wrapper button:hover {
+    background-color: var(--color-dark-gray);
+}
+
+.accent-color .widget-post-categories a:hover {
+	color: var(--color-gray);
+}
+
+.accent-color .widget-post-categories a:hover + .post-counter {
+    color: var(--color-light);
+}
+
+.accent-color .widget-recent-post .recent-post-content .post-title a:hover {
+    color: var(--color-light-gray);
+}
+
+.accent-color .widget-tag-cloud .tag-list a:hover {
+    background-color: var(--color-gray);
+    color: #fff;
+}
+
+.accent-color .main-navbar {
+    background-color: rgb(0, 0, 0);
+    box-shadow: -5px 10px 12px -10px rgba(0, 0, 0, 0.9);
+}
+
+.accent-color .single-page-nav-menu > li > a {
+	color: #fff;
+}
+
+.accent-color .single-page-nav-menu li:focus {
+    background-color: transparent;
+    color: var(--color-dark);
+}
+
+.accent-color .my-short-details .nav-pills > li > .active {
+    background-color: transparent;
+    border-bottom-color: var(--color-light);
+	color: var(--color-light);
+}
+
+.accent-color .my-short-details .nav-pills > li > a:hover {
+    border-bottom-color: var(--color-light);
+}
+
+.accent-color .section-services {
+    background-color: var(--color-dark-gray-bg);
+}
+
+.accent-color .section-services svg path {
+	stroke: #ccc;
+}
+
+.accent-color .service-title,
+.accent-color .service-details {
+	color: var(--color-light);
+}
+
+.accent-color .portfolio-menu a:hover,
+.accent-color .active-port > a {
+    color: var(--color-light);
+}
+
+.accent-color .portfolio-article a:hover .portfolio-title {
+	color: var(--color-light);
+}
+
+.accent-color .work-progress {
+    background-color: var(--color-dark-gray-bg); 
+}
+
+.accent-color .purecounter,
+.accent-color .counter p {
+	color: var(--color-light);
+}
+
+.accent-color .testimonials .section-title strong {
+	color: var(--color-light);
+}
+
+.accent-color .section-blog .post-grid-style-wrapper {
+	background-color: var(--color-light);
+}
+
+.accent-color .section-blog .post-title a,
+.accent-color .section-blog .post-excerpt p {
+	color: var(--color-light);
+}
+
+.accent-color .section-blog .post-title a:hover {
+	color: var(--color-light);
+}
+
+.accent-color .post-time, 
+.accent-color .post-comment {
+	color: var(--color-light);
+}
+
+.accent-color .load-more-button a {
+	background-color: var(--color-light);
+	color: var(--color-light);
+}
+
+.accent-color .load-more-button a:hover, 
+.accent-color .load-more-button a:focus, 
+.accent-color .load-more-button a:active:focus {
+	background-color: var(--color-light);
+	color: var(--color-light);
+}
+
+.accent-color .blog-post .post-title a:hover {
+	color: var(--color-light);
+}
+
+.accent-color .post-single-wrapper .post-content blockquote {
+	border-left-color: var(--color-light);
+}
+
+.accent-color .tag-cloud a:hover,
+.accent-color .social-share-widget a:hover {
+	color: var(--color-light);	
+}
+
+.accent-color .related-post:before {
+	background-color: var(--color-light);
+}
+
+.accent-color .related-post .title {
+	color: var(--color-light);
+}
+
+.accent-color .related-post .post-title a {
+	color: var(--color-light);
+}
+
+.accent-color .related-post .post-title a:hover {
+	color: var(--color-light);
+}
+
+.dark-style .comment-content .reply a:hover {
+    color: var(--color-light);
+}
+
+.accent-color .page-footer {
+	background-color: var(--color-light);
+}
+
+.accent-color .social-widget-footer a {
+	color: var(--color-light);
+}
+
+.accent-color .copyright span {
+	color: var(--color-light);
+}
