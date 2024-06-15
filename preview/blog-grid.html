@@ -47,7 +47,7 @@
         <!-- Font Awesome -->
         <link href="assets/fonts/fontawesome/css/all.min.css" rel="stylesheet">
     </head>
-    <body id="page" data-spy="scroll" data-target=".navbar-fixed-top" class="sticky-footer-reveal">
+    <body id="page" class="header-nav-scrollspy sticky-footer-reveal">
         <!----- Preloader ----->
         <div id="preloader">
             <div class="preloader-plane-wrapper">
@@ -57,48 +57,56 @@
             <div class="loader-section section-right"></div>
         </div>
         <!----- Header ----->
-        <header class="page-header page-title-bar background parallax-background">
-            <div class="container">
-                <div class="row justify-content-end align-content-end vh-60">
-                    <div class="hero">
-                        <h2 class="title page-title highlight-last-word">Blog List</h2>
-                        <div class="page-bread-crumb">
-                            <span><a href="#">Home</a></span>
-                            <span>.</span>
-                            <span class="page-active">Blog List</span>
+        <header id="page-header" class="page-header">
+            <!---- Navigation Menu ---->
+            <nav class="main-navbar animated-header">
+                <div class="container">
+                    <div class="main-navbar-wrapper">
+                        <div class="navbar-brand">
+                            <h1 class="navbar-brand-wrapper">
+                                <a href="gradient.html">Jason.</a>
+                            </h1>
                         </div>
-                    </div>            
-                </div>
-            </div>
-        </header>        
-        <!----- Navigation Menu ----->
-        <nav class="main-navbar animated-header">
-            <div class="container">
-                <div class="main-navbar-wrapper">
-                    <div class="navbar-brand">
-                        <h1 class="navbar-brand-wrapper">
-                            <a href="#body">Jason.</a>
-                        </h1>
-                    </div>
-                    <div class="navbar-wrapper">
-                        <ul id="nav" class="nav navbar-nav single-page-nav-menu">
-                            <li><a href="gradient.html#page-header" class="single-page-nav-item">Home</a></li>
-                            <li><a href="gradient.html#section-about" class="single-page-nav-item">About</a></li>
-                            <li><a href="gradient.html#section-services" class="single-page-nav-item">Services</a></li>
-                            <li><a href="gradient.html#section-portfolio" class="single-page-nav-item">Portfolio</a></li>
-                            <li><a href="gradient.html#section-blog" class="single-page-nav-item">Blog</a></li>
-                            <li><a href="gradient.html#section-contact" class="single-page-nav-item">Contact</a></li>
-                        </ul>
-                        <div id="sidebar-toggle" class="sidebar-toggle">
-                            <span class="menu-icon"></span>
+                        <div class="navbar-wrapper">
+                            <ul id="nav" class="nav navbar-nav single-page-nav-menu">
+                                <li><a href="gradient.html#section-home" class="single-page-nav-item">Home</a></li>
+                                <li><a href="gradient.html#section-about" class="single-page-nav-item">About</a></li>
+                                <li><a href="gradient.html#section-services" class="single-page-nav-item">Services</a></li>
+                                <li><a href="gradient.html#section-portfolio" class="single-page-nav-item">Portfolio</a></li>
+                                <li><a href="gradient.html#section-blog" class="single-page-nav-item">Blog</a></li>
+                                <li><a href="gradient.html#section-contact" class="single-page-nav-item">Contact</a></li>
+                            </ul>
+                            <div id="sidebar-toggle" class="sidebar-toggle">
+                                <span class="menu-icon"></span>
+                            </div>
                         </div>
                     </div>
+                </div>                
+            </nav>
+        </header>
+        <!----- Main Content ----->
+        <main id="main-content" class="main-content sidebar-nav-scrollspy">
+            <!---- Page Blog Section ---->
+            <section id="section-blog-page">
+                <!---- Page Home ---->
+                <div class="page-home p-0">
+                    <div class="home page-title-bar background parallax-background">
+                        <div class="home-wrapper">
+                            <div class="container">
+                                <div class="row justify-content-end align-content-end vh-60">
+                                    <div class="hero">
+                                        <h2 class="title page-title highlight-last-word">Blog List</h2>
+                                        <div class="page-bread-crumb">
+                                            <span><a href="#">Home</a></span>
+                                            <span>.</span>
+                                            <span class="page-active">Blog List</span>
+                                        </div>
+                                    </div>            
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
-            </div>                
-        </nav>
-        <!----- Blog Grid ----->
-        <main id="main-content" class="main-content">
-            <div class="page-blog">
                 <div class="container blog-post">
                     <!--- Blog Grid Post --->
                     <div class="row row-cols-1 row-cols-sm-2 row-cols-md-2 row-cols-lg-3 row-cols-xl-3 gx-1 gx-sm-4 gx-lg-4">
@@ -115,7 +123,7 @@
                                     </h4>
                                     <div class="post-meta">
                                         <a href="#" class="post-time">
-                                            <time datetime="P365D">Apr 20, 2024</time>
+                                            <time datetime="P365D">Jun 14, 2024</time>
                                         </a>
                                         <a href="#" class="post-comment">
                                             <span>7</span>
@@ -142,7 +150,7 @@
                                     </h4>
                                     <div class="post-meta">
                                         <a href="#" class="post-time">
-                                            <time datetime="P365D">Jan 18, 2023</time>
+                                            <time datetime="P365D">May 25, 2024</time>
                                         </a>
                                         <a href="#" class="post-comment">
                                             <span>2</span>
@@ -169,7 +177,7 @@
                                     </h4>
                                     <div class="post-meta">
                                         <a href="#" class="post-time">
-                                            <time datetime="P365D">Aug 28, 2021</time>
+                                            <time datetime="P365D">Apr 15, 2024</time>
                                         </a>
                                         <a href="#" class="post-comment">
                                             <span>3</span>
@@ -196,7 +204,7 @@
                                     </h4>
                                     <div class="post-meta">
                                         <a href="#" class="post-time">
-                                            <time datetime="P365D">Sep 28, 2020</time>
+                                            <time datetime="P365D">Apr 10, 2024</time>
                                         </a>
                                         <a href="#" class="post-comment">
                                             <span>5</span>
@@ -223,7 +231,7 @@
                                     </h4>
                                     <div class="post-meta">
                                         <a href="#" class="post-time">
-                                            <time datetime="P365D">Mar 05, 2018</time>
+                                            <time datetime="P365D">Mar 18, 2024</time>
                                         </a>
                                         <a href="#" class="post-comment">
                                             <span>1</span>
@@ -250,7 +258,7 @@
                                     </h4>
                                     <div class="post-meta">
                                         <a href="#" class="post-time">
-                                            <time datetime="P365D">Jun 12, 2017</time>
+                                            <time datetime="P365D">Feb 16, 2024</time>
                                         </a>
                                         <a href="#" class="post-comment">
                                             <span>4</span>
@@ -294,7 +302,7 @@
                         </div>
                     </div>
                 </div>
-            </div>
+            </section>
         </main>
         <!----- Footer ----->
         <footer id="page-footer" class="page-footer">
@@ -327,12 +335,13 @@
                     </div>
                 </div>
                 <nav class="menubar">
-                    <ul id="nav" class="nav navbar-nav off-canvas-navmenu">
-                        <li><a href="#page-header" class="off-canvas-navmenu-item">Home</a></li>
-                        <li><a href="#section-about" class="off-canvas-navmenu-item">About</a></li>
-                        <li><a href="#section-portfolio" class="off-canvas-navmenu-item">Portfolio</a></li>
-                        <li><a href="#section-blog" class="off-canvas-navmenu-item">Blog</a></li>
-                        <li><a href="#section-contact" class="off-canvas-navmenu-item">Contact</a></li>
+                    <ul id="nav-sidebar" class="nav navbar-nav off-canvas-navmenu">
+                        <li><a href="gradient.html#section-home" class="off-canvas-navmenu-item">Home</a></li>
+                        <li><a href="gradient.html#section-about" class="off-canvas-navmenu-item">About</a></li>
+                        <li><a href="gradient.html#section-services" class="off-canvas-navmenu-item">Services</a></li>
+                        <li><a href="gradient.html#section-portfolio" class="off-canvas-navmenu-item">Portfolio</a></li>
+                        <li><a href="gradient.html#section-blog" class="off-canvas-navmenu-item">Blog</a></li>
+                        <li><a href="gradient.html#section-contact" class="off-canvas-navmenu-item">Contact</a></li>
                     </ul>
                 </nav>
                 <div class="widgets">
@@ -343,7 +352,7 @@
                                 <button type="submit">
                                     <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                         <circle cx="11.5" cy="11.5" r="9.5" stroke="#7e7e7e" stroke-width="1.5"></circle>
-                                        <path d="M20 20L22 22" stroke="#ccc" stroke-width="1.5" stroke-linecap="round"></path>
+                                        <path d="M20 20L22 22" stroke="#7e7e7e" stroke-width="1.5" stroke-linecap="round"></path>
                                     </svg>
                                 </button>
                             </form>
@@ -392,32 +401,32 @@
                             <ul class="list-unstyled recent-post-wrapper">
                                 <li class="recent-post-list">
                                     <a href="#" class="post-image-wrapper">
-                                        <img src="https://placehold.co/70x70" class="img-fluid post-thumbnailnail" alt="Recent Post Thumbnail">
+                                        <img src="assets/images/blog/post-images/b1.jpg" class="img-fluid post-thumbnailnail" alt="Recent Post Thumbnail">
                                         <span class="side-counter">1</span>
                                     </a>
                                     <div class="recent-post-content">
-                                        <h4 class="post-title"><a href="#">Utilizing mobile technology in the field</a></h4>
-                                        <span class="post-time"><time datetime="P365D">June 20, 2023</time></span>
+                                        <h4 class="post-title"><a href="blog-single.html">Transform Your Home with Minimalist Interiors</a></h4>
+                                        <span class="post-time"><time datetime="P365D">Jun 14, 2024</time></span>
                                     </div>
                                 </li>
                                 <li class="recent-post-list">
                                     <a href="#" class="post-image-wrapper">
-                                        <img src="https://placehold.co/70x70" class="img-fluid post-thumbnailnail" alt="Recent Post Thumbnail">
+                                        <img src="assets/images/blog/post-images/b2.jpg" class="img-fluid post-thumbnailnail" alt="Recent Post Thumbnail">
                                         <span class="side-counter">2</span>
                                     </a>
                                     <div class="recent-post-content">
-                                        <h4 class="post-title"><a href="#">hand-held pointing device that detects two-dimensional</a></h4>
-                                        <span class="post-time"><time datetime="P365D">June 25, 2023</time></span>
+                                        <h4 class="post-title"><a href="blog-single.html">Discover the Meaning Behind Each Bloom</a></h4>
+                                        <span class="post-time"><time datetime="P365D">May 25, 2024</time></span>
                                     </div>
                                 </li>
                                 <li class="recent-post-list">
                                     <a href="#" class="post-image-wrapper">
-                                        <img src="https://placehold.co/70x70" class="img-fluid post-thumbnailnail" alt="Recent Post Thumbnail">
+                                        <img src="assets/images/blog/post-images/b3.jpg" class="img-fluid post-thumbnailnail" alt="Recent Post Thumbnail">
                                         <span class="side-counter">3</span>
                                     </a>
                                     <div class="recent-post-content">
-                                        <h4 class="post-title"><a href="#">Most cameras can capture 2D images, while some</a></h4>
-                                        <span class="post-time"><time datetime="P365D">June 30, 2023</time></span>
+                                        <h4 class="post-title"><a href="blog-single.html">Revolutionizing Patient Care and Treatment</a></h4>
+                                        <span class="post-time"><time datetime="P365D">Apr 15, 2024</time></span>
                                     </div>
                                 </li>
                             </ul>

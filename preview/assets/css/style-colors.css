@@ -18,7 +18,7 @@
 		Dark Background
 		Accent Colors
 
-		accent-color
+		accent-color-green
 */
 
 /* Color Skins
@@ -176,6 +176,10 @@
 .dark-style .typed-content span:first-child,
 .dark-style #type {
 	color: #fff;
+}
+
+.dark-style .magnifiq-popup-source-link {
+	color: var(--color-light);
 }
 
 .dark-style .off-canvas-sidebar {
@@ -396,7 +400,7 @@
     color: var(--color-light);
 }
 
-.dark-style .portfolio-header .portfolio-title {
+.dark-style .portfolio-header .portfolio-title a {
     color: var(--color-light);
 }
 
@@ -459,11 +463,13 @@
 }
 
 .dark-style .blog-post .post-title a,
+.dark-style .blog-post-feature .post-title a,
 .dark-style .related-post .post-title a {
     color: var(--color-light);
 }
 
 .dark-style .blog-post .post-title a:hover,
+.dark-style .blog-post-feature .post-title a:hover,
 .dark-style .related-post .post-title a:hover {
     color: var(--color-gray);
 }
@@ -525,11 +531,11 @@
 }
 
 .dark-style .comment-content .reply a {
-    color: var(--color-light);
+    color: var(--color-gray);
 }
 
 .dark-style .comment-content .reply a:hover {
-    color: var(--color-gray);
+    color: var(--color-light);
 }
 
 .dark-style .author,
@@ -598,236 +604,192 @@
 
 /****** Accent Colors ******/
 
-.accent-color .preloader-plane {
-	border-color: #000;
+/*.accent-color-green ::selection {
+    background-color: var(--color-accent-1);
 }
 
-.accent-color ::selection {
-    background-color: var(--color-dark-gray);
+.accent-color-green ::-moz-selection {
+    background-color: var(--color-accent-1);
 }
 
-.accent-color ::-moz-selection {
-    background-color: var(--color-dark-gray);
+.accent-color-green img::selection {
+    background-color: var(--color-accent-1);
 }
 
-.accent-color img::selection {
-    background-color: var(--color-dark-gray);
+.accent-color-green img::-moz-selection {
+    background-color: var(--color-accent-1);
 }
 
-.accent-color img::-moz-selection {
-    background-color: var(--color-dark-gray);
-}
-
-.accent-color mark, 
-.accent-color .mark {
-    background-color: var(--color-dark-gray);
-}
-
-.dark-style .label:hover {
-    background-color: var(--color-gray);
-}
-
-.accent-color .btn {
-    background-color: var(--color-light);
-    color: #000;
-}
-
-.accent-color .btn:focus,
-.accent-color .btn:active:focus,
-.accent-color .btn.active:focus,
-.accent-color .btn.focus,
-.accent-color .btn:active.focus,
-.accent-color .btn.active.focus {
-    background-color: var(--color-light);
-    color: var(--color-dark);
-}
-
-.accent-color .btn:hover {
-    background-color: var(--color-light);
-    color: var(--color-dark);
-}
-
-.accent-color form button {
-    background-color: var(--color-dark);
+.accent-color-green mark, 
+.accent-color-green .mark {
+    background-color: var(--color-accent-1);
     color: #fff;
 }
 
-.accent-color form button:hover,
-.accent-color form button:focus,
-.accent-color form button:active:focus {
-    background-color: var(--color-light);
-    color: var(--color-dark);
-}
-
-.accent-color .off-canvas-sidebar-wrapper .topbar {
-    background-color: var(--color-dark);
-}
-
-.accent-color .off-canvas-sidebar-wrapper .topbar .brand-name {
-	color: var(--color-light);
-}
-
-.accent-color .widget-search-box .search-box-wrapper input {
-    background-color: var(--color-dark);
-    color: var(--color-light);
-}
-
-.accent-color .widget-search-box .search-box-wrapper button {
-    background-color: var(--color-dark);
-}
-
-.accent-color .widget-search-box .search-box-wrapper input:focus,
-.accent-color .widget-search-box .search-box-wrapper button:hover {
-    background-color: var(--color-dark-gray);
-}
-
-.accent-color .widget-post-categories a:hover {
-	color: var(--color-gray);
-}
-
-.accent-color .widget-post-categories a:hover + .post-counter {
-    color: var(--color-light);
-}
-
-.accent-color .widget-recent-post .recent-post-content .post-title a:hover {
-    color: var(--color-light-gray);
-}
-
-.accent-color .widget-tag-cloud .tag-list a:hover {
-    background-color: var(--color-gray);
+.accent-color-green .label:hover {
+    background-color: var(--color-accent-1);
     color: #fff;
 }
 
-.accent-color .main-navbar {
-    background-color: rgb(0, 0, 0);
-    box-shadow: -5px 10px 12px -10px rgba(0, 0, 0, 0.9);
+.accent-color-green .btn {
+    background-color: var(--color-accent-1);
+    color: #fff;
 }
 
-.accent-color .single-page-nav-menu > li > a {
-	color: #fff;
+.accent-color-green .btn:focus,
+.accent-color-green .btn:active:focus,
+.accent-color-green .btn.active:focus,
+.accent-color-green .btn.focus,
+.accent-color-green .btn:active.focus,
+.accent-color-green .btn.active.focus {
+    opacity: 0.5;
 }
 
-.accent-color .single-page-nav-menu li:focus {
+.accent-color-green .btn:hover {
+    opacity: 0.5;
+}
+
+.accent-color-green form button {
+    background-color: var(--color-accent-1);
+    color: #fff;
+}
+
+.accent-color-green form button:hover,
+.accent-color-green form button:focus,
+.accent-color-green form button:active:focus {
+    opacity: 0.5;
+}
+
+.accent-color-green .off-canvas-sidebar-wrapper .topbar {
+    background-color: var(--color-accent-1);
+}
+
+.accent-color-green .off-canvas-sidebar-wrapper .topbar .brand-name {
+	color: var(--color-light);
+}
+
+.accent-color-green .topbar-wrapper svg path {
+	stroke: var(--color-light);
+}
+
+.accent-color-green .widget-post-categories a:hover {
+	color: var(--color-accent-1);
+}
+
+.accent-color-green .widget-post-categories a:hover + .post-counter {
+    color: var(--color-accent-1);
+    opacity: 0.5;
+}
+
+.accent-color-green .widget-recent-post .recent-post-content .post-title a:hover {
+    color: var(--color-accent-1);
+}
+
+.accent-color-green .widget-tag-cloud .tag-list a:hover {
+    background-color: var(--color-accent-1);
+    color: #fff;
+}
+
+.accent-color-green .my-short-details .nav-pills > li > .active {
     background-color: transparent;
-    color: var(--color-dark);
+    border-bottom-color: var(--color-accent-1);
+	color: var(--color-accent-1);
 }
 
-.accent-color .my-short-details .nav-pills > li > .active {
-    background-color: transparent;
-    border-bottom-color: var(--color-light);
+.accent-color-green .my-short-details .nav-pills > li > a:hover {
+    border-bottom-color: var(--color-accent-1);
+}
+
+.accent-color-green .service-wrapper:hover .service-title {
+	color: var(--color-accent-1);
+}
+
+.accent-color-green .portfolio-menu a:hover,
+.accent-color-green .active-port > a {
+    color: var(--color-accent-1);
+}
+
+.accent-color-green .portfolio-article a:hover .portfolio-title {
+	color: var(--color-accent-1);
+}
+
+.accent-color-green .work-progress {
+    background-color: var(--color-accent-1); 
+}
+
+.accent-color-green .purecounter,
+.accent-color-green .counter p {
 	color: var(--color-light);
 }
 
-.accent-color .my-short-details .nav-pills > li > a:hover {
-    border-bottom-color: var(--color-light);
+.accent-color-green .testimonials .section-title strong {
+	color: var(--color-accent-1);
 }
 
-.accent-color .section-services {
-    background-color: var(--color-dark-gray-bg);
+.accent-color-green .section-blog .post-grid-style-wrapper {
+	background-color: var(--color-accent-1);
 }
 
-.accent-color .section-services svg path {
-	stroke: #ccc;
-}
-
-.accent-color .service-title,
-.accent-color .service-details {
+.accent-color-green .section-blog .post-title a,
+.accent-color-green .section-blog .post-excerpt p {
 	color: var(--color-light);
 }
 
-.accent-color .portfolio-menu a:hover,
-.accent-color .active-port > a {
-    color: var(--color-light);
+.accent-color-green .section-blog .post-title a:hover {
+	opacity: 0.5;
 }
 
-.accent-color .portfolio-article a:hover .portfolio-title {
+.accent-color-green .post-time, 
+.accent-color-green .post-comment {
+	color: var(--color-light);
+	opacity: 0.75;
+}
+
+.accent-color-green .load-more-button a {
+	background-color: var(--color-accent-1);
 	color: var(--color-light);
 }
 
-.accent-color .work-progress {
-    background-color: var(--color-dark-gray-bg); 
+.accent-color-green .load-more-button a:hover, 
+.accent-color-green .load-more-button a:focus, 
+.accent-color-green .load-more-button a:active:focus {
+	opacity: 0.5;
 }
 
-.accent-color .purecounter,
-.accent-color .counter p {
+.accent-color-green .blog-post .post-title a:hover,
+.accent-color-green .blog-post-feature .post-title a:hover, {
+	color: var(--color-accent-1);
+}
+
+.accent-color-green .post-single-wrapper .post-content blockquote {
+	border-left-color: var(--color-accent-1);
+}
+
+.accent-color-green .tag-cloud a:hover,
+.accent-color-green .social-share-widget a:hover {
+	color: var(--color-accent-1);	
+}
+
+.accent-color-green .related-post:before {
+	background-color: var(--color-accent-1);
+}
+
+.accent-color-green .related-post .title {
 	color: var(--color-light);
 }
 
-.accent-color .testimonials .section-title strong {
+.accent-color-green .related-post .post-title a {
 	color: var(--color-light);
 }
 
-.accent-color .section-blog .post-grid-style-wrapper {
-	background-color: var(--color-light);
-}
-
-.accent-color .section-blog .post-title a,
-.accent-color .section-blog .post-excerpt p {
-	color: var(--color-light);
-}
-
-.accent-color .section-blog .post-title a:hover {
-	color: var(--color-light);
-}
-
-.accent-color .post-time, 
-.accent-color .post-comment {
-	color: var(--color-light);
-}
-
-.accent-color .load-more-button a {
-	background-color: var(--color-light);
-	color: var(--color-light);
-}
-
-.accent-color .load-more-button a:hover, 
-.accent-color .load-more-button a:focus, 
-.accent-color .load-more-button a:active:focus {
-	background-color: var(--color-light);
-	color: var(--color-light);
-}
-
-.accent-color .blog-post .post-title a:hover {
-	color: var(--color-light);
-}
-
-.accent-color .post-single-wrapper .post-content blockquote {
-	border-left-color: var(--color-light);
-}
-
-.accent-color .tag-cloud a:hover,
-.accent-color .social-share-widget a:hover {
-	color: var(--color-light);	
-}
-
-.accent-color .related-post:before {
-	background-color: var(--color-light);
-}
-
-.accent-color .related-post .title {
-	color: var(--color-light);
-}
-
-.accent-color .related-post .post-title a {
-	color: var(--color-light);
-}
-
-.accent-color .related-post .post-title a:hover {
-	color: var(--color-light);
+.accent-color-green .related-post .post-title a:hover {
+	opacity: 0.5;
 }
 
 .dark-style .comment-content .reply a:hover {
-    color: var(--color-light);
+    color: var(--color-accent-1);
 }
 
-.accent-color .page-footer {
-	background-color: var(--color-light);
-}
-
-.accent-color .social-widget-footer a {
-	color: var(--color-light);
-}
-
-.accent-color .copyright span {
-	color: var(--color-light);
-}
+.accent-color-green .social-widget-footer a:hover {
+	color: var(--color-accent-1);
+}*/

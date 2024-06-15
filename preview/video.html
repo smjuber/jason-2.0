@@ -47,7 +47,7 @@
         <!-- Font Awesome -->
         <link href="assets/fonts/fontawesome/css/all.min.css" rel="stylesheet">
     </head>
-    <body id="page" data-spy="scroll" data-target=".navbar-fixed-top" class="home-page sticky-footer-reveal">
+    <body id="page" class="home-page header-nav-scrollspy sticky-footer-reveal">
         <!----- Preloader ----->
         <div id="preloader">
             <div class="preloader-plane-wrapper">
@@ -57,60 +57,65 @@
             <div class="loader-section section-right"></div>
         </div>
         <!----- Header ----->
-        <header id="page-header" class="page-header background video-background player" data-property="{videoURL:'https://www.youtube.com/watch?v=C5j0YFYGmuE', containment:'self', showControls:false, ratio:'16/9', quality: 'default', opacity: 0.5, autoPlay:true, mute:true, startAt:0, stopAt:210, loop:true, realfullscreen: true}">
-            <div class="header-content">
+        <header id="page-header" class="page-header">
+            <!---- Navigation Menu ---->
+            <nav class="main-navbar animated-header">
                 <div class="container">
-                    <div class="row justify-content-center align-content-center vh-100">
-                        <div class="typed-content">
-                            <span>Hi,</span>
-                            <span>I'm</span>
-                            <div id="in-details">
-                                <span>Jason</span>
-                                <span>Web^500 Designer</span>
-                            </div>
-                            <span id="type"></span>
+                    <div class="main-navbar-wrapper">
+                        <div class="navbar-brand">
+                            <h1 class="navbar-brand-wrapper">
+                                <a href="#body">Jason.</a>
+                            </h1>
                         </div>
-                        <div class="widget">
-                            <ul class="widget-wrapper social-widget social-widget-header">
-                                <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
-                                <li><a href="#"><i class="fa-brands fa-x-twitter"></i></a></li>
-                                <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
-                                <li><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li>
-                                <li><a href="#"><i class="fa-brands fa-dribbble"></i></a></li>
+                        <div class="navbar-wrapper">
+                            <ul id="nav" class="nav navbar-nav single-page-nav-menu">
+                                <li><a href="#section-home" class="single-page-nav-item">Home</a></li>
+                                <li><a href="#section-about" class="single-page-nav-item">About</a></li>
+                                <li><a href="#section-services" class="single-page-nav-item">Services</a></li>
+                                <li><a href="#section-portfolio" class="single-page-nav-item">Portfolio</a></li>
+                                <li><a href="#section-blog" class="single-page-nav-item">Blog</a></li>
+                                <li><a href="#section-contact" class="single-page-nav-item">Contact</a></li>
                             </ul>
+                            <div id="sidebar-toggle" class="sidebar-toggle">
+                                <span class="menu-icon"></span>
+                            </div>
                         </div>
                     </div>
-                </div>
-            </div>
+                </div>                
+            </nav>
         </header>
-        <!-- ^1000 = 1 second stay-->
-        <!----- Navigation Menu ----->
-        <nav class="main-navbar animated-header">
-            <div class="container">
-                <div class="main-navbar-wrapper">
-                    <div class="navbar-brand">
-                        <h1 class="navbar-brand-wrapper">
-                            <a href="#body">Jason.</a>
-                        </h1>
-                    </div>
-                    <div class="navbar-wrapper">
-                        <ul id="nav" class="nav navbar-nav single-page-nav-menu">
-                            <li><a href="#page-header" class="single-page-nav-item">Home</a></li>
-                            <li><a href="#section-about" class="single-page-nav-item">About</a></li>
-                            <li><a href="#section-services" class="single-page-nav-item">Services</a></li>
-                            <li><a href="#section-portfolio" class="single-page-nav-item">Portfolio</a></li>
-                            <li><a href="#section-blog" class="single-page-nav-item">Blog</a></li>
-                            <li><a href="#section-contact" class="single-page-nav-item">Contact</a></li>
-                        </ul>
-                        <div id="sidebar-toggle" class="sidebar-toggle">
-                            <span class="menu-icon"></span>
+        <!----- Main Content ----->
+        <main id="main-content" class="main-content sidebar-nav-scrollspy">
+            <!---- Home Section ---->
+            <section id="section-home" class="section-home p-0">
+                <div class="home background video-background player" data-property="{videoURL:'https://www.youtube.com/watch?v=C5j0YFYGmuE', containment:'self', showControls:false, ratio:'16/9', quality: 'default', opacity: 0.5, autoPlay:true, mute:true, startAt:0, stopAt:210, loop:true, realfullscreen: true}">
+                    <div class="home-wrapper">
+                        <div class="container">
+                            <div class="row justify-content-center align-content-center vh-100">
+                                <!-- ^1000 = 1 second stay-->
+                                <div class="typed-content">
+                                    <span>Hi,</span>
+                                    <span>I'm</span>
+                                    <div id="in-details">
+                                        <span>Jason</span>
+                                        <span>Web^500 Designer</span>
+                                    </div>
+                                    <span id="type"></span>
+                                </div>
+                                <div class="widget">
+                                    <ul class="widget-wrapper social-widget social-widget-home">
+                                        <li><a href="#"><i class="fa-brands fa-facebook-f"></i></a></li>
+                                        <li><a href="#"><i class="fa-brands fa-x-twitter"></i></a></li>
+                                        <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                                        <li><a href="#"><i class="fa-brands fa-linkedin-in"></i></a></li>
+                                        <li><a href="#"><i class="fa-brands fa-dribbble"></i></a></li>
+                                    </ul>
+                                </div>
+                            </div>
                         </div>
                     </div>
                 </div>
-            </div>                
-        </nav>
-        <!----- Main Content ----->
-        <main id="main-content" class="main-content">
+            </section>
             <!---- About Section ---->
             <section id="section-about" class="section-about">
                 <!--- About --->
@@ -242,7 +247,7 @@
                     </div>
                 </div>
             </section>
-            <!---- Services Section  ---->
+            <!---- Services Section ---->
             <section id="section-services" class="section-services">
                 <!--- Services --->
                 <div class="services">
@@ -333,82 +338,94 @@
                                     <div class="portfolios-wrapper">
                                         <div class="row row-cols-1 row-cols-sm-2 row-cols-md-2 row-cols-lg-3 row-cols-xl-3 gx-1 gx-sm-4 gx-lg-4 portfolios-row">
                                             <article class="col appsDevelopment portfolio-article">
-                                                <a href="portfolio-single.html" class="" title="">
+                                                <a href="assets/images/portfolio/1.jpg" class="portfolio-popup" data-source="portfolio-single.html" title="">
                                                     <img src="assets/images/portfolio/1.jpg" class="wow-p fadeIn animated portfolio-thumbnail" data-wow-delay="1s" alt="Minimalist"/>
-                                                    <div class="portfolio-header">
-                                                        <h3 class="portfolio-title">Minimalist</h3>
-                                                        <div class="portfolio-meta">
-                                                            <div class="post-time">
-                                                                <time datetime="P365D">Apr 14, 2024</time>
-                                                            </div>
+                                                </a>
+                                                <div class="portfolio-header">
+                                                    <h3 class="portfolio-title">
+                                                        <a href="portfolio-single.html">Minimalist</a>
+                                                    </h3>
+                                                    <div class="portfolio-meta">
+                                                        <div class="post-time">
+                                                            <time datetime="P365D">Jun 14, 2024</time>
                                                         </div>
                                                     </div>
-                                                </a>
+                                                </div>
                                             </article>
                                             <article class="col appsDevelopment portfolio-article">
-                                                <a href="portfolio-single.html" class="" title="">
+                                                <a href="assets/images/portfolio/2.jpg" class="portfolio-popup" data-source="portfolio-single.html" title="">
                                                     <img src="assets/images/portfolio/2.jpg" class="wow-p fadeIn animated portfolio-thumbnail" data-wow-delay="1s" alt="Design Matter"/>
-                                                    <div class="portfolio-header">
-                                                        <h3 class="portfolio-title">Design Matter</h3>
-                                                        <div class="portfolio-meta">
-                                                            <div class="post-time">
-                                                                <time datetime="P365D">Nov 21, 2023</time>
-                                                            </div>
+                                                </a>
+                                                <div class="portfolio-header">
+                                                    <h3 class="portfolio-title">
+                                                        <a href="portfolio-single.html">Design Matter</a>
+                                                    </h3>
+                                                    <div class="portfolio-meta">
+                                                        <div class="post-time">
+                                                            <time datetime="P365D">May 30, 2024</time>
                                                         </div>
                                                     </div>
-                                                </a>
+                                                </div>
                                             </article>
                                             <article class="col photoGraphy portfolio-article">
-                                                <a href="portfolio-single.html" class="" title="">
+                                                <a href="assets/images/portfolio/3.jpg" class="portfolio-popup" data-source="portfolio-single.html" title="">
                                                     <img src="assets/images/portfolio/3.jpg" class="wow-p fadeIn animated portfolio-thumbnail" data-wow-delay="1s" alt="Materials of Materiality"/>
-                                                    <div class="portfolio-header">
-                                                        <h3 class="portfolio-title">Materials of Materiality</h3>
-                                                        <div class="portfolio-meta">
-                                                            <div class="post-time">
-                                                                <time datetime="P365D">Sep 12, 2022</time>
-                                                            </div>
+                                                </a>
+                                                <div class="portfolio-header">
+                                                    <h3 class="portfolio-title">
+                                                        <a href="portfolio-single.html">Materials of Materiality</a>
+                                                    </h3>
+                                                    <div class="portfolio-meta">
+                                                        <div class="post-time">
+                                                            <time datetime="P365D">Apr 23, 2024</time>
                                                         </div>
                                                     </div>
-                                                </a>
+                                                </div>
                                             </article>
                                             <article class="col responsive portfolio-article">
-                                                <a href="portfolio-single.html" class="" title="">
+                                                <a href="assets/images/portfolio/4.jpg" class="portfolio-popup" data-source="portfolio-single.html" title="">
                                                     <img src="assets/images/portfolio/4.jpg" class="wow-p fadeIn animated portfolio-thumbnail" data-wow-delay="1s" alt="Dark Structure"/>
-                                                    <div class="portfolio-header">
-                                                        <h3 class="portfolio-title">Dark Structure</h3>
-                                                        <div class="portfolio-meta">
-                                                            <div class="post-time">
-                                                                <time datetime="P365D">Feb 02, 2020</time>
-                                                            </div>
+                                                </a>
+                                                <div class="portfolio-header">
+                                                    <h3 class="portfolio-title">
+                                                        <a href="portfolio-single.html">Dark Structure</a>
+                                                    </h3>
+                                                    <div class="portfolio-meta">
+                                                        <div class="post-time">
+                                                            <time datetime="P365D">Apr 02, 2024</time>
                                                         </div>
                                                     </div>
-                                                </a>
+                                                </div>
                                             </article>
                                             <article class="col webDesign appsDevelopment portfolio-article">
-                                                <a href="portfolio-single.html" class="" title="">
+                                                <a href="assets/images/portfolio/5.jpg" class="portfolio-popup" data-source="portfolio-single.html" title="">
                                                     <img src="assets/images/portfolio/5.jpg" class="wow-p fadeIn animated portfolio-thumbnail" data-wow-delay="1s" alt="Vector Graphics"/>
-                                                    <div class="portfolio-header">
-                                                        <h3 class="portfolio-title">Geometric Shapes</h3>
-                                                        <div class="portfolio-meta">
-                                                            <div class="post-time">
-                                                                <time datetime="P365D">Dec 17, 2018</time>
-                                                            </div>
+                                                </a>
+                                                <div class="portfolio-header">
+                                                    <h3 class="portfolio-title">
+                                                        <a href="portfolio-single.html">Geometric Shapes</a>
+                                                    </h3>
+                                                    <div class="portfolio-meta">
+                                                        <div class="post-time">
+                                                            <time datetime="P365D">Mar 17, 2024</time>
                                                         </div>
                                                     </div>
-                                                </a>
+                                                </div>
                                             </article>
                                             <article class="col appsDevelopment responsive portfolio-article">
-                                                <a href="portfolio-single.html" class="" title="">
+                                                <a href="assets/images/portfolio/5.jpg" class="portfolio-popup" data-source="portfolio-single.html" title="">
                                                     <img src="assets/images/portfolio/6.jpg" class="wow-p fadeIn animated portfolio-thumbnail" data-wow-delay="1s" alt="Open Plan"/>
-                                                    <div class="portfolio-header">
-                                                        <h3 class="portfolio-title">Open Plan</h3>
-                                                        <div class="portfolio-meta">
-                                                            <div class="post-time">
-                                                                <time datetime="P365D">Aug 21, 2016</time>
-                                                            </div>
+                                                </a>
+                                                <div class="portfolio-header">
+                                                    <h3 class="portfolio-title">
+                                                        <a href="portfolio-single.html">Open Plan</a>
+                                                    </h3>
+                                                    <div class="portfolio-meta">
+                                                        <div class="post-time">
+                                                            <time datetime="P365D">Feb 10, 2024</time>
                                                         </div>
                                                     </div>
-                                                </a>
+                                                </div>
                                             </article>
                                         </div>
                                     </div>
@@ -519,8 +536,8 @@
                             <p class="secction-subtitle small text-center">Vestibulum ante ipsum primis in <br>faucibus orci luctus et ultrices posuere cubilia Curae</p>
                         </div>
                     </div>
-                    <!--- Blog Grid --->
-                    <div class="blog-post">
+                    <!--- Feature Blog Post --->
+                    <div class="blog-post-feature">
                         <div class="row row-cols-1 row-cols-sm-2 row-cols-md-2 row-cols-lg-3 row-cols-xl-3 gx-1 gx-sm-4 gx-lg-4">
                             <article class="col post-article post-grid-style">
                                 <div class="post-grid-style-wrapper">
@@ -535,7 +552,7 @@
                                         </h4>
                                         <div class="post-meta">
                                             <a href="#" class="post-time">
-                                                <time datetime="P365D">Apr 20, 2024</time>
+                                                <time datetime="P365D">Jun 14, 2024</time>
                                             </a>
                                             <a href="#" class="post-comment">
                                                 <span>7</span>
@@ -562,7 +579,7 @@
                                         </h4>
                                         <div class="post-meta">
                                             <a href="#" class="post-time">
-                                                <time datetime="P365D">Jan 18, 2023</time>
+                                                <time datetime="P365D">May 25, 2024</time>
                                             </a>
                                             <a href="#" class="post-comment">
                                                 <span>2</span>
@@ -589,7 +606,7 @@
                                         </h4>
                                         <div class="post-meta">
                                             <a href="#" class="post-time">
-                                                <time datetime="P365D">Aug 28, 2021</time>
+                                                <time datetime="P365D">Apr 15, 2024</time>
                                             </a>
                                             <a href="#" class="post-comment">
                                                 <span>3</span>
@@ -747,9 +764,10 @@
                     </div>
                 </div>
                 <nav class="menubar">
-                    <ul id="nav" class="nav navbar-nav off-canvas-navmenu">
-                        <li><a href="#page-header" class="off-canvas-navmenu-item">Home</a></li>
+                    <ul id="nav-sidebar" class="nav navbar-nav off-canvas-navmenu">
+                        <li><a href="#section-home" class="off-canvas-navmenu-item">Home</a></li>
                         <li><a href="#section-about" class="off-canvas-navmenu-item">About</a></li>
+                        <li><a href="#section-services" class="off-canvas-navmenu-item">Services</a></li>
                         <li><a href="#section-portfolio" class="off-canvas-navmenu-item">Portfolio</a></li>
                         <li><a href="#section-blog" class="off-canvas-navmenu-item">Blog</a></li>
                         <li><a href="#section-contact" class="off-canvas-navmenu-item">Contact</a></li>
@@ -763,7 +781,7 @@
                                 <button type="submit">
                                     <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
                                         <circle cx="11.5" cy="11.5" r="9.5" stroke="#7e7e7e" stroke-width="1.5"></circle>
-                                        <path d="M20 20L22 22" stroke="#ccc" stroke-width="1.5" stroke-linecap="round"></path>
+                                        <path d="M20 20L22 22" stroke="#7e7e7e" stroke-width="1.5" stroke-linecap="round"></path>
                                     </svg>
                                 </button>
                             </form>
@@ -812,32 +830,32 @@
                             <ul class="list-unstyled recent-post-wrapper">
                                 <li class="recent-post-list">
                                     <a href="#" class="post-image-wrapper">
-                                        <img src="https://placehold.co/70x70" class="img-fluid post-thumbnailnail" alt="Recent Post Thumbnail">
+                                        <img src="assets/images/blog/post-images/b1.jpg" class="img-fluid post-thumbnailnail" alt="Recent Post Thumbnail">
                                         <span class="side-counter">1</span>
                                     </a>
                                     <div class="recent-post-content">
-                                        <h4 class="post-title"><a href="#">Utilizing mobile technology in the field</a></h4>
-                                        <span class="post-time"><time datetime="P365D">June 20, 2023</time></span>
+                                        <h4 class="post-title"><a href="blog-single.html">Transform Your Home with Minimalist Interiors</a></h4>
+                                        <span class="post-time"><time datetime="P365D">Jun 14, 2024</time></span>
                                     </div>
                                 </li>
                                 <li class="recent-post-list">
                                     <a href="#" class="post-image-wrapper">
-                                        <img src="https://placehold.co/70x70" class="img-fluid post-thumbnailnail" alt="Recent Post Thumbnail">
+                                        <img src="assets/images/blog/post-images/b2.jpg" class="img-fluid post-thumbnailnail" alt="Recent Post Thumbnail">
                                         <span class="side-counter">2</span>
                                     </a>
                                     <div class="recent-post-content">
-                                        <h4 class="post-title"><a href="#">hand-held pointing device that detects two-dimensional</a></h4>
-                                        <span class="post-time"><time datetime="P365D">June 25, 2023</time></span>
+                                        <h4 class="post-title"><a href="blog-single.html">Discover the Meaning Behind Each Bloom</a></h4>
+                                        <span class="post-time"><time datetime="P365D">May 25, 2024</time></span>
                                     </div>
                                 </li>
                                 <li class="recent-post-list">
                                     <a href="#" class="post-image-wrapper">
-                                        <img src="https://placehold.co/70x70" class="img-fluid post-thumbnailnail" alt="Recent Post Thumbnail">
+                                        <img src="assets/images/blog/post-images/b3.jpg" class="img-fluid post-thumbnailnail" alt="Recent Post Thumbnail">
                                         <span class="side-counter">3</span>
                                     </a>
                                     <div class="recent-post-content">
-                                        <h4 class="post-title"><a href="#">Most cameras can capture 2D images, while some</a></h4>
-                                        <span class="post-time"><time datetime="P365D">June 30, 2023</time></span>
+                                        <h4 class="post-title"><a href="blog-single.html">Revolutionizing Patient Care and Treatment</a></h4>
+                                        <span class="post-time"><time datetime="P365D">Apr 15, 2024</time></span>
                                     </div>
                                 </li>
                             </ul>

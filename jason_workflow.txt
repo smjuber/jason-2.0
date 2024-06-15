@@ -3,6 +3,26 @@ Bugs:-
 
 # Service section
 
+Final Tasks:-
+04. Check If any new issue - Root: & Video Background 
+05. Accent Color
+06. Final Check to no more issues on HTML, CSS & JS code 
+
+07. RTL
+
+08. Final Check and Devided
+09. Live Upload
+10. Documentaion
+11. Offer Price
+12. Banner Check & HTML Design
+
+
+
+
+
+
+
+
 Due Tasks-
 
 -- 01. Sliders/Carousel
@@ -21,12 +41,12 @@ Due Tasks-
 
 	// HTML Commenting,
 	// JS Commenting,
-	 Table Of Contents - CSS, 
+	// Table Of Contents - CSS, 
 	 Structure-shorting-Rearrenge - CSS, 
 
-	// CSS root [Color, bg-color, font-family, margin, padding] - CSS
+	// CSS root [Color, bg-color, font-family, padding] - CSS
 
-	Accent-Color []
+	Accent-Colors
 	// Background [Light, Dark]
 
 	RTL - CSS [Directional, Text-align, Float, Flexbox, Spacing If Needed] [Consider letter spacing, opacity/RGBA, ]

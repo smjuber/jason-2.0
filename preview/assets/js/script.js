@@ -7,7 +7,7 @@
 * Author URI:   https://smjuber.site
 * Version:      2.0
 * File:         Main Script
-* Last Update:  May 29, 2024
+* Last Update:  June 13, 2024
 * 
 * --------------------------------------------------------------------------- 
 *
@@ -64,8 +64,8 @@ jQuery(function($) {
         // Auto Height Home Page Size
         screenheight();
         function screenheight() {
-            const homePage = $('#page-header');
-            homePage.css({
+            const homeSection = $('.home-page #section-home');
+            homeSection.css({
                 'height': $(window).height() + 'px'
             });
             return false;
@@ -82,6 +82,11 @@ jQuery(function($) {
             }
             return false;
         });
+
+
+        // Spyscroll Menus
+        $('.header-nav-scrollspy').scrollspy({ target: '.single-page-nav-menu' });
+        $('.sidebar-nav-scrollspy').scrollspy({ target: '.off-canvas-navmenu' });
 
 
         // Off Canvas Sidebar
@@ -183,6 +188,19 @@ jQuery(function($) {
             fixedContentPos: false
         });
 
+        // Portfolio Gallery Image
+        $('.portfolio-popup').magnificPopup({
+            type:'image',
+            gallery:{enabled:true},
+            zoom:{enabled: true, duration: 350},
+            image: {
+            verticalFit: true,
+            titleSrc: function(item) {
+              return item.el.attr('title') + '<a class="magnifiq-popup-source-link" href="'+item.el.attr('data-source')+'">Know More</a>';
+            }
+          }
+        });
+
 
         // Fit Vids
         const jasonPageBody = $( 'body' );
@@ -222,8 +240,8 @@ jQuery(function($) {
 
 
         /* Slick Slider */
-        // Header Slider
-        $('.header-slider').slick({
+        // Home Slider
+        $('.home-slider').slick({
             dots: false,
             infinite: true,
             speed: 500,

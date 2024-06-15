@@ -47,28 +47,28 @@ jQuery(function($) { 'use strict';
         colorGold.addEventListener("click", switchGold);
         colorBlue.addEventListener("click", switchBlue);
         function switchPink() {
-            localStorage.setItem("colorCode", "pink-color");
-            body.classList.add("pink-color");
-            body.classList.remove("gold-color");
-            body.classList.remove("blue-color");
+            localStorage.setItem("colorCode", "accent-color-green");
+            body.classList.add("accent-color-green");
+            body.classList.remove("accent-color-gold");
+            body.classList.remove("accent-color-blue");
             colorPink.classList.add("active");
             colorGold.classList.remove("active");
             colorBlue.classList.remove("active");
         }
         function switchGold() {
-            localStorage.setItem("colorCode", "gold-color");
-            body.classList.add("gold-color");
-            body.classList.remove("pink-color");
-            body.classList.remove("blue-color");
+            localStorage.setItem("colorCode", "accent-color-gold");
+            body.classList.add("accent-color-gold");
+            body.classList.remove("accent-color-green");
+            body.classList.remove("accent-color-blue");
             colorPink.classList.remove("active");
             colorGold.classList.add("active");
             colorBlue.classList.remove("active");
         }
         function switchBlue() {
-            localStorage.setItem("colorCode", "blue-color");
-            body.classList.add("blue-color");
-            body.classList.remove("pink-color");
-            body.classList.remove("gold-color");
+            localStorage.setItem("colorCode", "accent-color-blue");
+            body.classList.add("accent-color-blue");
+            body.classList.remove("accent-color-green");
+            body.classList.remove("accent-color-gold");
             colorPink.classList.remove("active");
             colorGold.classList.remove("active");
             colorBlue.classList.add("active");
@@ -78,11 +78,11 @@ jQuery(function($) { 'use strict';
             if (currentColor === null) {
               return;
             }
-            if (currentColor === "pink-color") {
+            if (currentColor === "accent-color-green") {
                 switchPink();
-            } else if (currentColor === "gold-color") {
+            } else if (currentColor === "accent-color-gold") {
                 switchGold();
-            } else if (currentColor === "blue-color") {
+            } else if (currentColor === "accent-color-blue") {
                 switchBlue();
             }
         }

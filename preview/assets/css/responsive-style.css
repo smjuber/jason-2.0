@@ -37,9 +37,26 @@
         padding-left: 1.5rem;
         padding-right: 1.5rem;
     }
+
     p,
     .form-group label {
         font-size: 15px;
+    }
+
+    .form-group input[type="text"], 
+    .form-group input[type="email"], 
+    .form-group textarea {
+        font-size: 14px;
+    }
+
+    .form-control:focus~label, 
+    .hasValue~label {
+        font-size: 11px;
+    }
+
+    .btn {
+        font-size: 12px;
+        padding: 8px 30px;
     }
 
     /* Plugins */
@@ -47,12 +64,15 @@
     .typed-content span {
         font-size: 26px;
     }
+
     .typed-content span:first-child {
         font-size: 24px;
     }
+
     #type {
         font-size: 26px
     }
+
     .typed-cursor {
         font-size: 26px;
     }
@@ -62,6 +82,7 @@
     .off-canvas-sidebar {
         min-width: 320px;
     }
+
     .off-canvas-sidebar-wrapper .topbar, 
     .off-canvas-sidebar-wrapper .menubar, 
     .off-canvas-sidebar-wrapper .widgets {
@@ -70,14 +91,17 @@
         padding-left: calc(var(--bs-gutter-x)* .5);
         padding-right: calc(var(--bs-gutter-x)* .5);
     }
+
     .off-canvas-sidebar-wrapper .topbar {
         position: sticky;
         top: 0;
         z-index: 1;
     }
+
     .off-canvas-sidebar-wrapper .topbar-wrapper {
         padding: 0 10px;
     }
+
     .off-canvas-sidebar-wrapper .menubar {
         display: flex;
         padding-bottom: 0;
@@ -90,78 +114,80 @@
     .navbar-brand-wrapper a {
         font-size: 22px;
     }
+
     .main-navbar .single-page-nav-menu {
         display: none;
     }
 
-    /* Page Header */
+    /***** Home Section *****/
 
-    .social-widget-header a {
+    .social-widget-home a {
         font-size: 14px;
     }
+
+    /* Page Sections */
 
     .home-page > main > section {
         padding: 4.667rem 0;
     }
 
-    /* Section Header */
-
-    .section-title-wrapper h2 {
-        font-size: 28px;
-    }
-
-    /* Hero Section */
-    
     .hero {
         margin-bottom: 20px;
     }
+
     .hero .title {
         font-size: 24px;
     }
+
     .page-bread-crumb span {
         font-size: 12px;
     }
 
+    .section-title-wrapper h2 {
+        font-size: 28px;
+    }
+    
     /***** About Section *****/
 
     #section-about {
         padding-top: 1.5rem;
     }
-
-    /* About Details */
     
     .profile-gallery-slider .slick-dots {
         right: 15px;
     }
+
     .profile-gallery-slider .slick-dots li a {
         font-size: 55px;
     }
+
     .profile-gallery-masonry-wrapper {
         min-width: 220px;
     }
+
     .my-short-details .nav-pills > li > a {
         font-size: 15px;
     }
+
     .my-short-details .nav-pills {
         margin-bottom: 2rem;
     }
+
     .story-title {
         font-size: 20px;
         margin-bottom: 15px;
     }
+
     .identity li > strong {
         font-size: 16px;
     }
+
     .identity li > span {
         font-size: 15px;
     }
 
     /***** Services Section *****/
 
-    .services {
-        margin-top: 3rem;
-        padding: 3rem 0;
-    }
     .service-title {
         margin-top: 10px;
     }
@@ -173,6 +199,7 @@
     .portfolio-menu {
         margin-top: 2rem;
     }
+
     .portfolio-menu ul {
         align-items: start;
         flex-direction: row;
@@ -180,12 +207,19 @@
         font-size: 14px;
         justify-content: start;
     }
+
     .portfolio-menu ul li {
         margin-bottom: 5px;
     }
+
     .portfolios-wrapper {
         margin-top: 2rem;
     }
+
+    .portfolio-header .portfolio-title {
+        font-size: 18px;
+    }
+
     .author, 
     .post-time, 
     .post-comment {
@@ -195,33 +229,42 @@
     .hero .portfolio-title {
         font-size: 24px;
     }
+
     .section-portfolio-single {
         padding-bottom: 4.667rem;
         padding-top: 1.5rem;
     }
+
     .portfolio-gallery .item,
     .portfolio-gallery {
         margin-bottom: 1.5rem;
     }
+
     .portfolio-details .portfolio-meta > div {
         margin-bottom: 12px;
     }
+
     .portfolio-details .portfolio-meta span, 
     .portfolio-details .portfolio-meta a {
         font-size: 15px;
     }
+
     .portfolio-details .portfolio-meta .social-share-widget a {
         font-size: 14px;
     }
+
     .related-portfolio {
         margin-top: 45px;
     }
+
     .related-portfolio .title {
         margin-bottom: 25px;
     }
+
     .related-portfolio .portfolio-article {
         margin-bottom: 25px;
     }
+
     .related-portfolio .portfolio-article:last-child {
         margin-bottom: 0;
     }
@@ -232,15 +275,19 @@
         margin-top: 3rem;
         padding: 4.75rem 0;
     }
+
     .work-progress .counter {
         margin-bottom: 2rem;
     }
+
     .work-progress .col:last-child .counter {
         margin-bottom: 0;
     }
+
     .purecounter {
         line-height: 1.1;
     }
+
     .counter p {
         font-size: 16px;
     }
@@ -250,6 +297,7 @@
     .testimonials {
         padding-top: 4.667rem;
     }
+
     .testimonials .section-title h2 {
         font-size: 36px;
         margin-bottom: 30px;
@@ -260,65 +308,86 @@
     .section-blog .post-grid-style {
         margin-bottom: 25px;
     }
+
     .section-blog .post-grid-style:last-child {
         margin-bottom: 0;
     }
 
-    .page-blog {
+    .blog-post {
         padding-bottom: 4.667rem;
         padding-top: 1.5rem;
     }
-    .page-blog .post-grid-style:last-child {
+
+    .blog-post-feature .post-title a, 
+    .blog-post .post-title a, 
+    .related-post .post-title a {
+        font-size: 18px;
+    }
+
+    .blog-post .post-grid-style:last-child {
         margin-bottom: 0;
     }
+
     .pagination {
         margin-top: 30px;
     }
+
     .pagination .page-item .page-link {
         font-size: 15px;
     }
+
     .pagination svg {
         height: auto;
-        margin-bottom: 2px;
         max-width: 18px;
+        top: 0;
     }
 
     .hero .post-title {
         font-size: 24px;
     }
+
     .hero .post-meta {
         margin-top: 10px;
     }
+
     .section-blog-single {
         padding-bottom: 4.667rem;
         padding-top: 1.5rem;
     }
+
     .post-single-wrapper {
         margin-bottom: 40px;
     }
+
     .post-format {
         margin-bottom: 15px;
         margin-left: 0;
         margin-right: 0;
         width: auto;
     }
+
     .post-single-wrapper .post-content blockquote {
         margin: 20px 0;
         padding: 5px 0 5px 20px;
     }
+
     .post-widgets {
         align-items: start;
         margin-top: 30px;
     }
+
     .post-widgets .tag-cloud a {
         font-size: 15px;
     }
+
     .post-widgets .social-share-widget {
         margin-top: 30px;
     }
+
     .post-widgets .social-share-widget a {
         font-size: 14px;
     }
+
     .post-widgets .social-share-widget svg {
         margin-bottom: 4px;
         max-width: 16px;
@@ -330,19 +399,24 @@
         margin-right: 0;
         width: auto;
     }
+
     .related-post .title {
         margin-bottom: 25px;
         padding-top: 40px;
     }
+
     .related-post-content {
         padding-bottom: 40px;
     }
+
     .related-post .post-header {
         padding-top: 15px;
     }
+
     .related-post-content article {
         margin-bottom: 25px;
     }
+
     .related-post-content article:last-child {
         margin-bottom: 0;
     }
@@ -350,24 +424,40 @@
     .post-comments .title {
         margin-bottom: 28px;
     }
+
     .comment-list .comment-list-reply {
         padding-left: 20px;
     }
+
     .comment-avatar {
         margin-right: 15px;
     }
+
     .comment img {
         height: 60px;
         width: 60px;
     }
+
     .comment-meta-info {
         margin-bottom: 5px;
     }
+
+    .comment-author-name,
+    .comment-content .reply a {
+        font-size: 14px;
+    }
+
     .comment p {
         font-size: 14px;
     }
+
     .comment p:last-child {
         margin-bottom: 5px;
+    }
+
+    .post-time:before,
+    .post-comment:before {
+        top: 0;
     }
 
     /***** Contact Section *****/
@@ -375,15 +465,19 @@
     .contact-info {
         margin-top: 30px;
     }
+
     .contact-form-wrapper {
         margin: 40px 0 0;
     }
+
     .contact-form-wrapper > .container {
         padding: 0;
     }
+
     .form-icon-box-gap {
         margin: 20px;
     }
+
     .box-details address,
     .box-details p {
         margin-top: 15px;
@@ -394,9 +488,11 @@
     .page-not-found h1 {
         font-size: 125px;
     }
+
     .page-not-found p {
         font-size: 14px;
     }
+
     .error-page-back-button {
         font-size: 13px;
     }
@@ -406,16 +502,20 @@
     .section-comming-soon-title {
         font-size: 28px;
     }
+
     .section-comming-soon-subtitle,
     .section-comming-soon-status a {
         font-size: 14px;
     }
+
     timer {
         grid-template-columns: 150px 150px;
     }
+
     timer span {
         font-size: 70px;
     }
+
     timer p {
         font-size: 16px;
     }
@@ -427,10 +527,12 @@
     .page-footer {
         padding: 4.667rem 0;
     }
+
     footer .widget {
         margin-bottom: 10px;
         padding: 0;
     }
+
     .social-widget-footer a {
         font-size: 15px;
     }
@@ -441,9 +543,11 @@
         bottom: 0;
         right: 0;
     }
+
     .progress-wrap svg:first-child {
         width: 34px;
     }
+
     .progress-wrap svg:last-child {
         left: 8px;
         top: 7px;
@@ -460,8 +564,16 @@
     /* Bootstrap Reset */
 
     p,
-    .form-group label {
+    .form-group label,
+    .form-group input[type="text"], 
+    .form-group input[type="email"], 
+    .form-group textarea {
         font-size: 15px;
+    }
+
+    .form-control:focus~label, 
+    .hasValue~label {
+        font-size: 11px;
     }
 
     /* Plugins */
@@ -469,12 +581,15 @@
     .typed-content span {
         font-size: 36px;
     }
+
     .typed-content span:first-child {
         font-size: 32px;
     }
+
     #type {
         font-size: 36px
     }
+
     .typed-cursor {
         font-size: 36px;
     }
@@ -484,6 +599,7 @@
     .off-canvas-sidebar {
         min-width: 320px;
     }
+
     .off-canvas-sidebar-wrapper .topbar, 
     .off-canvas-sidebar-wrapper .menubar, 
     .off-canvas-sidebar-wrapper .widgets {
@@ -492,9 +608,11 @@
         padding-left: calc(var(--bs-gutter-x)* .5);
         padding-right: calc(var(--bs-gutter-x)* .5);
     }
+
     .off-canvas-sidebar-wrapper .topbar-wrapper {
         padding: 0 10px;
     }
+
     .off-canvas-sidebar-wrapper .menubar {
         display: flex;
         padding-bottom: 0;
@@ -513,13 +631,16 @@
     .navbar-brand-wrapper a {
         font-size: 22px;
     }
+
     .main-navbar .single-page-nav-menu {
         display: none;
     }
 
-    /* Page Header */
+    /***** Home Section *****/
 
-    .social-widget-header a {
+    /* Page Sections */
+
+    .social-widget-home a {
         font-size: 15px;
     }
 
@@ -527,23 +648,21 @@
         padding: 4.667rem 0;
     }
 
-    /* Section Header */
-
-    .section-title-wrapper h2 {
-        font-size: 28px;
-    }
-
-    /* Hero Section */
-
     .hero {
         margin-bottom: 20px;
     }
+
     .hero .title {
         font-size: 27px;
         max-width: 450px;
     }
+
     .page-bread-crumb span {
         font-size: 12px;
+    }
+
+    .section-title-wrapper h2 {
+        font-size: 28px;
     }
 
     /***** About Section *****/
@@ -551,54 +670,64 @@
     #section-about {
         padding-top: 1.5rem;
     }
+
     .profile-gallery-masonry-wrapper {
         min-width: 220px;
     }
+
     .my-short-details .nav-pills > li > a {
         font-size: 15px;
     }
+
     .my-short-details .nav-pills {
         margin-bottom: 2rem;
     }
+
     .story-title {
         font-size: 20px;
         margin-bottom: 15px;
     }
+
     .identity li > strong {
         font-size: 16px;
     }
+
     .identity li > span {
         font-size: 15px;
     }
 
     /***** Services Section *****/
 
-    .services {
-        margin-top: 3rem;
-        padding: 3rem 0;
-    }
     .service-title {
         margin-top: 10px;
     }
 
     /***** Portfolio Section *****/
 
-    /*** Portfolio ***/
+    /* Portfolio */
 
     .portfolio-menu {
         margin-top: 1rem;
     }
+
     .portfolio-menu ul {
         flex-direction: row;
         flex-wrap: wrap;
         font-size: 14px;
     }
+
     .portfolio-menu ul li {
         margin-bottom: 5px;
     }
+
     .portfolios-wrapper {
         margin-top: 2rem;
     }
+
+    .portfolio-header .portfolio-title {
+        font-size: 18px;
+    }
+
     .author, 
     .post-time, 
     .post-comment {
@@ -608,58 +737,71 @@
     .hero .portfolio-title {
         font-size: 27px;
     }
+
     .section-portfolio-single {
         padding-bottom: 4.667rem;
         padding-top: 1.5rem;
     }
+
     .portfolio-gallery .item,
     .portfolio-gallery {
         margin-bottom: 1.5rem;
     }
+
     .portfolio-details .portfolio-meta > div {
         margin-bottom: 12px;
     }
+
     .portfolio-details .portfolio-meta span, 
     .portfolio-details .portfolio-meta a {
         font-size: 15px;
     }
+
     .portfolio-details .portfolio-meta .social-share-widget a {
         font-size: 14px;
     }
+
     .related-portfolio {
         margin-top: 45px;
     }
+
     .related-portfolio .title {
         margin-bottom: 25px;
     }
+
     .related-portfolio .portfolio-article {
         margin-bottom: 25px;
     }
+
     .related-portfolio .portfolio-article:last-child {
         margin-bottom: 0;
     }
 
-    /*** Work Progress ***/
+    /* Work Progress */
 
     .work-progress {
         margin-top: 3rem;
         padding: 4.75rem 0;
     }
+
     .work-progress .counter {
         margin: 2rem;
     }
+
     .purecounter {
         line-height: 1.1;
     }
+
     .counter p {
         font-size: 16px;
     }
 
-    /*** Testimonials ***/
+    /* Testimonials */
 
     .testimonials {
         padding-top: 4.667rem;
     }
+
     .testimonials .section-title h2 {
         font-size: 36px;
         margin-bottom: 30px;
@@ -670,62 +812,82 @@
     .section-blog .post-grid-style {
         margin-bottom: 25px;
     }
+
     .section-blog .post-header {
         padding: 15px;
     }
+
     .section-blog .post-content {
         padding: 0 15px 10px;
     }
 
-    .page-blog {
+    .blog-post {
         padding-bottom: 4.667rem;
         padding-top: 1.5rem;
     }
+
+    .blog-post-feature .post-title a, 
+    .blog-post .post-title a, 
+    .related-post .post-title a {
+        font-size: 18px;
+    }
+
     .pagination {
         margin-top: 30px;
     }
+
     .pagination .page-item .page-link {
         font-size: 15px;
     }
+
     .pagination svg {
         height: auto;
-        margin-bottom: 2px;
         max-width: 18px;
+        top: -1px;
     }
 
     .hero .post-title {
         font-size: 27px;
     }
+
     .section-blog-single {
         padding-bottom: 4.667rem;
         padding-top: 1.5rem;
     }
+
     .post-single-wrapper {
         margin-bottom: 40px;
     }
+
     .post-format {
         margin-bottom: 15px;
         margin-left: 0;
         margin-right: 0;
         width: auto;
     }
+
     .post-single-wrapper .post-content blockquote {
         margin: 20px 0;
         padding: 5px 0 5px 20px;
     }
+
     .post-widgets {
         align-items: start;
         margin-top: 30px;
     }
+
     .post-widgets .tag-cloud a {
         font-size: 15px;
     }
+
     .post-widgets .social-share-widget {
         margin-top: 15px;
     }
+
     .post-widgets .social-share-widget a {
         font-size: 14px;
     }
+
     .post-widgets .social-share-widget svg {
         margin-bottom: 4px;
         max-width: 16px;
@@ -737,19 +899,24 @@
         margin-right: 0;
         width: auto;
     }
+
     .related-post .title {
         margin-bottom: 25px;
         padding-top: 40px;
     }
+
     .related-post-content {
         padding-bottom: 40px;
     }
+
     .related-post .post-header {
         padding-top: 15px;
     }
+
     .related-post-content article {
         margin-bottom: 25px;
     }
+
     .related-post-content article:last-child {
         margin-bottom: 0;
     }
@@ -757,22 +924,33 @@
     .post-comments .title {
         margin-bottom: 28px;
     }
+
     .comment-list .comment-list-reply {
         padding-left: 20px;
     }
+
     .comment-avatar {
         margin-right: 15px;
     }
+
     .comment img {
         height: 60px;
         width: 60px;
     }
+
     .comment-meta-info {
         margin-bottom: 5px;
     }
-    .comment p {
+
+    .comment-author-name,
+    .comment-content .reply a {
         font-size: 14px;
     }
+
+    .comment p {
+        font-size: 15px;
+    }
+
     .comment p:last-child {
         margin-bottom: 5px;
     }
@@ -782,15 +960,19 @@
     .contact-info {
         margin-top: 30px;
     }
+
     .contact-form-wrapper {
         margin: 40px 0 0;
     }
+
     .contact-form-wrapper > .container {
         padding: 0;
     }
+
     .form-icon-box-gap {
         margin: 20px;
     }
+
     .box-details address,
     .box-details p {
         margin-top: 15px;
@@ -801,6 +983,7 @@
     .page-not-found h1 {
         font-size: 180px;
     }
+
     .page-not-found p {
         font-size: 15px;
     }
@@ -810,30 +993,34 @@
     timer {
         grid-template-columns: 150px 150px 150px 150px;
     }
+
     timer span {
         font-size: 100px;
     }
 
     /***** Footer *****/
 
-    /*** Footer Content ***/
+    /* Footer Content */
 
     .page-footer {
         padding: 4.667rem 0;
     }
+
     .social-widget-footer a {
         font-size: 15px;
     }
 
-    /*** Scroll To Top & Progress ***/
+    /* Scroll To Top & Progress */
 
     .progress-wrap {
         bottom: 0;
         right: 0;
     }
+
     .progress-wrap svg:first-child {
         width: 34px;
     }
+
     .progress-wrap svg:last-child {
         left: 8px;
         top: 7px;
@@ -849,8 +1036,16 @@
 
     /* Bootstrap Reset */
 
-    .form-group label {
+    .form-group label,
+    .form-group input[type="text"], 
+    .form-group input[type="email"], 
+    .form-group textarea {
         font-size: 15px;
+    }
+
+    .form-control:focus~label, 
+    .hasValue~label {
+        font-size: 11px;
     }
 
     /* Plugins */
@@ -858,12 +1053,15 @@
     .typed-content span {
         font-size: 48px;
     }
+
     .typed-content span:first-child {
         font-size: 36px;
     }
+
     #type {
         font-size: 48px
     }
+
     .typed-cursor {
         font-size: 48px;
     }
@@ -881,9 +1079,12 @@
     .navbar-brand-wrapper a {
         font-size: 24px;
     }
-    .social-widget-header a {
+
+    .social-widget-home a {
         font-size: 16px;
     }
+
+    /***** Home Section *****/
 
     /* Page Header */
 
@@ -891,83 +1092,93 @@
         padding: 6.25rem 0;
     }
 
-    /* Section Header */
+    .hero {
+        margin-bottom: 20px;
+    }
+
+    .hero .title {
+        font-size: 32px;
+    }
+
+    .page-bread-crumb span {
+        font-size: 13px;
+    }
 
     .section-title-wrapper h2 {
         font-size: 28px;
     }
 
-    /* Hero Section */
-
-    .hero {
-        margin-bottom: 20px;
-    }
-    .hero .title {
-        font-size: 32px;
-    }
-    .page-bread-crumb span {
-        font-size: 13px;
-    }
-
     /***** About Section *****/
-
-    /*** About ***/
 
     #section-about {
         padding-top: 2.25rem;
     }
+
     .profile-gallery-slider .slick-dots {
         right: 15px;
     }
+
     .profile-gallery-slider .slick-dots li a {
         font-size: 55px;
     }
+
     .profile-gallery-masonry-wrapper {
         min-width: 220px;
     }
+
     .my-short-details .nav-pills > li > a {
         font-size: 15px;
     }
+
     .my-short-details .nav-pills {
         margin-bottom: 2rem;
     }
+
     .story-title {
         font-size: 24px;
         margin-bottom: 15px;
     }
+
     .identity li > strong {
         font-size: 16px;
     }
+
     .identity li > span {
         font-size: 15px;
     }
 
     /***** Services Section *****/
 
-    .services {
-        margin-top: 3rem;
-        padding: 3rem 0;
-    }
     .service-title {
         margin-top: 10px;
     }
 
     /***** Portfolio Section *****/
 
+    /* Portfolio */
+
     .portfolio-menu {
         margin-top: 1rem;
     }
+
     .portfolio-menu ul {
         flex-direction: row;
         flex-wrap: wrap;
         font-size: 14px;
     }
+
     .portfolio-menu ul li {
         margin-bottom: 5px;
     }
+
     .portfolios-wrapper {
         margin-top: 2rem;
     }
+
+    .portfolio-header .portfolio-title {
+        font-size: 18px;
+    }
+
     .author, 
     .post-time, 
     .post-comment {
@@ -977,24 +1188,30 @@
     .hero .portfolio-title {
         font-size: 32px;
     }
+
     .section-portfolio-single {
         padding-bottom: 6.25rem;
         padding-top: 2.25rem;
     }
+
     .portfolio-gallery .item,
     .portfolio-gallery {
         margin-bottom: 1.5rem;
     }
+
     .portfolio-details .portfolio-meta > div {
         margin-bottom: 12px;
     }
+
     .portfolio-details .portfolio-meta span, 
     .portfolio-details .portfolio-meta a {
         font-size: 15px;
     }
+
     .portfolio-details .portfolio-meta .social-share-widget a {
         font-size: 15px;
     }
+
     .portfolio-details .portfolio-meta svg {
         margin-top: 1px;
     }
@@ -1002,31 +1219,36 @@
     .related-portfolio {
         margin-top: 65px;
     }
+
     .related-portfolio .title {
         margin-bottom: 25px;
     }
+
     .related-portfolio .portfolio-article:last-child {
         margin-bottom: 0;
     }
 
-    /*** Work Progress ***/
+    /* Work Progress */
 
     .work-progress {
         margin-top: 3rem;
         padding: 4.75rem 0;
     }
+
     .purecounter {
         line-height: 1.1;
     }
+
     .counter p {
         font-size: 16px;
     }
 
-    /*** testimonials ***/
+    /* testimonials */
 
     .testimonials {
         padding-top: 4.667rem;
     }
+
     .testimonials .section-title h2 {
         font-size: 42px;
     }
@@ -1037,61 +1259,81 @@
         margin-bottom: 25px;
     }
 
-    .page-blog {
+    .blog-post {
         padding-bottom: 6.25rem;
         padding-top: 2.25rem;
     }
-    .page-blog .post-grid-style:last-child {
+
+    .blog-post .post-grid-style:last-child {
         margin-bottom: 0;
     }
+
+    .blog-post-feature .post-title a, 
+    .blog-post .post-title a, 
+    .related-post .post-title a {
+        font-size: 18px;
+    }
+
     .pagination {
         margin-top: 30px;
     }
+
     .pagination .page-item .page-link {
         font-size: 16px;
     }
+
     .pagination svg {
         height: auto;
-        margin-bottom: 3px;
         max-width: 18px;
+        top: 0;
     }
 
     .hero .post-title {
         font-size: 32px;
     }
+
     .hero .post-meta {
         margin-top: 10px;
     }
+
     .section-blog-single {
         padding-bottom: 4.667rem;
         padding-top: 2.25rem;
     }
+
     .post-single-w  rapper {
         margin-bottom: 40px;
     }
+
     .post-format {
         margin-bottom: 15px;
         margin-left: -60px;
         margin-right: -60px;
         width: auto;
     }
+
     .post-single-wrapper .post-content blockquote {
         margin: 20px 0;
         padding: 5px 0 5px 20px;
     }
+
     .post-widgets {
         align-items: start;
         margin-top: 30px;
     }
+
     .post-widgets .tag-cloud a {
         font-size: 15px;
     }
+
     .post-widgets .social-share-widget {
         margin-top: 18px;
     }
+
     .post-widgets .social-share-widget a {
         font-size: 15px;
     }
+
     .post-widgets .social-share-widget svg {
         margin-bottom: 4px;
         max-width: 16px;
@@ -1103,21 +1345,26 @@
         max-width: 100vw;
         width: 100vw;
     }
+
     .related-post:before {
         margin-left: calc(48% - 48vw);
     }
+
     .related-post .title {
         margin-bottom: 25px;
         padding-top: 40px;
     }
+
     .related-post-content {
         margin-left: calc(50% - 47.5vw);
         max-width: 95vw;
         padding-bottom: 40px;
     }
+
     .related-post .post-header {
         padding-top: 15px;
     }
+
     .related-post-content article:last-child {
         margin-bottom: 0;
     }
@@ -1125,22 +1372,33 @@
     .post-comments .title {
         margin-bottom: 28px;
     }
+
     .comment-list .comment-list-reply {
         padding-left: 20px;
     }
+
     .comment-avatar {
         margin-right: 15px;
     }
+
     .comment img {
         height: 60px;
         width: 60px;
     }
+
     .comment-meta-info {
         margin-bottom: 5px;
     }
-    .comment p {
+
+    .comment-author-name, 
+    .comment-content .reply a {
         font-size: 14px;
     }
+
+    .comment p {
+        font-size: 15px;
+    }
+
     .comment p:last-child {
         margin-bottom: 5px;
     }
@@ -1150,15 +1408,19 @@
     .contact-info {
         margin-top: 30px;
     }
+
     .contact-form-wrapper {
         margin: 40px 0 0;
     }
+
     .contact-form-wrapper > .container {
         padding: 0;
     }
+
     .form-icon-box-gap {
         margin: 20px;
     }
+
     .box-details address,
     .box-details p {
         margin-top: 15px;
@@ -1169,9 +1431,11 @@
     .page-not-found h1 {
         font-size: 190px;
     }
+
     .page-not-found p {
         font-size: 15px;
     }
+
     .error-page-back-button {
         font-size: 14px;
     }
@@ -1181,36 +1445,42 @@
     .section-comming-soon-title {
         font-size: 36px;
     }
+
     .section-comming-soon-subtitle,
     .section-comming-soon-status a {
         font-size: 15px;
     }
+
     timer {
         grid-template-columns: 175px 175px 175px 175px;
     }
+
     timer span {
         font-size: 100px;
     }
+
     timer p {
         font-size: 16px;
     }
 
     /***** Footer *****/
 
-    /*** Footer Content ***/
+    /* Footer Content */
 
     .page-footer {
         padding: 6.25rem 0;
     }
+
     footer .widget {
         margin-bottom: 10px;
         padding: 0;
     }
+
     .social-widget-footer a {
         font-size: 15px;
     }
 
-    /*** Scroll To Top & Progress ***/
+    /* Scroll To Top & Progress */
 
     .progress-wrap {
         bottom: 0;
@@ -1237,12 +1507,15 @@
     .typed-content span {
         font-size: 48px;
     }
+
     .typed-content span:first-child {
         font-size: 42px;
     }
+
     #type {
         font-size: 48px
     }
+
     .typed-cursor {
         font-size: 48px;
     }
@@ -1254,52 +1527,58 @@
     .navbar-brand-wrapper a {
         font-size: 24px;
     }
-    .social-widget-header a {
+
+    /***** Home Section *****/
+
+    .social-widget-home a {
         font-size: 16px;
     }
 
     /***** About Section *****/
 
-    /*** About ***/
-
     #section-about {
         padding-top: 2.5rem;
     }
+
     .profile-gallery-slider .slick-dots {
         right: 15px;
     }
+
     .profile-gallery-slider .slick-dots li a {
         font-size: 55px;
     }
+
     .profile-gallery-masonry-wrapper {
         min-width: 220px;
     }
+
     .my-short-details .nav-pills > li > a {
         font-size: 15px;
     }
+
     .my-short-details .nav-pills {
         margin-bottom: 2rem;
     }
+
     .story-title {
         font-size: 24px;
         margin-bottom: 15px;
     }
+
     .identity li > strong {
         font-size: 16px;
     }
+
     .identity li > span {
         font-size: 15px;
     }
 
     /***** Services Section *****/
 
-    .services {
-        margin-top: 3rem;
-        padding: 3rem 0;
-    }
     .service-title {
         margin-top: 10px;
     }
+
     .service-wrapper {
         padding-left: 0;
         padding-right: 0;
@@ -1313,9 +1592,10 @@
 
     /***** Blog Section *****/
 
-    .page-blog {
+    .blog-post {
         padding-top: 2.50rem;
     }
+
     .pagination {
         margin-top: 30px;
     }
@@ -1323,6 +1603,7 @@
     .section-blog-single {
         padding-top: 2.50rem;
     }
+
     .post-format {
         margin-bottom: 15px;
         margin-left: -160px;
@@ -1336,9 +1617,11 @@
         max-width: 100vw;
         width: 100vw;
     }
+
     .related-post:before {
         margin-left: calc(48% - 48vw);
     }
+
     .related-post-content {
         margin-left: calc(50% - 47.5vw);
         max-width: 95vw;
@@ -1363,12 +1646,15 @@
     .section-comming-soon-title {
         font-size: 42px;
     }
+
     timer {
         grid-template-columns: 200px 200px 200px 200px;
     }
+
     timer span {
         font-size: 100px;
     }
+
     timer p {
         font-size: 16px;
     }
@@ -1388,7 +1674,7 @@
 
     /***** Portfolio Section *****/
 
-    /*** Testimonial ***/
+    /* Testimonial */
 
     .testimonials .section-title h2 {
         font-size: 52px;
@@ -1403,6 +1689,7 @@
         max-width: 100vw;
         width: calc(100% + 441px);
     }
+
     .related-post-content {
         margin-left: -40px;
         margin-right: -40px;
