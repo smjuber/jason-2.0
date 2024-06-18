@@ -4,10 +4,9 @@ Bugs:-
 # Service section
 
 Final Tasks:-
-04. Check If any new issue - Root: & Video Background 
 05. Accent Color
-06. Final Check to no more issues on HTML, CSS & JS code 
 
+06. Final Check to no more issues on HTML, CSS & JS code 
 07. RTL
 
 08. Final Check and Devided

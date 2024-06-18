@@ -31,6 +31,10 @@
 
     /***** Basic Style *****/
 
+    :root {
+        --padding-section-y: 4.667rem;
+    }
+
     /* Bootstrap Reset */
 
     * > .container:not(form > .container) {
@@ -128,7 +132,7 @@
     /* Page Sections */
 
     .home-page > main > section {
-        padding: 4.667rem 0;
+        padding: var(--padding-section-y) 0;
     }
 
     .hero {
@@ -137,6 +141,10 @@
 
     .hero .title {
         font-size: 24px;
+    }
+
+    .page-bread-crumb {
+        margin-top: 5px;
     }
 
     .page-bread-crumb span {
@@ -230,8 +238,12 @@
         font-size: 24px;
     }
 
+    .hero .portfolio-meta {
+        margin-top: 5px;
+    }
+
     .section-portfolio-single {
-        padding-bottom: 4.667rem;
+        padding-bottom: var(--padding-section-y);
         padding-top: 1.5rem;
     }
 
@@ -295,7 +307,7 @@
     /* Testimonials */
 
     .testimonials {
-        padding-top: 4.667rem;
+        padding-top: var(--padding-section-y);
     }
 
     .testimonials .section-title h2 {
@@ -314,7 +326,7 @@
     }
 
     .blog-post {
-        padding-bottom: 4.667rem;
+        padding-bottom: var(--padding-section-y);
         padding-top: 1.5rem;
     }
 
@@ -339,7 +351,7 @@
     .pagination svg {
         height: auto;
         max-width: 18px;
-        top: 0;
+        top: -1px;
     }
 
     .hero .post-title {
@@ -347,11 +359,11 @@
     }
 
     .hero .post-meta {
-        margin-top: 10px;
+        margin-top: 5px;
     }
 
     .section-blog-single {
-        padding-bottom: 4.667rem;
+        padding-bottom: var(--padding-section-y);
         padding-top: 1.5rem;
     }
 
@@ -525,7 +537,7 @@
     /* Footer Content */
 
     .page-footer {
-        padding: 4.667rem 0;
+        padding: var(--padding-section-y) 0;
     }
 
     footer .widget {
@@ -560,6 +572,10 @@
 @media screen and ( min-width: 576px ) and ( max-width: 767.98px ) {
 
     /***** Basic Style *****/
+
+    :root {
+        --padding-section-y: 4.667rem;
+    }
 
     /* Bootstrap Reset */
 
@@ -645,7 +661,7 @@
     }
 
     .home-page > main > section {
-        padding: 4.667rem 0;
+        padding: var(--padding-section-y) 0;
     }
 
     .hero {
@@ -739,7 +755,7 @@
     }
 
     .section-portfolio-single {
-        padding-bottom: 4.667rem;
+        padding-bottom: var(--padding-section-y);
         padding-top: 1.5rem;
     }
 
@@ -799,7 +815,7 @@
     /* Testimonials */
 
     .testimonials {
-        padding-top: 4.667rem;
+        padding-top: var(--padding-section-y);
     }
 
     .testimonials .section-title h2 {
@@ -822,7 +838,7 @@
     }
 
     .blog-post {
-        padding-bottom: 4.667rem;
+        padding-bottom: var(--padding-section-y);
         padding-top: 1.5rem;
     }
 
@@ -851,7 +867,7 @@
     }
 
     .section-blog-single {
-        padding-bottom: 4.667rem;
+        padding-bottom: var(--padding-section-y);
         padding-top: 1.5rem;
     }
 
@@ -1003,7 +1019,7 @@
     /* Footer Content */
 
     .page-footer {
-        padding: 4.667rem 0;
+        padding: var(--padding-section-y) 0;
     }
 
     .social-widget-footer a {
@@ -1033,6 +1049,10 @@
 @media screen and ( min-width: 768px ) and ( max-width: 991.98px ) {
 
     /***** Basic Style *****/
+
+    :root {
+        --padding-section-y: 4.667rem;
+    }
 
     /* Bootstrap Reset */
 
@@ -1246,7 +1266,7 @@
     /* testimonials */
 
     .testimonials {
-        padding-top: 4.667rem;
+        padding-top: var(--padding-section-y);
     }
 
     .testimonials .section-title h2 {
@@ -1297,7 +1317,7 @@
     }
 
     .section-blog-single {
-        padding-bottom: 4.667rem;
+        padding-bottom: var(--padding-section-y);
         padding-top: 2.25rem;
     }
 

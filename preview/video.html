@@ -88,7 +88,7 @@
         <main id="main-content" class="main-content sidebar-nav-scrollspy">
             <!---- Home Section ---->
             <section id="section-home" class="section-home p-0">
-                <div class="home background video-background player" data-property="{videoURL:'https://www.youtube.com/watch?v=C5j0YFYGmuE', containment:'self', showControls:false, ratio:'16/9', quality: 'default', opacity: 0.5, autoPlay:true, mute:true, startAt:0, stopAt:210, loop:true, realfullscreen: true}">
+                <div id="bgndVideo" class="home background video-background player" data-property="{videoURL:'https://www.youtube.com/watch?v=C5j0YFYGmuE', containment:'.home-wrapper', showControls:false, ratio:'auto', quality: 'large', opacity: 0.5, autoPlay:true, mute:true, startAt:0, stopAt:210, loop:true, optimizeDisplay: true, addRaster: false, useOnMobile: true}">
                     <div class="home-wrapper">
                         <div class="container">
                             <div class="row justify-content-center align-content-center vh-100">
@@ -116,6 +116,7 @@
                     </div>
                 </div>
             </section>
+
             <!---- About Section ---->
             <section id="section-about" class="section-about">
                 <!--- About --->
@@ -945,6 +946,7 @@
         <!-- Bootstrap JS -->
         <script src="assets/js/bootstrap.bundle.min.js"></script>
         <!-- jQuery Library -->
+        <!-- <script src="assets/js/jquery.min.js"></script>  -->
         <script src="assets/js/jquery-3.7.1.min.js"></script>
         <!-- <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script> -->
         <!-- Slick Slider JS -->
@@ -963,6 +965,7 @@
         <script src="assets/js/jquery.fitvids.js"></script>
         <!-- MB YT player JS -->
         <script src="assets/js/jquery.mb.YTPlayer.min.js"></script>
+        <!-- <script src="assets/js/jquery.youtube-background.min.js"></script> -->
         <!-- Demo Preview Customization Panel JS -->
         <script src="assets/js/customization-panel.js"></script>
         <!-- Custom Script -->

@@ -20,17 +20,17 @@ jQuery(function($) {
 
     $(document).ready(function () {
 
-        // Preloader setting
+        /*** Preloader setting ***/
         setTimeout(function() {
             $('body').addClass('loaded');
         }, 3500);
         
         
-        // Video Background
-        jQuery(".video-background").YTPlayer();
+        /*** Video Background ***/
+        jQuery("#bgndVideo").YTPlayer();
 
         
-        // Last Word Style
+        /*** Last Word Style ***/
         $(".highlight-last-word").html(function() {
             const highLightText = $(this).text().trim().split(' ');
             const highLightLastWord = highLightText.pop();
@@ -38,7 +38,7 @@ jQuery(function($) {
         });
 
 
-        // Isotope SetUp
+        /*** Isotope SetUp ***/
         $('.portfolio-menu li').on('click', function(){
             $('.portfolio-menu li').removeClass('active-port');
             $(this).addClass('active-port');
@@ -57,11 +57,11 @@ jQuery(function($) {
         });
 
 
-        // Popover
+        /*** Popover ***/
         $('[data-bs-toggle="popover"]').popover({ trigger: "hover" });
     
 
-        // Auto Height Home Page Size
+        /*** Auto Height Home Page Size ***/
         screenheight();
         function screenheight() {
             const homeSection = $('.home-page #section-home');
@@ -73,7 +73,7 @@ jQuery(function($) {
         $(window).resize(screenheight);
 
 
-        // Navbar Auto Change
+        /*** Navbar Auto Change ***/
         $(window).on('scroll', function () {
             if ($(window).scrollTop() > 50) {
                 $('.main-navbar').removeClass('animated-header');           
@@ -84,12 +84,12 @@ jQuery(function($) {
         });
 
 
-        // Spyscroll Menus
+        /*** Spyscroll Menus ***/
         $('.header-nav-scrollspy').scrollspy({ target: '.single-page-nav-menu' });
         $('.sidebar-nav-scrollspy').scrollspy({ target: '.off-canvas-navmenu' });
 
 
-        // Off Canvas Sidebar
+        /*** Off Canvas Sidebar ***/
         jasonOffCanvasSidebar();
         function jasonOffCanvasSidebar() {
             $('#sidebar-toggle').on('click', function(event) {
@@ -110,7 +110,7 @@ jQuery(function($) {
         }
         
 
-        // Back To Top
+        /*** Back To Top ***/
         $(window).on('scroll', function(){
             if ($(this).scrollTop() > 100) {
                 $('.scroll-top').slideDown();
@@ -124,7 +124,7 @@ jQuery(function($) {
         });
 
 
-        // Typed JS
+        /*** Typed JS ***/
         $('#type').typed({
             stringsElement: $('#in-details'),
             typeSpeed: 100,
@@ -135,7 +135,7 @@ jQuery(function($) {
         });
 
 
-        // Fast Scroll For Navigation Menu
+        /*** Fast Scroll For Navigation Menu ***/
         $('.home-page .single-page-nav-item').on('click', function (e) {
             const anchor = $(this);
             $('html, body').stop().animate({
@@ -145,17 +145,17 @@ jQuery(function($) {
         });
 
 
-        // Wow JS
+        /*** Wow JS ***/
         new WOW( {mobile: false} ).init(); 
 
 
-        // PureCounter
+        /*** PureCounter ***/
         new PureCounter({
             selector: '.purecounter'
         });
 
 
-        // Detect form input are not empty
+        /*** Detect form input are not empty ***/
         $(".contact-form-wrapper .form-control, .comment-form-wrapper .form-control").on("input", function() {
             if ($(this).val()) {
               $(this).addClass("hasValue");
@@ -165,7 +165,7 @@ jQuery(function($) {
         });
 
 
-        /* Magnific Popup */
+        /*** Magnific Popup ***/
         // Profile Gallery Slider Image
         $('.profile-gallery-slider-popup').magnificPopup({
             type:'image',
@@ -202,12 +202,12 @@ jQuery(function($) {
         });
 
 
-        // Fit Vids
+        /*** Fit Vids ***/
         const jasonPageBody = $( 'body' );
         jasonPageBody.fitVids();
 
 
-        // Scroll Progress
+        /*** Scroll Progress ***/
         const progressPath = document.querySelector('.progress-wrap path');
         const pathLength = progressPath.getTotalLength();
         progressPath.style.transition = progressPath.style.WebkitTransition = 'none';
@@ -239,7 +239,7 @@ jQuery(function($) {
         });
 
 
-        /* Slick Slider */
+        /*** Slick Slider ***/
         // Home Slider
         $('.home-slider').slick({
             dots: false,
