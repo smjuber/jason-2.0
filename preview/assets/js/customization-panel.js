@@ -20,8 +20,9 @@ jQuery(function($) { 'use strict';
 
         const body = document.querySelector("body");
         const element = document.body
-        const colorPink = document.getElementById("pinkBtn");
-        const colorGold = document.getElementById("goldBtn");
+        const colorDefault = document.getElementById("defaultBtn");
+        const colorRed = document.getElementById("redBtn");
+        const colorGreen = document.getElementById("greenBtn");
         const colorBlue = document.getElementById("blueBtn");
         const toggleTheme = document.querySelector('.background-color-switch input[type="checkbox"]');
         const currentTheme = localStorage.getItem('theme');
@@ -43,34 +44,52 @@ jQuery(function($) { 'use strict';
 
 
         // Accent Color Switcher
-        colorPink.addEventListener("click", switchPink);
-        colorGold.addEventListener("click", switchGold);
+        colorDefault.addEventListener("click", switchDefault);
+        colorRed.addEventListener("click", switchRed);
+        colorGreen.addEventListener("click", switchGreen);
         colorBlue.addEventListener("click", switchBlue);
-        function switchPink() {
-            localStorage.setItem("colorCode", "accent-color-green");
-            body.classList.add("accent-color-green");
-            body.classList.remove("accent-color-gold");
-            body.classList.remove("accent-color-blue");
-            colorPink.classList.add("active");
-            colorGold.classList.remove("active");
-            colorBlue.classList.remove("active");
-        }
-        function switchGold() {
-            localStorage.setItem("colorCode", "accent-color-gold");
-            body.classList.add("accent-color-gold");
+        function switchDefault() {
+            localStorage.setItem("colorCode", "accent-color-default");
+            body.classList.add("accent-color-default");
+            body.classList.remove("accent-color-red");
             body.classList.remove("accent-color-green");
             body.classList.remove("accent-color-blue");
-            colorPink.classList.remove("active");
-            colorGold.classList.add("active");
+            colorDefault.classList.add("active");
+            colorRed.classList.remove("active");
+            colorGreen.classList.remove("active");
+            colorBlue.classList.remove("active");
+        }
+        function switchRed() {
+            localStorage.setItem("colorCode", "accent-color-red");
+            body.classList.add("accent-color-red");
+            body.classList.remove("accent-color-default");
+            body.classList.remove("accent-color-green");
+            body.classList.remove("accent-color-blue");
+            colorDefault.classList.remove("active");
+            colorRed.classList.add("active");
+            colorGreen.classList.remove("active");
+            colorBlue.classList.remove("active");
+        }
+        function switchGreen() {
+            localStorage.setItem("colorCode", "accent-color-green");
+            body.classList.add("accent-color-green");
+            body.classList.remove("accent-color-default");
+            body.classList.remove("accent-color-red");
+            body.classList.remove("accent-color-blue");
+            colorDefault.classList.remove("active");
+            colorRed.classList.remove("active");
+            colorGreen.classList.add("active");
             colorBlue.classList.remove("active");
         }
         function switchBlue() {
             localStorage.setItem("colorCode", "accent-color-blue");
             body.classList.add("accent-color-blue");
+            body.classList.remove("accent-color-default");
+            body.classList.remove("accent-color-red");
             body.classList.remove("accent-color-green");
-            body.classList.remove("accent-color-gold");
-            colorPink.classList.remove("active");
-            colorGold.classList.remove("active");
+            colorDefault.classList.remove("active");
+            colorRed.classList.remove("active");
+            colorGreen.classList.remove("active");
             colorBlue.classList.add("active");
         }
         function setStyle() {
@@ -78,10 +97,12 @@ jQuery(function($) { 'use strict';
             if (currentColor === null) {
               return;
             }
-            if (currentColor === "accent-color-green") {
-                switchPink();
-            } else if (currentColor === "accent-color-gold") {
-                switchGold();
+            if (currentColor === "accent-color-default") {
+                switchDefault();
+            } else if (currentColor === "accent-color-red") {
+                switchRed();
+            } else if (currentColor === "accent-color-green") {
+                switchGreen();
             } else if (currentColor === "accent-color-blue") {
                 switchBlue();
             }

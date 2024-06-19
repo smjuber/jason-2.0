@@ -80,9 +80,9 @@
     --color-dark: #121212;
     --color-dark-gray-bg: #161616;
     --color-dark-bg: #0e0e0e;
-    --color-accent-1: #65af00;
-    --color-accent-2: #fcaf35;
-    --color-accent-3: #6ad0df;
+    --color-accent-red: #e80b0b;
+    --color-accent-green: #65af00;
+    --color-accent-blue: #394cf9;
 }
 
 /****** 1.2 Preloader ******/
@@ -453,9 +453,51 @@ form button:active:focus {
 /* Popover */
 
 .jason-popover {
+    background-color: var(--color-light-gray);
     border: none;
     border-radius: 0;
     box-shadow: 0 0 20px 1px rgba(0, 0, 0, 0.11);
+}
+
+.jason-popover[data-popper-placement^=top]>.popover-arrow::before,
+.jason-popover[data-popper-placement^=top]>.popover-arrow:after {
+    border-top-color: var(--color-light-gray);
+}
+
+.jason-popover[data-popper-placement^=right]>.popover-arrow::before,
+.jason-popover[data-popper-placement^=right]>.popover-arrow:after {
+    border-right-color: var(--color-light-gray);
+}
+
+.jason-popover[data-popper-placement^=bottom]>.popover-arrow::before,
+.jason-popover[data-popper-placement^=bottom]>.popover-arrow:after {
+    border-bottom-color: var(--color-light-gray);
+}
+
+.jason-popover[data-popper-placement^=left]>.popover-arrow::before,
+.jason-popover[data-popper-placement^=left]>.popover-arrow:after {
+    border-left-color: var(--color-light-gray);
+}
+
+.jason-popover[data-popper-placement^=top]>.popover-arrow {
+    bottom: -8px;
+}
+
+.jason-popover[data-popper-placement^=right]>.popover-arrow {
+    left: -8px;
+}
+
+.jason-popover[data-popper-placement^=bottom]>.popover-arrow {
+    top: -8px;
+}
+
+.jason-popover[data-popper-placement^=left]>.popover-arrow {
+    right: -8px;
+}
+
+.jason-popover .popover-body {
+    font-size: 15px;
+    font-weight: 500;
 }
 
 /* Slick Slider Custom Style */

@@ -171,6 +171,53 @@
 	opacity: 0.75;
 }
 
+.color-popover {
+    border: none;
+    border-radius: 0;
+    background-color: #000;
+    box-shadow: none;
+}
+
+.color-popover[data-popper-placement^=top]>.popover-arrow::before,
+.color-popover[data-popper-placement^=top]>.popover-arrow:after {
+	border-top-color: #000;
+}
+
+.color-popover[data-popper-placement^=right]>.popover-arrow::before,
+.color-popover[data-popper-placement^=right]>.popover-arrow:after {
+	border-right-color: #000;
+}
+
+.color-popover[data-popper-placement^=bottom]>.popover-arrow::before,
+.color-popover[data-popper-placement^=bottom]>.popover-arrow:after {
+	border-bottom-color: #000;
+}
+
+.color-popover[data-popper-placement^=left]>.popover-arrow::before,
+.color-popover[data-popper-placement^=left]>.popover-arrow:after {
+	border-left-color: #000;
+}
+
+.color-popover[data-popper-placement^=top]>.popover-arrow {
+	bottom: -8px;
+}
+
+.color-popover[data-popper-placement^=right]>.popover-arrow {
+	left: -8px;
+}
+
+.color-popover[data-popper-placement^=bottom]>.popover-arrow {
+	top: -8px;
+}
+
+.color-popover[data-popper-placement^=left]>.popover-arrow {
+	right: -8px;
+}
+
+.color-popover .popover-body {
+	color: #fff;
+}
+
 .accent-color-list {
   display: flex;
   flex-direction: row;
@@ -181,6 +228,7 @@
   text-align: left;
   width: 100%;
 }
+
 .accent-color-list li {
   border: solid 2px #ffffff;
   cursor: pointer;
@@ -198,27 +246,43 @@
 .accent-color-list .active {
   border-color: #31424c;
 }
-#pinkBtn {
-  background: #ff5776;
+
+#defaultBtn {
+  background: #ccc;
 }
-#goldBtn {
-  background: #fcaf35;
+
+#redBtn {
+  background: #e80b0b;
 }
+
+#greenBtn {
+  background: #65af00;
+}
+
 #blueBtn {
-  background: #6ad0df;
+  background: #394cf9;
 }
-.pink-color {
-  background-color: #ff5776;
+
+.default-color {
+	background-color: #ccc;
 }
-.gold-color {
-  background-color: #fcaf35;
+
+.red-color {
+  background-color: #e80b0b;
 }
+
+.green-color {
+  background-color: #65af00;
+}
+
 .blue-color {
-  background-color: #6ad0df;
+  background-color: #394cf9;
 }
+
 .night-mode{
   	background:#000;
 }
+
 .background-color-switch,
 .text-direction-switch {
 	align-items: center;

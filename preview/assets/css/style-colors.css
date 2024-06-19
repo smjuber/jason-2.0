@@ -173,6 +173,34 @@
 	box-shadow: none;
 }
 
+.dark-style .jason-popover {
+    background-color: var(--color-gray);
+}
+
+.dark-style .jason-popover[data-popper-placement^=top]>.popover-arrow::before,
+.dark-style .jason-popover[data-popper-placement^=top]>.popover-arrow:after {
+    border-top-color: var(--color-gray);
+}
+
+.dark-style .jason-popover[data-popper-placement^=right]>.popover-arrow::before,
+.dark-style .jason-popover[data-popper-placement^=right]>.popover-arrow:after {
+    border-right-color: var(--color-gray);
+}
+
+.dark-style .jason-popover[data-popper-placement^=bottom]>.popover-arrow::before,
+.dark-style .jason-popover[data-popper-placement^=bottom]>.popover-arrow:after {
+    border-bottom-color: var(--color-gray);
+}
+
+.dark-style .jason-popover[data-popper-placement^=left]>.popover-arrow::before,
+.dark-style .jason-popover[data-popper-placement^=left]>.popover-arrow:after {
+    border-left-color: var(--color-gray);
+}
+
+.dark-style .jason-popover .popover-body {
+    color: #fff;
+}
+
 .dark-style .slick-arrow {
     color: #fff;
 }
@@ -612,34 +640,34 @@
 /* Color Red */
 
 /*.accent-color-red ::selection {
-    background-color: var(--color-accent-1);
+    background-color: var(--color-accent-red);
 }
 
 .accent-color-red ::-moz-selection {
-    background-color: var(--color-accent-1);
+    background-color: var(--color-accent-red);
 }
 
 .accent-color-red img::selection {
-    background-color: var(--color-accent-1);
+    background-color: var(--color-accent-red);
 }
 
 .accent-color-red img::-moz-selection {
-    background-color: var(--color-accent-1);
+    background-color: var(--color-accent-red);
 }
 
 .accent-color-red mark, 
 .accent-color-red .mark {
-    background-color: var(--color-accent-1);
+    background-color: var(--color-accent-red);
     color: #fff;
 }
 
 .accent-color-red .label:hover {
-    background-color: var(--color-accent-1);
+    background-color: var(--color-accent-red);
     color: #fff;
 }
 
 .accent-color-red .btn {
-    background-color: var(--color-accent-1);
+    background-color: var(--color-accent-red);
     color: #fff;
 }
 
@@ -657,7 +685,7 @@
 }
 
 .accent-color-red form button {
-    background-color: var(--color-accent-1);
+    background-color: var(--color-accent-red);
     color: #fff;
 }
 
@@ -667,8 +695,36 @@
     opacity: 0.5;
 }
 
+.accent-color-red .jason-popover {
+    background-color: var(--color-accent-red);
+}
+
+.accent-color-red .jason-popover[data-popper-placement^=top]>.popover-arrow::before,
+.accent-color-red .jason-popover[data-popper-placement^=top]>.popover-arrow:after {
+    border-top-color: var(--color-accent-red);
+}
+
+.accent-color-red .jason-popover[data-popper-placement^=right]>.popover-arrow::before,
+.accent-color-red .jason-popover[data-popper-placement^=right]>.popover-arrow:after {
+    border-right-color: var(--color-accent-red);
+}
+
+.accent-color-red .jason-popover[data-popper-placement^=bottom]>.popover-arrow::before,
+.accent-color-red .jason-popover[data-popper-placement^=bottom]>.popover-arrow:after {
+    border-bottom-color: var(--color-accent-red);
+}
+
+.accent-color-red .jason-popover[data-popper-placement^=left]>.popover-arrow::before,
+.accent-color-red .jason-popover[data-popper-placement^=left]>.popover-arrow:after {
+    border-left-color: var(--color-accent-red);
+}
+
+.accent-color-red .jason-popover .popover-body {
+    color: #fff;
+}
+
 .accent-color-red .off-canvas-sidebar-wrapper .topbar {
-    background-color: var(--color-accent-1);
+    background-color: var(--color-accent-red);
 }
 
 .accent-color-red .off-canvas-sidebar-wrapper .topbar .brand-name {
@@ -680,48 +736,48 @@
 }
 
 .accent-color-red .widget-post-categories a:hover {
-    color: var(--color-accent-1);
+    color: var(--color-accent-red);
 }
 
 .accent-color-red .widget-post-categories a:hover + .post-counter {
-    color: var(--color-accent-1);
+    color: var(--color-accent-red);
     opacity: 0.5;
 }
 
 .accent-color-red .widget-recent-post .recent-post-content .post-title a:hover {
-    color: var(--color-accent-1);
+    color: var(--color-accent-red);
 }
 
 .accent-color-red .widget-tag-cloud .tag-list a:hover {
-    background-color: var(--color-accent-1);
+    background-color: var(--color-accent-red);
     color: #fff;
 }
 
 .accent-color-red .my-short-details .nav-pills > li > .active {
     background-color: transparent;
-    border-bottom-color: var(--color-accent-1);
-    color: var(--color-accent-1);
+    border-bottom-color: var(--color-accent-red);
+    color: var(--color-accent-red);
 }
 
 .accent-color-red .my-short-details .nav-pills > li > a:hover {
-    border-bottom-color: var(--color-accent-1);
+    border-bottom-color: var(--color-accent-red);
 }
 
 .accent-color-red .service-wrapper:hover .service-title {
-    color: var(--color-accent-1);
+    color: var(--color-accent-red);
 }
 
 .accent-color-red .portfolio-menu a:hover,
 .accent-color-red .active-port > a {
-    color: var(--color-accent-1);
+    color: var(--color-accent-red);
 }
 
 .accent-color-red .portfolio-article a:hover .portfolio-title {
-    color: var(--color-accent-1);
+    color: var(--color-accent-red);
 }
 
 .accent-color-red .work-progress {
-    background-color: var(--color-accent-1); 
+    background-color: var(--color-accent-red); 
 }
 
 .accent-color-red .purecounter,
@@ -730,11 +786,11 @@
 }
 
 .accent-color-red .testimonials .section-title strong {
-    color: var(--color-accent-1);
+    color: var(--color-accent-red);
 }
 
 .accent-color-red .section-blog .post-grid-style-wrapper {
-    background-color: var(--color-accent-1);
+    background-color: var(--color-accent-red);
 }
 
 .accent-color-red .section-blog .post-title a,
@@ -753,7 +809,7 @@
 }
 
 .accent-color-red .load-more-button a {
-    background-color: var(--color-accent-1);
+    background-color: var(--color-accent-red);
     color: var(--color-light);
 }
 
@@ -765,20 +821,20 @@
 
 .accent-color-red .blog-post .post-title a:hover,
 .accent-color-red .blog-post-feature .post-title a:hover, {
-    color: var(--color-accent-1);
+    color: var(--color-accent-red);
 }
 
 .accent-color-red .post-single-wrapper .post-content blockquote {
-    border-left-color: var(--color-accent-1);
+    border-left-color: var(--color-accent-red);
 }
 
 .accent-color-red .tag-cloud a:hover,
 .accent-color-red .social-share-widget a:hover {
-    color: var(--color-accent-1);   
+    color: var(--color-accent-red);   
 }
 
 .accent-color-red .related-post:before {
-    background-color: var(--color-accent-1);
+    background-color: var(--color-accent-red);
 }
 
 .accent-color-red .related-post .title {
@@ -794,44 +850,44 @@
 }
 
 .accent-color-red .comment-content .reply a:hover {
-    color: var(--color-accent-1);
+    color: var(--color-accent-red);
 }
 
 .accent-color-red .social-widget-footer a:hover {
-    color: var(--color-accent-1);
+    color: var(--color-accent-red);
 }*/
 
 /* Color Green */
 
 /*.accent-color-green ::selection {
-    background-color: var(--color-accent-2);
+    background-color: var(--color-accent-green);
 }
 
 .accent-color-green ::-moz-selection {
-    background-color: var(--color-accent-2);
+    background-color: var(--color-accent-green);
 }
 
 .accent-color-green img::selection {
-    background-color: var(--color-accent-2);
+    background-color: var(--color-accent-green);
 }
 
 .accent-color-green img::-moz-selection {
-    background-color: var(--color-accent-2);
+    background-color: var(--color-accent-green);
 }
 
 .accent-color-green mark, 
 .accent-color-green .mark {
-    background-color: var(--color-accent-2);
+    background-color: var(--color-accent-green);
     color: #fff;
 }
 
 .accent-color-green .label:hover {
-    background-color: var(--color-accent-2);
+    background-color: var(--color-accent-green);
     color: #fff;
 }
 
 .accent-color-green .btn {
-    background-color: var(--color-accent-2);
+    background-color: var(--color-accent-green);
     color: #fff;
 }
 
@@ -849,7 +905,7 @@
 }
 
 .accent-color-green form button {
-    background-color: var(--color-accent-2);
+    background-color: var(--color-accent-green);
     color: #fff;
 }
 
@@ -859,8 +915,36 @@
     opacity: 0.5;
 }
 
+.accent-color-green .jason-popover {
+    background-color: var(--color-accent-green);
+}
+
+.accent-color-green .jason-popover[data-popper-placement^=top]>.popover-arrow::before,
+.accent-color-green .jason-popover[data-popper-placement^=top]>.popover-arrow:after {
+    border-top-color: var(--color-accent-green);
+}
+
+.accent-color-green .jason-popover[data-popper-placement^=right]>.popover-arrow::before,
+.accent-color-green .jason-popover[data-popper-placement^=right]>.popover-arrow:after {
+    border-right-color: var(--color-accent-green);
+}
+
+.accent-color-green .jason-popover[data-popper-placement^=bottom]>.popover-arrow::before,
+.accent-color-green .jason-popover[data-popper-placement^=bottom]>.popover-arrow:after {
+    border-bottom-color: var(--color-accent-green);
+}
+
+.accent-color-green .jason-popover[data-popper-placement^=left]>.popover-arrow::before,
+.accent-color-green .jason-popover[data-popper-placement^=left]>.popover-arrow:after {
+    border-left-color: var(--color-accent-green);
+}
+
+.accent-color-green .jason-popover .popover-body {
+    color: #fff;
+}
+
 .accent-color-green .off-canvas-sidebar-wrapper .topbar {
-    background-color: var(--color-accent-2);
+    background-color: var(--color-accent-green);
 }
 
 .accent-color-green .off-canvas-sidebar-wrapper .topbar .brand-name {
@@ -872,48 +956,48 @@
 }
 
 .accent-color-green .widget-post-categories a:hover {
-    color: var(--color-accent-2);
+    color: var(--color-accent-green);
 }
 
 .accent-color-green .widget-post-categories a:hover + .post-counter {
-    color: var(--color-accent-2);
+    color: var(--color-accent-green);
     opacity: 0.5;
 }
 
 .accent-color-green .widget-recent-post .recent-post-content .post-title a:hover {
-    color: var(--color-accent-2);
+    color: var(--color-accent-green);
 }
 
 .accent-color-green .widget-tag-cloud .tag-list a:hover {
-    background-color: var(--color-accent-2);
+    background-color: var(--color-accent-green);
     color: #fff;
 }
 
 .accent-color-green .my-short-details .nav-pills > li > .active {
     background-color: transparent;
-    border-bottom-color: var(--color-accent-2);
-    color: var(--color-accent-2);
+    border-bottom-color: var(--color-accent-green);
+    color: var(--color-accent-green);
 }
 
 .accent-color-green .my-short-details .nav-pills > li > a:hover {
-    border-bottom-color: var(--color-accent-2);
+    border-bottom-color: var(--color-accent-green);
 }
 
 .accent-color-green .service-wrapper:hover .service-title {
-    color: var(--color-accent-2);
+    color: var(--color-accent-green);
 }
 
 .accent-color-green .portfolio-menu a:hover,
 .accent-color-green .active-port > a {
-    color: var(--color-accent-2);
+    color: var(--color-accent-green);
 }
 
 .accent-color-green .portfolio-article a:hover .portfolio-title {
-    color: var(--color-accent-2);
+    color: var(--color-accent-green);
 }
 
 .accent-color-green .work-progress {
-    background-color: var(--color-accent-2); 
+    background-color: var(--color-accent-green); 
 }
 
 .accent-color-green .purecounter,
@@ -922,11 +1006,11 @@
 }
 
 .accent-color-green .testimonials .section-title strong {
-    color: var(--color-accent-2);
+    color: var(--color-accent-green);
 }
 
 .accent-color-green .section-blog .post-grid-style-wrapper {
-    background-color: var(--color-accent-2);
+    background-color: var(--color-accent-green);
 }
 
 .accent-color-green .section-blog .post-title a,
@@ -945,7 +1029,7 @@
 }
 
 .accent-color-green .load-more-button a {
-    background-color: var(--color-accent-1);
+    background-color: var(--color-accent-red);
     color: var(--color-light);
 }
 
@@ -957,20 +1041,20 @@
 
 .accent-color-green .blog-post .post-title a:hover,
 .accent-color-green .blog-post-feature .post-title a:hover, {
-    color: var(--color-accent-2);
+    color: var(--color-accent-green);
 }
 
 .accent-color-green .post-single-wrapper .post-content blockquote {
-    border-left-color: var(--color-accent-2);
+    border-left-color: var(--color-accent-green);
 }
 
 .accent-color-green .tag-cloud a:hover,
 .accent-color-green .social-share-widget a:hover {
-    color: var(--color-accent-2);   
+    color: var(--color-accent-green);   
 }
 
 .accent-color-green .related-post:before {
-    background-color: var(--color-accent-1);
+    background-color: var(--color-accent-red);
 }
 
 .accent-color-green .related-post .title {
@@ -986,44 +1070,44 @@
 }
 
 .accent-color-green .comment-content .reply a:hover {
-    color: var(--color-accent-2);
+    color: var(--color-accent-green);
 }
 
 .accent-color-green .social-widget-footer a:hover {
-    color: var(--color-accent-2);
+    color: var(--color-accent-green);
 }*/
 
 /*** Color Blue ***/
 
 /*.accent-color-blue ::selection {
-    background-color: var(--color-accent-3);
+    background-color: var(--color-accent-blue);
 }
 
 .accent-color-blue ::-moz-selection {
-    background-color: var(--color-accent-3);
+    background-color: var(--color-accent-blue);
 }
 
 .accent-color-blue img::selection {
-    background-color: var(--color-accent-3);
+    background-color: var(--color-accent-blue);
 }
 
 .accent-color-blue img::-moz-selection {
-    background-color: var(--color-accent-3);
+    background-color: var(--color-accent-blue);
 }
 
 .accent-color-blue mark, 
 .accent-color-blue .mark {
-    background-color: var(--color-accent-3);
+    background-color: var(--color-accent-blue);
     color: #fff;
 }
 
 .accent-color-blue .label:hover {
-    background-color: var(--color-accent-3);
+    background-color: var(--color-accent-blue);
     color: #fff;
 }
 
 .accent-color-blue .btn {
-    background-color: var(--color-accent-3);
+    background-color: var(--color-accent-blue);
     color: #fff;
 }
 
@@ -1041,7 +1125,7 @@
 }
 
 .accent-color-blue form button {
-    background-color: var(--color-accent-3);
+    background-color: var(--color-accent-blue);
     color: #fff;
 }
 
@@ -1051,8 +1135,36 @@
     opacity: 0.5;
 }
 
+.accent-color-blue .jason-popover {
+    background-color: var(--color-accent-blue);
+}
+
+.accent-color-blue .jason-popover[data-popper-placement^=top]>.popover-arrow::before,
+.accent-color-blue .jason-popover[data-popper-placement^=top]>.popover-arrow:after {
+    border-top-color: var(--color-accent-blue);
+}
+
+.accent-color-blue .jason-popover[data-popper-placement^=right]>.popover-arrow::before,
+.accent-color-blue .jason-popover[data-popper-placement^=right]>.popover-arrow:after {
+    border-right-color: var(--color-accent-blue);
+}
+
+.accent-color-blue .jason-popover[data-popper-placement^=bottom]>.popover-arrow::before,
+.accent-color-blue .jason-popover[data-popper-placement^=bottom]>.popover-arrow:after {
+    border-bottom-color: var(--color-accent-blue);
+}
+
+.accent-color-blue .jason-popover[data-popper-placement^=left]>.popover-arrow::before,
+.accent-color-blue .jason-popover[data-popper-placement^=left]>.popover-arrow:after {
+    border-left-color: var(--color-accent-blue);
+}
+
+.accent-color-blue .jason-popover .popover-body {
+    color: #fff;
+}
+
 .accent-color-blue .off-canvas-sidebar-wrapper .topbar {
-    background-color: var(--color-accent-3);
+    background-color: var(--color-accent-blue);
 }
 
 .accent-color-blue .off-canvas-sidebar-wrapper .topbar .brand-name {
@@ -1064,48 +1176,48 @@
 }
 
 .accent-color-blue .widget-post-categories a:hover {
-	color: var(--color-accent-3);
+	color: var(--color-accent-blue);
 }
 
 .accent-color-blue .widget-post-categories a:hover + .post-counter {
-    color: var(--color-accent-3);
+    color: var(--color-accent-blue);
     opacity: 0.5;
 }
 
 .accent-color-blue .widget-recent-post .recent-post-content .post-title a:hover {
-    color: var(--color-accent-3);
+    color: var(--color-accent-blue);
 }
 
 .accent-color-blue .widget-tag-cloud .tag-list a:hover {
-    background-color: var(--color-accent-3);
+    background-color: var(--color-accent-blue);
     color: #fff;
 }
 
 .accent-color-blue .my-short-details .nav-pills > li > .active {
     background-color: transparent;
-    border-bottom-color: var(--color-accent-3);
-	color: var(--color-accent-3);
+    border-bottom-color: var(--color-accent-blue);
+	color: var(--color-accent-blue);
 }
 
 .accent-color-blue .my-short-details .nav-pills > li > a:hover {
-    border-bottom-color: var(--color-accent-3);
+    border-bottom-color: var(--color-accent-blue);
 }
 
 .accent-color-blue .service-wrapper:hover .service-title {
-	color: var(--color-accent-3);
+	color: var(--color-accent-blue);
 }
 
 .accent-color-blue .portfolio-menu a:hover,
 .accent-color-blue .active-port > a {
-    color: var(--color-accent-3);
+    color: var(--color-accent-blue);
 }
 
 .accent-color-blue .portfolio-article a:hover .portfolio-title {
-	color: var(--color-accent-3);
+	color: var(--color-accent-blue);
 }
 
 .accent-color-blue .work-progress {
-    background-color: var(--color-accent-3); 
+    background-color: var(--color-accent-blue); 
 }
 
 .accent-color-blue .purecounter,
@@ -1114,11 +1226,11 @@
 }
 
 .accent-color-blue .testimonials .section-title strong {
-	color: var(--color-accent-3);
+	color: var(--color-accent-blue);
 }
 
 .accent-color-blue .section-blog .post-grid-style-wrapper {
-	background-color: var(--color-accent-3);
+	background-color: var(--color-accent-blue);
 }
 
 .accent-color-blue .section-blog .post-title a,
@@ -1137,7 +1249,7 @@
 }
 
 .accent-color-blue .load-more-button a {
-	background-color: var(--color-accent-1);
+	background-color: var(--color-accent-red);
 	color: var(--color-light);
 }
 
@@ -1149,20 +1261,20 @@
 
 .accent-color-blue .blog-post .post-title a:hover,
 .accent-color-blue .blog-post-feature .post-title a:hover, {
-	color: var(--color-accent-3);
+	color: var(--color-accent-blue);
 }
 
 .accent-color-blue .post-single-wrapper .post-content blockquote {
-	border-left-color: var(--color-accent-3);
+	border-left-color: var(--color-accent-blue);
 }
 
 .accent-color-blue .tag-cloud a:hover,
 .accent-color-blue .social-share-widget a:hover {
-	color: var(--color-accent-3);	
+	color: var(--color-accent-blue);	
 }
 
 .accent-color-blue .related-post:before {
-	background-color: var(--color-accent-3);
+	background-color: var(--color-accent-blue);
 }
 
 .accent-color-blue .related-post .title {
@@ -1178,9 +1290,9 @@
 }
 
 .accent-color-blue .comment-content .reply a:hover {
-    color: var(--color-accent-3);
+    color: var(--color-accent-blue);
 }
 
 .accent-color-blue .social-widget-footer a:hover {
-	color: var(--color-accent-3);
+	color: var(--color-accent-blue);
 }*/
