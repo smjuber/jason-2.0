@@ -6,12 +6,11 @@ Bugs:-
 Final Tasks:-
 
 01. RTL
-02. 
-03. RTL & Final Check, Cross-Browser Check and Devided
-04. Live Upload
-05. Documentaion
-06. Offer Price
-07. Banner Check & HTML Design
+02. RTL & Final Check, Cross-Browser Check and Devided
+03. Live Upload
+04. Documentaion
+05. Offer Price
+06. Banner Check & HTML Design
 
 
 
