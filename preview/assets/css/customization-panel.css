@@ -54,7 +54,7 @@
   bottom: 0;
   box-shadow: -2px 1px 12px 1px rgba(0, 0, 0, 0.2);
   direction: ltr !important;
-  height: 425px;
+  height: 345px;
   left: -300px;
   padding: 15px;
   position: fixed;
@@ -135,8 +135,6 @@
 	line-height: 1.2;
 }
  
-.template-accent-colors,
-.template-background-colors,
 .template-text-directions {
 	margin-bottom: 15px;
 }
@@ -169,114 +167,6 @@
 
 .template-buy-button a:hover {
 	opacity: 0.75;
-}
-
-.color-popover {
-    border: none;
-    border-radius: 0;
-    background-color: #000;
-    box-shadow: none;
-}
-
-.color-popover[data-popper-placement^=top]>.popover-arrow::before,
-.color-popover[data-popper-placement^=top]>.popover-arrow:after {
-	border-top-color: #000;
-}
-
-.color-popover[data-popper-placement^=right]>.popover-arrow::before,
-.color-popover[data-popper-placement^=right]>.popover-arrow:after {
-	border-right-color: #000;
-}
-
-.color-popover[data-popper-placement^=bottom]>.popover-arrow::before,
-.color-popover[data-popper-placement^=bottom]>.popover-arrow:after {
-	border-bottom-color: #000;
-}
-
-.color-popover[data-popper-placement^=left]>.popover-arrow::before,
-.color-popover[data-popper-placement^=left]>.popover-arrow:after {
-	border-left-color: #000;
-}
-
-.color-popover[data-popper-placement^=top]>.popover-arrow {
-	bottom: -8px;
-}
-
-.color-popover[data-popper-placement^=right]>.popover-arrow {
-	left: -8px;
-}
-
-.color-popover[data-popper-placement^=bottom]>.popover-arrow {
-	top: -8px;
-}
-
-.color-popover[data-popper-placement^=left]>.popover-arrow {
-	right: -8px;
-}
-
-.color-popover .popover-body {
-	color: #fff;
-}
-
-.accent-color-list {
-  display: flex;
-  flex-direction: row;
-  list-style: none;
-  margin: 0 auto;
-  overflow: hidden;
-  padding: 0;
-  text-align: left;
-  width: 100%;
-}
-
-.accent-color-list li {
-  border: solid 2px #ffffff;
-  cursor: pointer;
-  display: inline-block;
-  height: 25px;
-  margin: 0 5px;
-  padding: 0;
-  width: 25px;
-}
-
-.accent-color-list li:first-child {
-	margin-left: 0;
-}
-
-.accent-color-list .active {
-  border-color: #31424c;
-}
-
-#defaultBtn {
-  background: #ccc;
-}
-
-#redBtn {
-  background: #e80b0b;
-}
-
-#greenBtn {
-  background: #65af00;
-}
-
-#blueBtn {
-  background: #394cf9;
-}
-
-.default-color {
-	background-color: #ccc;
-}
-
-.red-color {
-  background-color: #e80b0b;
-}
-
-.green-color {
-  background-color: #65af00;
-}
-
-.blue-color {
-  background-color: #394cf9;
 }
 
 .night-mode{

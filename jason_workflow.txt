@@ -4,16 +4,14 @@ Bugs:-
 # Service section
 
 Final Tasks:-
-05. Accent Color
 
-06. Final Check to no more issues on HTML, CSS & JS code 
-07. RTL
-
-08. Final Check and Devided
-09. Live Upload
-10. Documentaion
-11. Offer Price
-12. Banner Check & HTML Design
+01. RTL
+02. 
+03. RTL & Final Check, Cross-Browser Check and Devided
+04. Live Upload
+05. Documentaion
+06. Offer Price
+07. Banner Check & HTML Design
 
 
 
@@ -107,30 +105,15 @@ Version - 2.0
 22. SEO New Content
 23. Upload
 
-	// Feature
-	- Update: Framework - BS 5
-	- Added:  New background style - Slider
-	- Change: Slick Slider JS plugin instead of Owl Carousel JS plugin
- 	- Added:  SVG Icons
- 	- Update: Font Aweseom 6 - Free Version
- 	- Update: Jquery Version
- 	- Change: Pure Counter Plugin Instead Of Counter UP JS Plugin
- 	- Update: Several Section and element style
- 	- Update: Code Style
- 	- Added:  New Page - Home Page [Slider Background] & Comming soon
- 	- Added:  RTL Support
- 	- Added:  Dark Theme Style
- 	- Added:  Multiple Color Skins
-
-Version - 2.1 - June - 17
+Version - 2.1 - June - 24
 01. Elements
 02. Pager for Portfolio
-03. Video html - Video Plugin Latest Version Check & Implement
-04. Pages - Menu
-05. Home - Portfolio - Blog - Pages - Elements - Menu Set For Demo Preview & General Style
-06. Home - About - Services - Portfolio - Blog - Contact - Menu Set For Multi/One Page
+03. Pages - Menu
+04. Home - Portfolio - Blog - Pages - Elements - Menu Set For Demo Preview & General Style
+05. Home - About - Services - Portfolio - Blog - Contact - Menu Set For Multi/One Page
+06. Accent Color - Default | Red | Green | Blue | Puprple
 
-Version - 2.2 - June - 25
+Version - 2.2 - June - 28
 01. Elements
 02. Pager for Blog
 03. Demo Preview Page - Tab Buttons (Multi Page/One Page)

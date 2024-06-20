@@ -7,7 +7,7 @@
 * Author URI:   https://smjuber.site
 * Version:      2.0
 * File:         Doc Script
-* Last Update:  May 29, 2024
+* Last Update:  June 20, 2024
 *
 * --------------------------------------------------------------------------- 
 *
@@ -20,9 +20,7 @@ jQuery(function($) {
 	
 	$(document).ready(function () {
 
-		// your code here
-
-		// Page scroll animation 
+		/*** Page scroll animation ***/ 
 		$('.page-scroll').on("click", function (e) {
 			var anchor = $(this);
 	    	$('html, body').stop().animate({
@@ -31,8 +29,8 @@ jQuery(function($) {
 	    	e.preventDefault();
 	    });
 
-		// Popover
-	    document.querySelectorAll('[data-bs-toggle="popover"]').forEach(popoverEl => new bootstrap.Popover(popoverEl))
+		/*** Popover ***/
+		$('[data-bs-toggle="popover"]').popover({ trigger: "hover" });
 
 	})
 

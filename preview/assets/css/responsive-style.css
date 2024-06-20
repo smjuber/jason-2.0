@@ -7,7 +7,7 @@
 * Author URI:   https://smjuber.site
 * Version:      2.0
 * File:         Responsive Stylesheet
-* Last Update:  May 29, 2024
+* Last Update:  June 20, 2024
 *
 * --------------------------------------------------------------------------- 
 *
@@ -139,8 +139,15 @@
         margin-bottom: 20px;
     }
 
-    .hero .title {
+    .hero .title,
+    .hero .portfolio-title,
+    .hero .post-title {
         font-size: 24px;
+    }
+
+    .hero .portfolio-meta,
+    .hero .post-meta {
+        margin-top: 5px;
     }
 
     .page-bread-crumb {
@@ -232,14 +239,6 @@
     .post-time, 
     .post-comment {
         font-size: 12px;
-    }
-
-    .hero .portfolio-title {
-        font-size: 24px;
-    }
-
-    .hero .portfolio-meta {
-        margin-top: 5px;
     }
 
     .section-portfolio-single {
@@ -352,14 +351,6 @@
         height: auto;
         max-width: 18px;
         top: -1px;
-    }
-
-    .hero .post-title {
-        font-size: 24px;
-    }
-
-    .hero .post-meta {
-        margin-top: 5px;
     }
 
     .section-blog-single {
@@ -668,8 +659,13 @@
         margin-bottom: 20px;
     }
 
-    .hero .title {
+    .hero .title,
+    .hero .portfolio-title,
+    .hero .post-title {
         font-size: 27px;
+    }
+
+    .hero .title {
         max-width: 450px;
     }
 
@@ -748,10 +744,6 @@
     .post-time, 
     .post-comment {
         font-size: 12px;
-    }
-
-    .hero .portfolio-title {
-        font-size: 27px;
     }
 
     .section-portfolio-single {
@@ -860,10 +852,6 @@
         height: auto;
         max-width: 18px;
         top: -1px;
-    }
-
-    .hero .post-title {
-        font-size: 27px;
     }
 
     .section-blog-single {
@@ -1116,8 +1104,14 @@
         margin-bottom: 20px;
     }
 
-    .hero .title {
+    .hero .title,
+    .hero .portfolio-title,
+    .hero .post-title {
         font-size: 32px;
+    }
+
+    .hero .post-meta {
+        margin-top: 10px;
     }
 
     .page-bread-crumb span {
@@ -1203,10 +1197,6 @@
     .post-time, 
     .post-comment {
         font-size: 13px;
-    }
-
-    .hero .portfolio-title {
-        font-size: 32px;
     }
 
     .section-portfolio-single {
@@ -1306,14 +1296,6 @@
         height: auto;
         max-width: 18px;
         top: 0;
-    }
-
-    .hero .post-title {
-        font-size: 32px;
-    }
-
-    .hero .post-meta {
-        margin-top: 10px;
     }
 
     .section-blog-single {

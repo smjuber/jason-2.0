@@ -20,10 +20,6 @@ jQuery(function($) { 'use strict';
 
         const body = document.querySelector("body");
         const element = document.body
-        const colorDefault = document.getElementById("defaultBtn");
-        const colorRed = document.getElementById("redBtn");
-        const colorGreen = document.getElementById("greenBtn");
-        const colorBlue = document.getElementById("blueBtn");
         const toggleTheme = document.querySelector('.background-color-switch input[type="checkbox"]');
         const currentTheme = localStorage.getItem('theme');
         const toggleDirection = document.querySelector('.text-direction-switch input[type="checkbox"]');
@@ -41,73 +37,6 @@ jQuery(function($) { 'use strict';
                 $('.template-control-panel').removeClass('open');
             });
         }
-
-
-        // Accent Color Switcher
-        colorDefault.addEventListener("click", switchDefault);
-        colorRed.addEventListener("click", switchRed);
-        colorGreen.addEventListener("click", switchGreen);
-        colorBlue.addEventListener("click", switchBlue);
-        function switchDefault() {
-            localStorage.setItem("colorCode", "accent-color-default");
-            body.classList.add("accent-color-default");
-            body.classList.remove("accent-color-red");
-            body.classList.remove("accent-color-green");
-            body.classList.remove("accent-color-blue");
-            colorDefault.classList.add("active");
-            colorRed.classList.remove("active");
-            colorGreen.classList.remove("active");
-            colorBlue.classList.remove("active");
-        }
-        function switchRed() {
-            localStorage.setItem("colorCode", "accent-color-red");
-            body.classList.add("accent-color-red");
-            body.classList.remove("accent-color-default");
-            body.classList.remove("accent-color-green");
-            body.classList.remove("accent-color-blue");
-            colorDefault.classList.remove("active");
-            colorRed.classList.add("active");
-            colorGreen.classList.remove("active");
-            colorBlue.classList.remove("active");
-        }
-        function switchGreen() {
-            localStorage.setItem("colorCode", "accent-color-green");
-            body.classList.add("accent-color-green");
-            body.classList.remove("accent-color-default");
-            body.classList.remove("accent-color-red");
-            body.classList.remove("accent-color-blue");
-            colorDefault.classList.remove("active");
-            colorRed.classList.remove("active");
-            colorGreen.classList.add("active");
-            colorBlue.classList.remove("active");
-        }
-        function switchBlue() {
-            localStorage.setItem("colorCode", "accent-color-blue");
-            body.classList.add("accent-color-blue");
-            body.classList.remove("accent-color-default");
-            body.classList.remove("accent-color-red");
-            body.classList.remove("accent-color-green");
-            colorDefault.classList.remove("active");
-            colorRed.classList.remove("active");
-            colorGreen.classList.remove("active");
-            colorBlue.classList.add("active");
-        }
-        function setStyle() {
-            const currentColor = localStorage.getItem("colorCode");
-            if (currentColor === null) {
-              return;
-            }
-            if (currentColor === "accent-color-default") {
-                switchDefault();
-            } else if (currentColor === "accent-color-red") {
-                switchRed();
-            } else if (currentColor === "accent-color-green") {
-                switchGreen();
-            } else if (currentColor === "accent-color-blue") {
-                switchBlue();
-            }
-        }
-        setStyle();
 
         
         // Background Switcher
