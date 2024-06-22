@@ -1,0 +1,731 @@
+/**
+*
+* ---------------------------------------------------------------------------
+*
+* Template:     Jason Multipurpose Template
+* Author:       SMJUBER
+* Author URI:   https://smjuber.site
+* Version:      2.0
+* File:         RTL Stylesheet For Demo Preview
+* Last Update:  June 22, 2024
+*
+* --------------------------------------------------------------------------- 
+*
+*/
+
+
+/*  Table Of Content
+-----------------------------------------
+
+01. Basic Style
+    1.1 Variables
+    1.2 Preloader
+    1.3 Bootstrap reset
+    1.4 Plugins
+    1.5 Sidebar
+    1.6 Widgets
+02. Header
+03. Home Section
+    3.1 Home Backgrounds
+    3.2 Page Sections
+04. About Section
+    4.1 Profile Gallery
+    4.2 About Information
+06. Portfolio Section
+    6.1 Portfolio
+        6.1.1 Portfolio Menu
+        6.1.2 Portfolio Grid
+        6.1.3 Portfolio Single
+            6.1.3.1 Portfolio Description
+            6.1.3.2 Related Portfolio
+    6.3 Testimonial
+        5.3.2 Testimonial Slider
+07. Blog Section
+    7.1 Post Grid
+        7.1.1 Post Grid Section
+        7.1.2 Post Grid Page
+    7.2 Post Single
+        7.2.1 Post Description
+        7.2.2 Related Post
+        7.2.3 Post Comments
+09. 404 Error Page
+10. Comming Soon Page
+11. Footer
+    11.1 Footer Content
+    11.2 Scroll To Top & Progress
+12. @media quaries
+
+
+---------------------------------------*/
+
+/* 01.  Basic Style
+---------------------------------------*/
+
+/****** 1.1 Variables ******/
+
+:root {
+    --color-light: #f4f4f4;
+    --color-light-gray: #ccc;
+    --color-gray: #7e7e7e;
+    --color-dark-gray: #232323;
+    --color-dark: #121212;
+    --color-dark-gray-bg: #161616;
+    --color-dark-bg: #0e0e0e;
+    --font-family: "Poppins", sans-serif;
+    --font-family-alt: "Poppins", sans-serif;
+    --padding-section-y: 7.188rem;
+    --margin-section-y: 7.188rem;    
+}
+ 
+/****** 1.2 Preloader ******/
+
+html[data-direction="rtl"] #preloader {
+    right: 0;
+}
+
+@-webkit-keyframes rotatePlane {
+    0% {
+        -webkit-transform: perspective(120px) rotateX(0deg) rotateY(0deg);
+    }
+
+    50% {
+        -webkit-transform: perspective(120px) rotateX(-180.1deg) rotateY(0deg);
+    }
+
+    100% {
+        -webkit-transform: perspective(120px) rotateX(-180deg) rotateY(179.9deg);
+    } 
+}
+
+@keyframes rotatePlane {
+    0% {
+        transform: perspective(120px) rotateX(0deg) rotateY(0deg);
+    }
+
+    50% {
+        transform: perspective(120px) rotateX(-180.1deg) rotateY(0deg);
+    }
+
+    100% {
+        transform: perspective(120px) rotateX(-180deg) rotateY(179.9deg);
+    } 
+}
+
+/*html[data-direction="rtl"] #preloader .loader-section.section-left {
+    right: 0;
+}
+
+html[data-direction="rtl"] #preloader .loader-section.section-right {
+    left: 0;
+}*/
+
+/****** 1.3 Bootstrap Reset ******/
+
+html[data-direction="rtl"] body {
+    direction: rtl;
+    text-align: right;
+}
+
+.rtl-direction .list-inline {
+    margin-right: 0;
+}
+
+.rtl-direction .form-group label {
+    right: 0;
+    text-align: right;
+}
+
+.rtl-direction .form-group input[type="text"],
+.rtl-direction .form-group input[type="email"],
+.rtl-direction .form-group textarea {
+    padding: 5px 0 5px 12px;
+    text-align: right;
+}
+
+/* Custom Predefined Classes */
+
+.rtl-direction .btn-gradient-box-shadow {
+    background: linear-gradient( -270deg, 
+        rgba(220, 22, 126, 0.9), 
+        rgba(28, 149, 220, 0.9), 
+        rgba(220, 22, 126, 0.9), 
+        rgba(239, 153, 47, 0.9), 
+        rgba(28, 149, 220, 0.9));
+}
+
+/****** 1.4 PLugins ******/
+
+/* Popover */
+
+.rtl-direction .jason-popover[data-popper-placement^=right]>.popover-arrow::before,
+.rtl-direction .jason-popover[data-popper-placement^=right]>.popover-arrow:after {
+    border-left-color: var(--color-light-gray);
+}
+
+.rtl-direction .jason-popover[data-popper-placement^=left]>.popover-arrow::before,
+.rtl-direction .jason-popover[data-popper-placement^=left]>.popover-arrow:after {
+    border-right-color: var(--color-light-gray);
+}
+
+.rtl-direction .jason-popover[data-popper-placement^=right]>.popover-arrow {
+    right: -8px;
+}
+
+.rtl-direction .jason-popover[data-popper-placement^=left]>.popover-arrow {
+    left: -8px;
+}
+
+/* Slick Slider Custom Style */
+
+.rtl-direction .slick-slider {
+    direction: ltr;
+}
+
+.rtl-direction .prev-arrow:hover svg {
+    -webkit-transform: translateX(3px);
+    transform: translateX(3px);
+}
+
+.rtl-direction .next-arrow:hover svg {
+    -webkit-transform: translateX(-3px);
+    transform: translateX(-3px);
+}
+
+/* Typed JS */
+
+html[data-direction="rtl"] #type {
+    margin-right: 10px;
+}
+
+/* Magnifiq Popup */
+
+.rtl-direction .mfp-image-holder .mfp-close, 
+.rtl-direction .mfp-iframe-holder .mfp-close {
+    padding-left: 0;
+    left: 0;
+}
+
+.rtl-direction .mfp-arrow-right:before, 
+.rtl-direction .mfp-arrow-right .mfp-b {
+    border-right-color: var(--color-gray);
+}
+
+.rtl-direction .mfp-arrow-left:before, 
+.rtl-direction .mfp-arrow-left .mfp-b {
+    border-left-color: var(--color-gray);
+}
+
+/***** 1.5 Sidebar *****/
+
+/*** Off Canvas Sidebar ***/
+
+html[data-direction="rtl"] .off-canvas-sidebar {
+    left: 0;
+    right: auto;
+    -webkit-transform: translate3d(-370px, 0, 0);
+    transform: translate3d(-370px, 0, 0);
+    transition: transform 0.3s ease-in-out, 
+        -webkit-transform 0.3s ease-in-out,
+        visibility 1ms linear .2s;
+}
+
+html[data-direction="rtl"] .off-canvas-sidebar.open {
+    -webkit-transform: translate3d(0, 0, 0);
+    transform: translate3d(0, 0, 0);
+    visibility: visible;
+}
+
+.rtl-direction .off-canvas-sidebar-wrapper .topbar,
+.rtl-direction .off-canvas-sidebar-wrapper .menubar,
+.rtl-direction .off-canvas-sidebar-wrapper .widgets {
+    text-align: right;
+}
+
+.rtl-direction .off-canvas-overlay {
+    left: 0;
+}
+
+/***** 1.6 Widgets *****/
+
+/*** Widgets ***/
+
+.rtl-direction .widget-title {
+    text-align: right;
+}
+
+.rtl-direction .widget-wrapper > ul {
+    padding: 0;
+}
+
+/* Search Widget */
+
+.rtl-direction .widget-search-box .search-box-wrapper input {
+    padding: 10px 20px 10px 0;
+    text-align: right;
+}
+
+/* Recent Post Widget */
+
+.rtl-direction .widget-recent-post .post-image-wrapper {
+    margin-left: 10px;
+}
+
+.rtl-direction .widget-recent-post .post-image-wrapper .side-counter {
+    right: -6px;
+}
+
+.rtl-direction .widget-recent-post .recent-post-content {
+    text-align: right;
+}
+
+.rtl-direction .widget-recent-post .recent-post-content .post-time:before {
+    margin-left: 3px;
+}
+
+/* Tag Cloud Widget */
+
+.rtl-direction .widget-tag-cloud .tag-list {
+    margin: 0 0 8px 8px;
+}
+
+/* Social Widgets */
+
+.rtl-direction .social-widget li:first-child a {
+    padding-right: 0;
+}
+
+.rtl-direction .social-widget li:last-child a {
+    padding-left: 0;
+}
+
+
+/* 02.  Header
+---------------------------------------*/
+
+/*** Main Navigation ***/
+
+.rtl-direction .main-navbar {
+    box-shadow: 5px 10px 12px -10px rgba(201, 201, 201, 0.67);
+    right: 0;
+}
+
+.rtl-direction .single-page-nav-menu li:first-child a {
+    padding-right: 0;
+}
+
+.rtl-direction .single-page-nav-menu li:last-child a {
+    padding-left: 0;
+}
+
+/* Navbar Icon Menu */
+
+.rtl-direction .sidebar-toggle {
+    margin-right: 15px;
+}
+
+
+/* 03.  Home Section
+---------------------------------------*/
+
+/***** 3.1 Home Backgrounds *****/
+
+/* Particles Background */
+
+html[data-direction="rtl"] #particles-js:after {
+    right: 0;
+}
+
+/* Gradient Background */
+
+.rtl-direction .gradient-background:after {
+    background: linear-gradient(-270deg, 
+        rgba(220, 22, 126, 0.9), 
+        rgba(28, 149, 220, 0.9), 
+        rgba(220, 22, 126, 0.9), 
+        rgba(239, 153, 47, 0.9), 
+        rgba(28, 149, 220, 0.9));
+    right: 0;
+}
+
+@-webkit-keyframes GradientiFy {
+    0% {
+        background-position: 100% 50%
+    }
+
+    50% {
+        background-position: 0% 50%
+    }
+
+    100% {
+        background-position: 100% 50%
+    }
+}
+
+@keyframes GradientiFy { 
+    0% {
+        background-position: 100% 50%
+    }
+
+    50% {
+        background-position: 0% 50%
+    }
+
+    100% {
+        background-position: 100% 50%
+    }
+}
+
+/* Slider Background */
+
+.rtl-direction .slider-background .home-slider {
+    left: 0;
+    right: 0;
+}
+
+.rtl-direction .slider-background:after {
+    right: 0;
+}
+
+/***** 3.2 Page Sections *****/
+
+/* Hero Section */
+
+.rtl-direction .hero .title {
+    margin-right: auto;
+    text-align: left;
+}
+
+.rtl-direction .hero .portfolio-header {
+    text-align: left;
+}
+
+.rtl-direction .hero .post-header {
+    text-align: left;
+}
+
+.rtl-direction .hero .post-meta .author {
+    margin-left: 0;
+}
+
+.rtl-direction .hero .post-meta .post-comment {
+    margin-left: 8px;
+}
+
+.rtl-direction .page-bread-crumb {
+    text-align: left;
+}
+
+.rtl-direction .page-bread-crumb span i {
+    margin-left: 8px;
+}
+
+/* Sticky Footer Reveal */
+
+.rtl-direction .sticky-footer-reveal footer {
+    right: 0;
+}
+
+
+/* 04.  About Section
+---------------------------------------*/
+
+/***** 4.1 Profile Gallery *****/
+
+.rtl-direction .profile-gallery-slider .slick-dots {
+    left: 20px;
+}
+
+.rtl-direction .profile-gallery-slider img,
+.rtl-direction .profile-gallery-masonry img,
+.rtl-direction .video-popup img {
+    right: 0;
+}
+
+.rtl-direction .icon-overlay {
+    right: 0;
+}
+
+/***** 4.2 About Information *****/
+
+/* About Tab Content */
+
+.rtl-direction .story {
+    text-align: right;
+}
+
+.rtl-direction .identity .label {
+    margin: 0 0 7px 7px;
+}
+
+
+/* 06.  Portfolio Section
+---------------------------------------*/
+
+/***** 6.1 Portfolio *****/
+
+/*** 6.1.1 Portfolio Menu ***/
+
+.rtl-direction .portfolio-menu ul li {
+    margin-left: 20px;
+}
+
+.rtl-direction .portfolio-menu ul li:last-child {
+    margin-left: 0;
+}
+
+/*** 6.1.2 Portfolio Grid ***/
+
+.rtl-direction .portfolio-article img {
+    right: 0;
+}
+
+.rtl-direction .portfolio-header {
+    text-align: right;
+}
+
+/*** 6.1.3 Portfolio Single ***/
+
+/** 6.1.3.1 Portfolio Description **/
+
+/* Portfolio Meta Information */
+
+.rtl-direction .portfolio-details .portfolio-meta ul {
+    padding-right: 0;
+}
+
+.rtl-direction .portfolio-details .portfolio-meta .element-list-wrapper li > a {
+    padding-left: 0;
+}
+
+.rtl-direction .portfolio-details .portfolio-meta svg {
+    margin-left: 20px;
+}
+
+/* Portfolio Social Share Widget */
+
+.rtl-direction .social-share-widget svg {
+    margin-left: 10px;
+}
+
+.rtl-direction .portfolio-details .social-share-widget-wrapper a {
+    padding-left: 0;
+}
+
+.rtl-direction .portfolio-details .social-share-widget-wrapper a:last-child {
+    margin-left: 0;
+}
+
+/***** 6.3 Testimonial *****/
+
+/*** 6.3.2 Testimonial Slider ***/
+
+.rtl-direction .testimonial-slider blockquote {
+    border-right: none;
+}
+
+.rtl-direction .testimonial-slider .client-info {
+    flex-direction: row-reverse;
+}
+
+.rtl-direction .testimonial-slider .client-address {
+    margin: 10px 15px 0 0;
+}
+
+.rtl-direction .testimonial-slider .slick-dots {
+    margin-right: -12px;
+    text-align: right;
+}
+
+
+/* 07.  Blog Section
+---------------------------------------*/
+       
+/***** 7.1 Post Grid *****/
+
+/*** 7.1.1 Post Grid Section ***/
+
+.rtl-direction .post-header {
+    text-align: right;
+}
+
+.rtl-direction .post-article .post-meta {
+    display: flex;
+}
+
+.rtl-direction .post-article .post-meta a {
+    margin-left: 12px;
+}
+
+/*** 7.1.2 Post Grid Page ***/
+
+/* Pagination */
+
+.rtl-direction .pagination {
+    flex-direction: row-reverse;
+    padding: 0;
+}
+
+.rtl-direction .pagination .page-item:first-child .page-link:hover {
+    -webkit-transform: translateX(5px);
+    transform: translateX(5px);
+}
+
+.rtl-direction .pagination .page-item:last-child .page-link:hover {
+    -webkit-transform: translateX(-5px);
+    transform: translateX(-5px);
+}
+
+/***** 7.2 Post Single *****/
+
+/*** 7.2.1 Post Description ***/
+
+.rtl-direction .post-single-wrapper .post-content blockquote {
+    border-right: 10px solid var(--color-light);
+    padding: 10px 30px 10px 0;
+}
+
+/* Single Post Tag Cloud */
+
+.rtl-direction .tag-cloud li:after {
+    margin: 0 12px 0 10px;
+}
+
+/* Single Post Social Share */
+
+.rtl-direction .social-share-widget a {
+    margin-left: 15px;
+}    
+
+/*** 7.2.2 Related Post ***/
+
+.rtl-direction .related-post:before {
+    margin-right: calc(48% - 49vw);
+}
+
+/*** 7.2.3 Post Comments ***/
+
+.rtl-direction .comment-list {
+    padding-right: 0;
+}
+
+.rtl-direction .comment-list .comment-list-reply {
+    padding-right: 40px;
+}
+
+.rtl-direction .comment-avatar {
+    float: right;
+    margin-left: 20px;
+}
+
+.rtl-direction .comment-meta {
+    display: flex;
+    line-height: 1.5;
+}
+
+.rtl-direction .comment-meta .post-time {
+    line-height: 1.6;
+}
+
+.rtl-direction .comment-meta .post-time:before {
+    position: relative;
+    top: 0;
+}
+
+.rtl-direction .comment-author-name {
+    margin-left: 10px;
+}
+
+/* Blog Meta Data */
+
+.rtl-direction .post-meta a {
+    margin-left: 8px;
+}
+
+.rtl-direction .post-meta a:last-child {
+    margin-left: 0;
+}
+
+
+/* 09.  404 Error Page
+---------------------------------------*/
+
+.rtl-direction .page-not-found h1 {
+    background: linear-gradient(-270deg, 
+        rgba(220, 22, 126, 0.9), 
+        rgba(28, 149, 220, 0.9), 
+        rgba(220, 22, 126, 0.9), 
+        rgba(239, 153, 47, 0.9), 
+        rgba(28, 149, 220, 0.9));
+}
+
+
+/* 10.  Comming Soon Page
+---------------------------------------*/
+
+.rtl-direction timer > div:last-child {
+    margin-left: 0;
+}
+
+
+/* 11.  Footer
+---------------------------------------*/
+    
+.rtl-direction .page-footer {
+    right: 0;
+}
+
+/***** 11.1 Footer Content *****/
+
+/* Social Widget Footer */
+
+.rtl-direction .social-widget-footer {
+    padding-right: 0;
+}
+
+/* Copyright */
+
+.rtl-direction .copyright span {
+    padding-left: 6px;
+}
+
+/***** 11.2 Scroll To Top & Progress  *****/
+
+.rtl-direction .scroll-up-progress {
+    margin-left: 30px;
+    left: 0;
+}
+
+.rtl-direction .progress-wrap {
+    left: 15px;
+}
+
+.rtl-direction .progress-wrap svg:last-child {
+    right: 11px;
+}
+
+
+/* 12.  @media quaries
+---------------------------------------*/
+
+/****** Extra Small Devices ( portrait phones, less than 576px ) ******/
+@media only screen and ( max-width: 575.98px ) {
+
+    .rtl-direction .comment-meta {
+        flex-wrap: wrap;
+    }
+
+}
+
+/* Extra */
+
+@media (min-width: 768px) {
+    .rtl-direction .offset-md-1 {
+        margin-right: 8.33333333%;
+    }
+}
+
+@media (min-width: 992px) {
+    .rtl-direction .offset-lg-2 {
+        margin-right: 16.66666667%;;
+    }
+}

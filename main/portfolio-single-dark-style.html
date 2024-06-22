@@ -20,21 +20,25 @@
         <link href="assets/css/animate.min.css" rel="stylesheet">
         <!-- Magnific Popup CSS -->
         <link href="assets/css/magnific-popup.css" rel="stylesheet">
-        <!-- Demo Preview Customization Panel -->
-        <link href="assets/css/customization-panel.css" rel="stylesheet">
         <!-- Bootstrap CSS Framework -->
         <link href="assets/css/bootstrap.min.css" rel="stylesheet">
         <!-- Main Stylesheet -->
-        <link href="assets/css/style.css" rel="stylesheet">
-        <!-- Responsive Stylesheet -->
-        <link href="assets/css/responsive-style.css" rel="stylesheet">
-
-        <!----- Stylesheets RTL ----->
-        <!-- Bootstrap CSS Framework -->
-        <!-- <link href="assets/css/bootstrap.rtl.min.css" rel="stylesheet"> -->
-        <!-- Main Stylesheet -->
+        <!-- <link href="assets/css/style.css" rel="stylesheet"> -->
+        <!-- RTL Main Stylesheet -->
         <link href="assets/css/style-rtl.css" rel="stylesheet">
         <!-- Responsive Stylesheet -->
+        <!-- <link href="assets/css/responsive-style.css" rel="stylesheet"> -->
+        <!-- RTL Responsive Stylesheet -->
+        <link href="assets/css/responsive-style-rtl.css" rel="stylesheet">
+        <!-- Colors Stylesheet -->
+        <link href="assets/css/dark-style.css" rel="stylesheet">
+        <!-- Demo Preview Customization Panel -->
+        <link href="assets/css/customization-panel.css" rel="stylesheet">
+        
+        <!----- RTL Stylesheets ----->
+        <!-- RTL Bootstrap CSS Framework -->
+        <!-- <link href="assets/css/bootstrap.rtl.min.css" rel="stylesheet"> -->
+        <!-- RTL Responsive Stylesheet -->
         <!-- <link href="assets/css/responsive-style-rtl.css" rel="stylesheet"> -->
 
         <!----- Fonts ----->
@@ -44,8 +48,10 @@
         <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;300;400;500;700;800&display=swap" rel="stylesheet">
         <!-- Font Awesome -->
         <link href="assets/fonts/fontawesome/css/all.min.css" rel="stylesheet">
+        <style type="text/css">
+        </style>
     </head>
-    <body id="page" data-spy="scroll" data-target=".navbar-fixed-top" class="portfolio-page-single sticky-footer-reveal">
+    <body id="page" class="portfolio-page-single header-nav-scrollspy sticky-footer-reveal">
         <!----- Preloader ----->
         <div id="preloader">
             <div class="preloader-plane-wrapper">
@@ -55,50 +61,59 @@
             <div class="loader-section section-right"></div>
         </div>
         <!----- Header ----->
-        <header class="page-header page-title-bar background parallax-background">
-            <div class="container">
-                <div class="row justify-content-end align-content-end vh-60">
-                    <div class="hero">
-                        <div class="portfolio-header">
-                            <h3 class="title highlight-last-word">Materials of Materiality</h3>
-                            <div class="portfolio-meta">
-                                <div class="post-time">
-                                    <time datetime="P365D">September 12, 2022</time>
+        <header id="page-header" class="page-header">
+            <!---- Navigation Menu ---->
+            <nav class="main-navbar animated-header">
+                <div class="container">
+                    <div class="main-navbar-wrapper">
+                        <div class="navbar-brand">
+                            <h1 class="navbar-brand-wrapper">
+                                <a href="#body">Jason.</a>
+                            </h1>
+                        </div>
+                        <div class="navbar-wrapper">
+                            <ul id="nav" class="nav navbar-nav single-page-nav-menu">
+                                <li><a href="gradient.html#section-home" class="single-page-nav-item">Home</a></li>
+                                <li><a href="gradient.html#section-about" class="single-page-nav-item">About</a></li>
+                                <li><a href="gradient.html#section-services" class="single-page-nav-item">Services</a></li>
+                                <li><a href="gradient.html#section-portfolio" class="single-page-nav-item">Portfolio</a></li>
+                                <li><a href="gradient.html#section-blog" class="single-page-nav-item">Blog</a></li>
+                                <li><a href="gradient.html#section-contact" class="single-page-nav-item">Contact</a></li>
+                            </ul>
+                            <div id="sidebar-toggle" class="sidebar-toggle">
+                                <span class="menu-icon"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>                
+            </nav>
+        </header>
+        <!----- Main Content ----->
+        <main id="main-content" lass="main-content sidebar-nav-scrollspy">
+            <!---- Portfolio Details Section ---->
+            <section id="section-portfolio-single">
+                <!---- Page Home ---->
+                <div class="page-home p-0">
+                    <div class="home page-title-bar background parallax-background">
+                        <div class="home-wrapper">
+                            <div class="container">
+                                <div class="row justify-content-end align-content-end">
+                                    <div class="hero">
+                                        <div class="portfolio-header">
+                                            <h3 class="title highlight-last-word">Materials of Materiality</h3>
+                                            <div class="portfolio-meta">
+                                                <div class="post-time">
+                                                    <time datetime="P365D">April 23, 2024</time>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>            
                                 </div>
                             </div>
                         </div>
-                    </div>            
-                </div>
-            </div>
-        </header>
-        <!----- Navigation Menu ----->
-        <nav class="main-navbar animated-header">
-            <div class="container">
-                <div class="main-navbar-wrapper">
-                    <div class="navbar-brand">
-                        <h1 class="navbar-brand-wrapper">
-                            <a href="#body">Jason.</a>
-                        </h1>
-                    </div>
-                    <div class="navbar-wrapper">
-                        <ul id="nav" class="nav navbar-nav single-page-nav-menu">
-                            <li><a href="gradient.html#page-header" class="single-page-nav-item">Home</a></li>
-                            <li><a href="gradient.html#section-about" class="single-page-nav-item">About</a></li>
-                            <li><a href="gradient.html#section-portfolio" class="single-page-nav-item">Portfolio</a></li>
-                            <li><a href="gradient.html#section-blog" class="single-page-nav-item">Blog</a></li>
-                            <li><a href="gradient.html#section-contact" class="single-page-nav-item">Contact</a></li>
-                        </ul>
-                        <div id="sidebar-toggle" class="sidebar-toggle">
-                            <span class="menu-icon"></span>
-                        </div>
                     </div>
                 </div>
-            </div>                
-        </nav>
-        <!----- Portfolio Details ----->
-        <main id="main-content" class="main-content">
-            <section class="section-portfolio-single">
-                <div class="container">
+                <div class="container section-portfolio-single">
                     <div class="row">
                         <article class="col-12 portfolio-single">
                             <!--- Portfolio Description --->
@@ -126,39 +141,39 @@
                                             <div class="portfolio-meta">
                                                 <div class="client-name">
                                                     <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                                        <circle cx="12" cy="6" r="4" stroke="#1C274C" stroke-width="1.5"/>
-                                                        <path opacity="0.5" d="M20 17.5C20 19.9853 20 22 12 22C4 22 4 19.9853 4 17.5C4 15.0147 7.58172 13 12 13C16.4183 13 20 15.0147 20 17.5Z" stroke="#1C274C" stroke-width="1.5"/>
+                                                        <circle cx="12" cy="6" r="4" stroke="#7e7e7e" stroke-width="1.5"/>
+                                                        <path opacity="0.5" d="M20 17.5C20 19.9853 20 22 12 22C4 22 4 19.9853 4 17.5C4 15.0147 7.58172 13 12 13C16.4183 13 20 15.0147 20 17.5Z" stroke="#7e7e7e" stroke-width="1.5"/>
                                                     </svg>
                                                     <span class="wow fadeInLeft">SMJUBER</span>
                                                 </div>
                                                 <div class="element-list">
                                                     <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                                        <path d="M15.5777 3.38197L17.5777 4.43152C19.7294 5.56066 20.8052 6.12523 21.4026 7.13974C22 8.15425 22 9.41667 22 11.9415V12.0585C22 14.5833 22 15.8458 21.4026 16.8603C20.8052 17.8748 19.7294 18.4393 17.5777 19.5685L15.5777 20.618C13.8221 21.5393 12.9443 22 12 22C11.0557 22 10.1779 21.5393 8.42229 20.618L6.42229 19.5685C4.27063 18.4393 3.19479 17.8748 2.5974 16.8603C2 15.8458 2 14.5833 2 12.0585V11.9415C2 9.41667 2 8.15425 2.5974 7.13974C3.19479 6.12523 4.27063 5.56066 6.42229 4.43152L8.42229 3.38197C10.1779 2.46066 11.0557 2 12 2C12.9443 2 13.8221 2.46066 15.5777 3.38197Z" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
-                                                        <path opacity="0.5" d="M21 7.5L12 12M12 12L3 7.5M12 12V21.5" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                                        <path d="M15.5777 3.38197L17.5777 4.43152C19.7294 5.56066 20.8052 6.12523 21.4026 7.13974C22 8.15425 22 9.41667 22 11.9415V12.0585C22 14.5833 22 15.8458 21.4026 16.8603C20.8052 17.8748 19.7294 18.4393 17.5777 19.5685L15.5777 20.618C13.8221 21.5393 12.9443 22 12 22C11.0557 22 10.1779 21.5393 8.42229 20.618L6.42229 19.5685C4.27063 18.4393 3.19479 17.8748 2.5974 16.8603C2 15.8458 2 14.5833 2 12.0585V11.9415C2 9.41667 2 8.15425 2.5974 7.13974C3.19479 6.12523 4.27063 5.56066 6.42229 4.43152L8.42229 3.38197C10.1779 2.46066 11.0557 2 12 2C12.9443 2 13.8221 2.46066 15.5777 3.38197Z" stroke="#7e7e7e" stroke-width="1.5" stroke-linecap="round"/>
+                                                        <path opacity="0.5" d="M21 7.5L12 12M12 12L3 7.5M12 12V21.5" stroke="#7e7e7e" stroke-width="1.5" stroke-linecap="round"/>
                                                     </svg>
-                                                    <div class="element-list-wrapper wow fadeInLeft">
-                                                        <a href="#">Web Design.</a>
-                                                        <a href="#">Web Development.</a>
-                                                        <a href="#">Responsive Design.</a>
-                                                        <a href="#">HTML.</a>
-                                                        <a href="#">CSS.</a>
-                                                        <a href="#">Jquery.</a>
-                                                    </div>    
+                                                    <ul class="element-list-wrapper wow fadeInLeft">
+                                                        <li><a href="#">Web Design</a></li>
+                                                        <li><a href="#">Web Development</a></li>
+                                                        <li><a href="#">Responsive Design</a></li>
+                                                        <li><a href="#">HTML</a></li>
+                                                        <li><a href="#">CSS</a></li>
+                                                        <li><a href="#">Jquery</a></li>
+                                                    </ul>    
                                                 </div>
                                                 <div class="client-site">
                                                     <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                                        <path d="M14 12C14 15.3137 11.3137 18 8 18C4.68629 18 2 15.3137 2 12C2 8.68629 4.68629 6 8 6" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
-                                                        <path opacity="0.5" d="M10 12C10 8.68629 12.6863 6 16 6C19.3137 6 22 8.68629 22 12C22 15.3137 19.3137 18 16 18" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
+                                                        <path d="M14 12C14 15.3137 11.3137 18 8 18C4.68629 18 2 15.3137 2 12C2 8.68629 4.68629 6 8 6" stroke="#7e7e7e" stroke-width="1.5" stroke-linecap="round"/>
+                                                        <path opacity="0.5" d="M10 12C10 8.68629 12.6863 6 16 6C19.3137 6 22 8.68629 22 12C22 15.3137 19.3137 18 16 18" stroke="#7e7e7e" stroke-width="1.5" stroke-linecap="round"/>
                                                     </svg>
                                                     <a href="#" class="wow fadeInLeft" target="_blank">Themeforest.net</a>
                                                 </div>
                                                 <div class="social-share-widget">
                                                     <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                                        <path d="M9 11.5C9 12.8807 7.88071 14 6.5 14C5.11929 14 4 12.8807 4 11.5C4 10.1193 5.11929 9 6.5 9C7.88071 9 9 10.1193 9 11.5Z" stroke="#1C274C" stroke-width="1.5"/>
-                                                        <path opacity="0.5" d="M14.3206 16.8017L9 13.29" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
-                                                        <path opacity="0.5" d="M14.4207 6.83984L9.1001 10.3515" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"/>
-                                                        <path d="M19 18.5C19 19.8807 17.8807 21 16.5 21C15.1193 21 14 19.8807 14 18.5C14 17.1193 15.1193 16 16.5 16C17.8807 16 19 17.1193 19 18.5Z" stroke="#1C274C" stroke-width="1.5"/>
-                                                        <path d="M19 5.5C19 6.88071 17.8807 8 16.5 8C15.1193 8 14 6.88071 14 5.5C14 4.11929 15.1193 3 16.5 3C17.8807 3 19 4.11929 19 5.5Z" stroke="#1C274C" stroke-width="1.5"/>
+                                                        <path d="M9 11.5C9 12.8807 7.88071 14 6.5 14C5.11929 14 4 12.8807 4 11.5C4 10.1193 5.11929 9 6.5 9C7.88071 9 9 10.1193 9 11.5Z" stroke="#7e7e7e" stroke-width="1.5"/>
+                                                        <path opacity="0.5" d="M14.3206 16.8017L9 13.29" stroke="#7e7e7e" stroke-width="1.5" stroke-linecap="round"/>
+                                                        <path opacity="0.5" d="M14.4207 6.83984L9.1001 10.3515" stroke="#7e7e7e" stroke-width="1.5" stroke-linecap="round"/>
+                                                        <path d="M19 18.5C19 19.8807 17.8807 21 16.5 21C15.1193 21 14 19.8807 14 18.5C14 17.1193 15.1193 16 16.5 16C17.8807 16 19 17.1193 19 18.5Z" stroke="#7e7e7e" stroke-width="1.5"/>
+                                                        <path d="M19 5.5C19 6.88071 17.8807 8 16.5 8C15.1193 8 14 6.88071 14 5.5C14 4.11929 15.1193 3 16.5 3C17.8807 3 19 4.11929 19 5.5Z" stroke="#7e7e7e" stroke-width="1.5"/>
                                                     </svg>
                                                     <div class="social-share-widget-wrapper">
                                                         <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
@@ -178,43 +193,49 @@
                                 <h3 class="title">You Might Also <strong>Like...</strong></h3>
                                 <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 row-cols-lg-3 row-cols-xl-3 gx-1 gx-sm-4 gx-lg-4 related-portfolio-content">
                                     <article class="col portfolio-article">
-                                        <a href="#">
+                                        <a href="assets/images/portfolio/1.jpg" class="portfolio-popup" data-source="portfolio-single.html" title="">
                                             <img src="assets/images/portfolio/1.jpg" class="img-fluid" alt="Minimalist">
-                                            <div class="portfolio-header">
-                                                <h4 class="portfolio-title">Minimalist</h4>
-                                                <div class="portfolio-meta">
-                                                    <div class="post-time">
-                                                        <time datetime="P365D">Apr 14, 2024</time>
-                                                    </div>
+                                        </a>
+                                        <div class="portfolio-header">
+                                            <h4 class="portfolio-title">
+                                                <a href="portfolio-single.html">Minimalist</a>
+                                            </h4>
+                                            <div class="portfolio-meta">
+                                                <div class="post-time">
+                                                    <time datetime="P365D">Jun 14, 2024</time>
                                                 </div>
                                             </div>
-                                        </a>
+                                        </div>
                                     </article>
                                     <article class="col portfolio-article">
-                                        <a href="#">
+                                        <a href="assets/images/portfolio/2.jpg" class="portfolio-popup" data-source="portfolio-single.html" title="">
                                             <img src="assets/images/portfolio/2.jpg" class="img-fluid" alt="Design Matter">
-                                            <div class="portfolio-header">
-                                                <h4 class="portfolio-title">Design Matter</h4>
-                                                <div class="portfolio-meta">
-                                                    <div class="post-time">
-                                                        <time datetime="P365D">Nov 21, 2023</time>
-                                                    </div>
+                                        </a>
+                                        <div class="portfolio-header">
+                                            <h4 class="portfolio-title">
+                                                <a href="portfolio-single.html">Design Matter</a>
+                                            </h4>
+                                            <div class="portfolio-meta">
+                                                <div class="post-time">
+                                                    <time datetime="P365D">May 30, 2024</time>
                                                 </div>
                                             </div>
-                                        </a>
+                                        </div>
                                     </article>
                                     <article class="col portfolio-article">
-                                        <a href="#">
+                                        <a href="assets/images/portfolio/6.jpg" class="portfolio-popup" data-source="portfolio-single.html" title="">
                                             <img src="assets/images/portfolio/6.jpg" class="img-fluid" alt="Open Plan">
-                                            <div class="portfolio-header">
-                                                <h4 class="portfolio-title">Open Plan</h4>
-                                                <div class="portfolio-meta">
-                                                    <div class="post-time">
-                                                        <time datetime="P365D">Aug 21, 2016</time>
-                                                    </div>
+                                        </a>
+                                        <div class="portfolio-header">
+                                            <h4 class="portfolio-title">
+                                                <a href="portfolio-single.html">Open Plan</a>
+                                            </h4>
+                                            <div class="portfolio-meta">
+                                                <div class="post-time">
+                                                    <time datetime="P365D">Feb 10, 2024</time>
                                                 </div>
                                             </div>
-                                        </a>
+                                        </div>
                                     </article>
                                 </div>
                             </div>
@@ -249,17 +270,18 @@
                     <div class="topbar-wrapper">
                         <h2 class="brand-name">Jason</h2>
                         <svg class="off-canvas-sidebar-close-button" viewBox="-0.5 0 25 25" fill="none" xmlns="http://www.w3.org/2000/svg">
-                            <g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M3 21.32L21 3.32001" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path> <path d="M3 3.32001L21 21.32" stroke="#000000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path> </g>
+                            <g id="SVGRepo_bgCarrier" stroke-width="0"></g><g id="SVGRepo_tracerCarrier" stroke-linecap="round" stroke-linejoin="round"></g><g id="SVGRepo_iconCarrier"> <path d="M3 21.32L21 3.32001" stroke="#7e7e7e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path> <path d="M3 3.32001L21 21.32" stroke="#7e7e7e" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"></path> </g>
                         </svg>
                     </div>
                 </div>
                 <nav class="menubar">
-                    <ul id="nav" class="nav navbar-nav off-canvas-navmenu">
-                        <li><a href="#page-header" class="off-canvas-navmenu-item">Home</a></li>
-                        <li><a href="#section-about" class="off-canvas-navmenu-item">About</a></li>
-                        <li><a href="#section-portfolio" class="off-canvas-navmenu-item">Portfolio</a></li>
-                        <li><a href="#section-blog" class="off-canvas-navmenu-item">Blog</a></li>
-                        <li><a href="#section-contact" class="off-canvas-navmenu-item">Contact</a></li>
+                    <ul id="nav-sidebar" class="nav navbar-nav off-canvas-navmenu">
+                        <li><a href="gradient.html#section-home" class="off-canvas-navmenu-item">Home</a></li>
+                        <li><a href="gradient.html#section-about" class="off-canvas-navmenu-item">About</a></li>
+                        <li><a href="gradient.html#section-services" class="off-canvas-navmenu-item">Services</a></li>
+                        <li><a href="gradient.html#section-portfolio" class="off-canvas-navmenu-item">Portfolio</a></li>
+                        <li><a href="gradient.html#section-blog" class="off-canvas-navmenu-item">Blog</a></li>
+                        <li><a href="gradient.html#section-contact" class="off-canvas-navmenu-item">Contact</a></li>
                     </ul>
                 </nav>
                 <div class="widgets">
@@ -269,8 +291,8 @@
                                 <input type="search" class="search-input" placeholder="Search your keyword" value="" name="s" title="search">
                                 <button type="submit">
                                     <svg width="800px" height="800px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-                                        <circle cx="11.5" cy="11.5" r="9.5" stroke="#8E93A6" stroke-width="1.5"></circle>
-                                        <path d="M20 20L22 22" stroke="#1C274C" stroke-width="1.5" stroke-linecap="round"></path>
+                                        <circle cx="11.5" cy="11.5" r="9.5" stroke="#7e7e7e" stroke-width="1.5"></circle>
+                                        <path d="M20 20L22 22" stroke="#7e7e7e" stroke-width="1.5" stroke-linecap="round"></path>
                                     </svg>
                                 </button>
                             </form>
@@ -319,32 +341,32 @@
                             <ul class="list-unstyled recent-post-wrapper">
                                 <li class="recent-post-list">
                                     <a href="#" class="post-image-wrapper">
-                                        <img src="https://placehold.co/70x70" class="img-fluid post-thumbnailnail" alt="Recent Post Thumbnail">
+                                        <img src="assets/images/blog/post-images/b1.jpg" class="img-fluid post-thumbnailnail" alt="Recent Post Thumbnail">
                                         <span class="side-counter">1</span>
                                     </a>
                                     <div class="recent-post-content">
-                                        <h4 class="post-title"><a href="#">Utilizing mobile technology in the field</a></h4>
-                                        <span class="post-time"><time datetime="P365D">June 20, 2023</time></span>
+                                        <h4 class="post-title"><a href="blog-single.html">Transform Your Home with Minimalist Interiors</a></h4>
+                                        <span class="post-time"><time datetime="P365D">Jun 14, 2024</time></span>
                                     </div>
                                 </li>
                                 <li class="recent-post-list">
                                     <a href="#" class="post-image-wrapper">
-                                        <img src="https://placehold.co/70x70" class="img-fluid post-thumbnailnail" alt="Recent Post Thumbnail">
+                                        <img src="assets/images/blog/post-images/b2.jpg" class="img-fluid post-thumbnailnail" alt="Recent Post Thumbnail">
                                         <span class="side-counter">2</span>
                                     </a>
                                     <div class="recent-post-content">
-                                        <h4 class="post-title"><a href="#">hand-held pointing device that detects two-dimensional</a></h4>
-                                        <span class="post-time"><time datetime="P365D">June 25, 2023</time></span>
+                                        <h4 class="post-title"><a href="blog-single.html">Discover the Meaning Behind Each Bloom</a></h4>
+                                        <span class="post-time"><time datetime="P365D">May 25, 2024</time></span>
                                     </div>
                                 </li>
                                 <li class="recent-post-list">
                                     <a href="#" class="post-image-wrapper">
-                                        <img src="https://placehold.co/70x70" class="img-fluid post-thumbnailnail" alt="Recent Post Thumbnail">
+                                        <img src="assets/images/blog/post-images/b3.jpg" class="img-fluid post-thumbnailnail" alt="Recent Post Thumbnail">
                                         <span class="side-counter">3</span>
                                     </a>
                                     <div class="recent-post-content">
-                                        <h4 class="post-title"><a href="#">Most cameras can capture 2D images, while some</a></h4>
-                                        <span class="post-time"><time datetime="P365D">June 30, 2023</time></span>
+                                        <h4 class="post-title"><a href="blog-single.html">Revolutionizing Patient Care and Treatment</a></h4>
+                                        <span class="post-time"><time datetime="P365D">Apr 15, 2024</time></span>
                                     </div>
                                 </li>
                             </ul>
@@ -392,14 +414,6 @@
                     <p>This panel is for demo purpose ....</p>
                 </div>
                 <div class="template-control-panel-main">
-                    <div class="template-accent-colors">
-                        <h4>Accent Color</h4>
-                          <ul class="accent-color-list">
-                            <li id="pinkBtn"></li>
-                            <li id="goldBtn"></li>
-                            <li id="blueBtn"></li>
-                          </ul>
-                    </div>
                     <div class="template-background-colors">
                         <h4>Background Color</h4>
                         <div class="background-color-switch">

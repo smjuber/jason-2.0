@@ -7,7 +7,7 @@
 * Author URI:   https://smjuber.site
 * Version:      2.0
 * File:         Main Stylesheet
-* Last Update:  June 20, 2024
+* Last Update:  June 22, 2024
 *
 * --------------------------------------------------------------------------- 
 *
@@ -95,7 +95,7 @@
     position: fixed;
     top: 0;
     width: 100%;
-    z-index: 55;
+    z-index: 1004;
 }
 
 .preloader-plane {
@@ -107,7 +107,7 @@
     height: 40px;
     position: relative;
     width: 40px;
-    z-index: 59;
+    z-index: 1005;
 }
 
 @-webkit-keyframes rotatePlane {
@@ -261,6 +261,11 @@ mark,
 
 blockquote {
     margin: 0 0 40px;
+    padding: 0;
+}
+
+ol,
+ul {
     padding: 0;
 }
 
@@ -631,20 +636,25 @@ form button:active:focus {
     background-color: #fff;
     height: 100vh;
     min-width: 360px;
+    max-width: 360px;
     overflow-x: auto;    
     position: fixed;
+    left: auto;
     right: 0;
     top: 0;
     -webkit-transform: translate3d(370px, 0, 0);
     transform: translate3d(370px, 0, 0);
-    transition: 0.3s ease-in-out;
+    transition: transform 0.3s ease-in-out, 
+        -webkit-transform 0.3s ease-in-out,
+        visibility 1ms linear .2s;
+    visibility: hidden;
     z-index: 100;
 }
 
 .off-canvas-sidebar.open {
-    right: 0;
     -webkit-transform: translate3d(0, 0, 0);
     transform: translate3d(0, 0, 0);
+    visibility: visible;
 }
 
 .off-canvas-sidebar a {
@@ -760,6 +770,8 @@ form button:active:focus {
     max-width: 350px;
 }
 
+/***** 1.6 Widgets *****/
+
 .widgets .widget {
     margin-bottom: 15px;
 }
@@ -767,8 +779,6 @@ form button:active:focus {
 .widgets .widget:last-child {
     margin-bottom: 0;
 }
-
-/***** 1.6 Widgets *****/
 
 /*** Widgets ***/
 
@@ -1281,7 +1291,7 @@ form button:active:focus {
     z-index: 1;
 }
 
-/* Social Widget */
+/* Home Social Widget */
 
 .home .widget {
     display: block;
@@ -1851,8 +1861,37 @@ form button:active:focus {
     color: var(--color-dark);
     font-size: 16px;
     line-height: 20px;
-    padding-bottom: 5px;
-    padding-right: 8px;
+}
+
+.portfolio-details .portfolio-meta .element-list-wrapper {
+    padding: 0;
+    margin-bottom: 0;
+}
+
+.portfolio-details .portfolio-meta .element-list-wrapper li {
+    align-items: center;
+    display: inline-flex;
+    list-style: none;
+    margin-bottom: 5px;
+}
+
+.portfolio-details .portfolio-meta .element-list-wrapper li:after {
+    background-color: var(--color-light-gray);
+    border-radius: 50px;
+    content: '';
+    display: inline-block;
+    height: 5px;
+    margin: 0 10px;
+    position: relative;
+    width: 5px;
+}
+
+.portfolio-details .portfolio-meta .element-list-wrapper li:last-child:after {
+    display: none;
+}
+
+.portfolio-details .portfolio-meta .element-list-wrapper li > a {
+    padding-right: 0;
 }
 
 .portfolio-details .portfolio-meta .element-list-wrapper:hover a,
@@ -2241,12 +2280,37 @@ form button:active:focus {
     margin-top: 50px;
 }
 
+.tag-cloud {
+    margin-bottom: 0;
+    padding: 0;
+}
+
+.tag-cloud li {
+    align-items: center;
+    display: inline-flex;
+    list-style: none;
+}
+
+.tag-cloud li:after {
+    background-color: var(--color-light-gray);
+    border-radius: 50px;
+    content: '';
+    display: inline-block;
+    height: 5px;
+    margin: 0 10px 0 12px;
+    position: relative;
+    width: 5px;
+}
+
+.tag-cloud li:last-child:after {
+    display: none;
+}
+
 .tag-cloud a {
     color: var(--color-gray); 
     font-size: 16px;
     font-weight: 500;
     line-height: 24px;
-    padding-right: 8px; 
 }
 
 .tag-cloud a:hover {
@@ -2347,6 +2411,10 @@ form button:active:focus {
     display: block;
     overflow: hidden;
     margin-bottom: 40px;
+}
+
+.comment-list .comment-list-reply {
+    padding-left: 40px;
 }
 
 .comment-avatar {

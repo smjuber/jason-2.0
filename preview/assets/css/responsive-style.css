@@ -116,7 +116,7 @@
     /* Main Navigation */
 
     .navbar-brand-wrapper a {
-        font-size: 22px;
+        font-size: 18px;
     }
 
     .main-navbar .single-page-nav-menu {
@@ -384,7 +384,7 @@
     }
 
     .post-widgets .social-share-widget {
-        margin-top: 30px;
+        margin-top: 20px;
     }
 
     .post-widgets .social-share-widget a {
@@ -1303,7 +1303,7 @@
         padding-top: 2.25rem;
     }
 
-    .post-single-w  rapper {
+    .post-single-wrapper {
         margin-bottom: 40px;
     }
 

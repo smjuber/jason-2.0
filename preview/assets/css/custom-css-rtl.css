@@ -1,0 +1,73 @@
+/************************ Extra ************************/
+
+.slick-slider {
+    direction: ltr;
+}
+
+.widget-wrapper > ul {
+    padding: 0;
+}
+
+.testimonial-slider .client-info {
+    flex-direction: row-reverse;
+}
+
+.hero .post-meta .author {
+    margin-left: 0;
+}
+
+.hero .post-meta .post-comment {
+    margin-left: 8px;
+}
+
+.post-article .post-meta {
+    display: flex;
+}
+
+.post-article .post-meta a {
+    margin-left: 12px;
+}
+
+.pagination {
+    padding: 0;
+    display: flex;
+    flex-direction: row-reverse;
+}
+
+.comment-meta {
+    display: flex;
+    line-height: 1.5;
+}
+
+.comment-meta .post-time {
+    line-height: 1.6;
+}
+
+.comment-meta .post-time:before {
+    position: relative;
+    top: 0;
+}
+
+
+/* Responsive */
+
+/****** Extra Small Devices ( portrait phones, less than 576px ) ******/
+@media only screen and ( max-width: 575.98px ) {
+
+    .comment-meta {
+        flex-wrap: wrap;
+    }
+
+}
+
+@media (min-width: 768px) {
+    .offset-md-1 {
+        margin-right: 8.33333333%;
+    }
+}
+
+@media (min-width: 992px) {
+    .blog-page-single .offset-lg-2 {
+        margin-right: 16.66666667%;;
+    }
+}

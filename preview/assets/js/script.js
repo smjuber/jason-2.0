@@ -7,7 +7,7 @@
 * Author URI:   https://smjuber.site
 * Version:      2.0
 * File:         Main Script
-* Last Update:  June 20, 2024
+* Last Update:  June 21, 2024
 * 
 * --------------------------------------------------------------------------- 
 *

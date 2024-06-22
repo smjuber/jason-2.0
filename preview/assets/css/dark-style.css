@@ -441,6 +441,10 @@
     color: var(--color-light);
 }
 
+.dark-style .portfolio-details .portfolio-meta .element-list-wrapper li:after {
+    background-color: var(--color-dark-gray);
+}
+
 .dark-style .portfolio-details .portfolio-meta .element-list-wrapper:hover a,
 .dark-style .portfolio-details .portfolio-meta .social-share-widget-wrapper:hover a,
 .dark-style .portfolio-details .portfolio-meta .client-site a:hover {
@@ -532,6 +536,10 @@
 
 .dark-style .post-single-wrapper .post-content blockquote {
 	border-left-color: var(--color-dark-gray);
+}
+
+.dark-style .tag-cloud li:after {
+    background-color: var(--color-dark-gray);
 }
 
 .dark-style .tag-cloud a {
