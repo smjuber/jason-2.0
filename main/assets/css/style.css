@@ -7,7 +7,7 @@
 * Author URI:   https://smjuber.site
 * Version:      2.0
 * File:         Main Stylesheet
-* Last Update:  June 20, 2024
+* Last Update:  June 23, 2024
 *
 * --------------------------------------------------------------------------- 
 *
@@ -95,7 +95,7 @@
     position: fixed;
     top: 0;
     width: 100%;
-    z-index: 55;
+    z-index: 1004;
 }
 
 .preloader-plane {
@@ -107,7 +107,7 @@
     height: 40px;
     position: relative;
     width: 40px;
-    z-index: 59;
+    z-index: 1005;
 }
 
 @-webkit-keyframes rotatePlane {
@@ -636,20 +636,25 @@ form button:active:focus {
     background-color: #fff;
     height: 100vh;
     min-width: 360px;
+    max-width: 360px;
     overflow-x: auto;    
     position: fixed;
+    left: auto;
     right: 0;
     top: 0;
     -webkit-transform: translate3d(370px, 0, 0);
     transform: translate3d(370px, 0, 0);
-    transition: 0.3s ease-in-out;
+    transition: transform 0.3s ease-in-out, 
+        -webkit-transform 0.3s ease-in-out,
+        visibility 1ms linear .2s;
+    visibility: hidden;
     z-index: 100;
 }
 
 .off-canvas-sidebar.open {
-    right: 0;
     -webkit-transform: translate3d(0, 0, 0);
     transform: translate3d(0, 0, 0);
+    visibility: visible;
 }
 
 .off-canvas-sidebar a {
@@ -765,6 +770,8 @@ form button:active:focus {
     max-width: 350px;
 }
 
+/***** 1.6 Widgets *****/
+
 .widgets .widget {
     margin-bottom: 15px;
 }
@@ -772,8 +779,6 @@ form button:active:focus {
 .widgets .widget:last-child {
     margin-bottom: 0;
 }
-
-/***** 1.6 Widgets *****/
 
 /*** Widgets ***/
 
@@ -1075,7 +1080,7 @@ form button:active:focus {
     color: var(--color-dark);
     display: flex;
     font-family: var(--font-family);
-    font-size: 24px; 
+    font-size: 22px; 
     font-weight: 700;
 }
 
@@ -1286,7 +1291,7 @@ form button:active:focus {
     z-index: 1;
 }
 
-/* Social Widget */
+/* Home Social Widget */
 
 .home .widget {
     display: block;
@@ -1876,7 +1881,7 @@ form button:active:focus {
     content: '';
     display: inline-block;
     height: 5px;
-    margin: 0 10px;
+    margin: 0 8px 0 12px;
     position: relative;
     width: 5px;
 }
@@ -2348,19 +2353,8 @@ form button:active:focus {
     width: calc(100% + 380px);
 }
 
-.related-post:before {
+.related-post .post-grid-style-wrapper {
     background-color: var(--color-light);
-    bottom: auto;
-    content: "";
-    height: 100%;
-    left: 0;
-    margin-left: calc(48% - 49vw);
-    max-width: 100vw;
-    right: 0;
-    top: auto;
-    position: absolute;
-    width: 100vw;
-    z-index: -1;
 }
 
 .related-post .post-article img {
@@ -2384,7 +2378,7 @@ form button:active:focus {
 }
 
 .related-post .post-header {
-    padding-top: 20px;
+    padding: 20px;
 }
 
 /*** 7.2.3 Post Comments ***/
@@ -2747,6 +2741,7 @@ footer .widget {
     height: 46px;
     opacity: 0;
     position: fixed;
+    left: auto;
     right: 15px;
     -webkit-transform: translateY(15px);
     transform: translateY(15px);
@@ -2786,7 +2781,7 @@ footer .widget {
     fill: none; 
 }
 
-.progress-wrap svg.progress-circle path {
+.progress-wrap .progress-circle path {
     box-sizing: border-box;
     stroke: rgba(129, 129, 129, 0.5);
     stroke-width: 4;

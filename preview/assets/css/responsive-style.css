@@ -260,7 +260,7 @@
         font-size: 15px;
     }
 
-    .portfolio-details .portfolio-meta .social-share-widget a {
+    .portfolio-details .portfolio-meta .social-share-widget i {
         font-size: 14px;
     }
 
@@ -356,10 +356,6 @@
     .section-blog-single {
         padding-bottom: var(--padding-section-y);
         padding-top: 1.5rem;
-    }
-
-    .post-single-wrapper {
-        margin-bottom: 40px;
     }
 
     .post-format {
@@ -765,7 +761,7 @@
         font-size: 15px;
     }
 
-    .portfolio-details .portfolio-meta .social-share-widget a {
+    .portfolio-details .portfolio-meta .social-share-widget i {
         font-size: 14px;
     }
 
@@ -857,10 +853,6 @@
     .section-blog-single {
         padding-bottom: var(--padding-section-y);
         padding-top: 1.5rem;
-    }
-
-    .post-single-wrapper {
-        margin-bottom: 40px;
     }
 
     .post-format {
@@ -1218,7 +1210,7 @@
         font-size: 15px;
     }
 
-    .portfolio-details .portfolio-meta .social-share-widget a {
+    .portfolio-details .portfolio-meta .social-share-widget i {
         font-size: 15px;
     }
 
@@ -1303,10 +1295,6 @@
         padding-top: 2.25rem;
     }
 
-    .post-single-wrapper {
-        margin-bottom: 40px;
-    }
-
     .post-format {
         margin-bottom: 15px;
         margin-left: -60px;
@@ -1346,10 +1334,6 @@
         margin-left: calc(50% - 50vw);
         max-width: 100vw;
         width: 100vw;
-    }
-
-    .related-post:before {
-        margin-left: calc(48% - 48vw);
     }
 
     .related-post .title {
@@ -1620,10 +1604,6 @@
         width: 100vw;
     }
 
-    .related-post:before {
-        margin-left: calc(48% - 48vw);
-    }
-
     .related-post-content {
         margin-left: calc(50% - 47.5vw);
         max-width: 95vw;
@@ -1667,6 +1647,7 @@
 
 /****** Extra Large Devices ( large desktops, 1200px and up ) ******/
 @media screen and ( min-width: 1200px ) and ( max-width: 1399.98px ) {
+
 
 }
 

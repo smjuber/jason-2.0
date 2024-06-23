@@ -7,24 +7,17 @@
 * Author URI:   https://smjuber.site
 * Version:      2.0
 * File:         Template Colors Stylesheet
-* Last Update:  June 20, 2024
+* Last Update:  June 23, 2024
 *
 * --------------------------------------------------------------------------- 
 *
 */
 
-/*
-	Dark Background
-*/
-
-/* Color Skins
----------------------------------------*/
-
-/****** Dark Background ******/
+/****** Dark Style ******/
 
 .dark-style .preloader-plane {
-	background-color: #fff;
-	border-color: #000;
+    background-color: #fff;
+    border-color: #000;
 }
 
 .dark-style #preloader .loader-section {
@@ -32,12 +25,12 @@
 }
 
 .dark-style {
-	background-color: var(--color-dark);
-	color: var(--color-light);
+    background-color: var(--color-dark);
+    color: var(--color-light);
 }
 
 .dark-style a {
-	color: #000;
+    color: #000;
 }
 
 .dark-style h1, 
@@ -52,11 +45,11 @@
 .dark-style .h4, 
 .dark-style .h5, 
 .dark-style .h6 {
-	color: var(--color-light);
+    color: var(--color-light);
 }
 
 .dark-style p {
-	color: var(--color-light);
+    color: var(--color-light);
 }
 
 .dark-style ::selection {
@@ -114,7 +107,7 @@
 }
 
 .dark-style .form-group label {
-	color: var(--color-gray);
+    color: var(--color-gray);
 }
 
 .dark-style .form-group input[type="text"],
@@ -137,7 +130,7 @@
 
 .dark-style .form-control:focus~label,
 .dark-style .hasValue~label {
-	color: var(--color-gray);
+    color: var(--color-gray);
 }
 
 .dark-style form button {
@@ -157,11 +150,11 @@
 }
 
 .dark-style .btn-gradient-box-shadow {
-	box-shadow: 0 0 20px 1px rgba(27, 27, 27, 0.5);
+    box-shadow: 0 0 20px 1px rgba(27, 27, 27, 0.5);
 }
 
 .dark-style .btn-gradient-box-shadow:hover {
-	box-shadow: none;
+    box-shadow: none;
 }
 
 .dark-style .jason-popover {
@@ -199,11 +192,11 @@
 .dark-style .typed-content span,
 .dark-style .typed-content span:first-child,
 .dark-style #type {
-	color: #fff;
+    color: #fff;
 }
 
 .dark-style .magnifiq-popup-source-link {
-	color: var(--color-light);
+    color: var(--color-light);
 }
 
 .dark-style .off-canvas-sidebar {
@@ -211,7 +204,7 @@
 }
 
 .dark-style .off-canvas-sidebar a {
-	color: #fff;
+    color: #fff;
 }
 
 .dark-style .off-canvas-overlay {
@@ -223,7 +216,7 @@
 }
 
 .dark-style .off-canvas-sidebar-wrapper .topbar .brand-name {
-	color: var(--color-light);
+    color: var(--color-light);
 }
 
 .dark-style .widget-search-box .search-box-wrapper input {
@@ -241,7 +234,7 @@
 }
 
 .dark-style .widget-post-categories a:hover {
-	color: var(--color-gray);
+    color: var(--color-gray);
 }
 
 .dark-style .widget-post-categories a:hover + .post-counter {
@@ -249,8 +242,8 @@
 }
 
 .dark-style .widget-recent-post .post-image-wrapper .side-counter {
-	background-color: var(--color-dark);
-	color: var(--color-light);
+    background-color: var(--color-dark);
+    color: var(--color-light);
 }
 
 .dark-style .widget-recent-post .recent-post-content .post-title a:hover {
@@ -284,7 +277,7 @@
 }
 
 .dark-style .single-page-nav-menu > li > a {
-	color: #fff;
+    color: #fff;
 }
 
 .dark-style .single-page-nav-menu li:focus {
@@ -382,13 +375,13 @@
 }
 
 .dark-style .my-short-details .nav-pills {
-	border-bottom-color: var(--color-dark-gray);
+    border-bottom-color: var(--color-dark-gray);
 }
 
 .dark-style .my-short-details .nav-pills > li > .active {
     background-color: transparent;
     border-bottom-color: var(--color-light);
-	color: var(--color-light);
+    color: var(--color-light);
 }
 
 .dark-style .my-short-details .nav-pills > li > a {
@@ -535,7 +528,7 @@
 }
 
 .dark-style .post-single-wrapper .post-content blockquote {
-	border-left-color: var(--color-dark-gray);
+    border-color: var(--color-dark-gray);
 }
 
 .dark-style .tag-cloud li:after {
@@ -558,7 +551,7 @@
     color: var(--color-light); 
 }
 
-.dark-style .related-post:before {
+.dark-style .related-post .post-grid-style-wrapper {
     background-color: var(--color-dark-gray-bg);
 }
 

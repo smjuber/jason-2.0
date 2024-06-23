@@ -7,7 +7,7 @@
 * Author URI:   https://smjuber.site
 * Version:      2.0
 * File:         Main Stylesheet RTL
-* Last Update:  June 24, 2024
+* Last Update:  June 23, 2024
 *
 * --------------------------------------------------------------------------- 
 *
@@ -615,12 +615,12 @@ form button:active:focus {
 
 .mfp-arrow-right:before, 
 .mfp-arrow-right .mfp-b {
-    border-right-color: var(--color-gray);
+    border-left-color: var(--color-gray);
 }
 
 .mfp-arrow-left:before, 
 .mfp-arrow-left .mfp-b {
-    border-left-color: var(--color-gray);
+    border-right-color: var(--color-gray);
 }
 
 .magnifiq-popup-source-link {
@@ -646,8 +646,8 @@ form button:active:focus {
     left: 0;
     right: auto;
     top: 0;
-    -webkit-transform: translate3d(370px, 0, 0);
-    transform: translate3d(370px, 0, 0);
+    -webkit-transform: translate3d(-370px, 0, 0);
+    transform: translate3d(-370px, 0, 0);
     transition: transform 0.3s ease-in-out, 
         -webkit-transform 0.3s ease-in-out,
         visibility 1ms linear .2s;
@@ -973,11 +973,13 @@ form button:active:focus {
 }
 
 .social-widget li:first-child a {
+    padding-left: 7px;
     padding-right: 0;
 }
 
 .social-widget li:last-child a {
     padding-left: 0;
+    padding-right: 7px;
 }
 
 .social-widget:hover li a {
@@ -1088,7 +1090,7 @@ form button:active:focus {
     color: var(--color-dark);
     display: flex;
     font-family: var(--font-family);
-    font-size: 24px; 
+    font-size: 22px; 
     font-weight: 700;
 }
 
@@ -1841,10 +1843,6 @@ form button:active:focus {
     margin-bottom: 0;
 }
 
-.portfolio-description {
-    margin-bottom: 30px;
-}
-
 .portfolio-description h3,
 .portfolio-description p {
     font-family: var(--font-family);
@@ -1856,6 +1854,10 @@ form button:active:focus {
 }
 
 /* Portfolio Meta Information */
+
+.portfolio-details .portfolio-meta {
+    margin-top: 20px;
+}
 
 .portfolio-details .portfolio-meta > div {
     align-items: start;
@@ -1897,7 +1899,7 @@ form button:active:focus {
     content: '';
     display: inline-block;
     height: 5px;
-    margin: 0 10px;
+    margin: 0 12px 0 8px;
     position: relative;
     width: 5px;
 }
@@ -2277,10 +2279,6 @@ form button:active:focus {
     width: calc(100% + 380px);
 }
 
-.post-single-wrapper {
-    margin-bottom: 50px;
-}
-
 .post-single-wrapper .post-header {
     margin-bottom: 40px;
     text-align: center;
@@ -2304,7 +2302,7 @@ form button:active:focus {
     display: flex;
     flex-direction: column;
     justify-content: center;
-    margin-top: 50px;
+    margin-top: 65px;
 }
 
 .tag-cloud {
@@ -2372,7 +2370,7 @@ form button:active:focus {
 /*** 7.2.2 Related Post ***/
 
 .related-post {
-    margin-bottom: 80px;
+    margin-top: 65px;
     margin-right: -190px;
     margin-left: -190px;
     max-width: 100vw;
@@ -2380,19 +2378,8 @@ form button:active:focus {
     width: calc(100% + 380px);
 }
 
-.related-post:before {
+.related-post .post-grid-style-wrapper {
     background-color: var(--color-light);
-    bottom: auto;
-    content: "";
-    height: 100%;
-    right: 0;
-    margin-right: calc(48% - 49vw);
-    max-width: 100vw;
-    left: 0;
-    top: auto;
-    position: absolute;
-    width: 100vw;
-    z-index: -1;
 }
 
 .related-post .post-article img {
@@ -2407,19 +2394,18 @@ form button:active:focus {
 }
 
 .related-post .title {
-    padding-top: 60px;
     text-align: center;
 }
 
-.related-post-content {
-    padding-bottom: 60px;
-}
-
 .related-post .post-header {
-    padding-top: 20px;
+    padding: 20px;
 }
 
 /*** 7.2.3 Post Comments ***/
+
+.post-comments {
+    margin-top: 65px;
+}
 
 .post-comments .comments {
     margin-bottom: 60px;
@@ -2794,6 +2780,7 @@ footer .widget {
     opacity: 0;
     position: fixed;
     left: 15px;
+    right: auto;
     -webkit-transform: translateY(15px);
     transform: translateY(15px);
     transition: all 200ms linear;
@@ -2832,25 +2819,9 @@ footer .widget {
     fill: none; 
 }
 
-.progress-wrap svg.progress-circle path {
+.progress-wrap .progress-circle path {
     box-sizing: border-box;
     stroke: rgba(129, 129, 129, 0.5);
     stroke-width: 4;
     transition: all 200ms linear;
-}
-
-
-
-/************************ Extra ************************/
-
-@media (min-width: 768px) {
-    .offset-md-1 {
-        margin-right: 8.33333333%;
-    }
-}
-
-@media (min-width: 992px) {
-    .offset-lg-2 {
-        margin-right: 16.66666667%;;
-    }
 }

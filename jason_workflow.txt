@@ -5,11 +5,10 @@ Bugs:-
 
 Final Tasks:-
 
-02. RTL Set & Final Check, Cross-Browser Check and Devided
+02. Final Check with Cross-Browser
 03. Live Upload
 04. Documentaion
-05. Offer Price
-06. Banner Check & HTML Design
+06. Main File Check Before Submission
 
 
 

@@ -7,20 +7,13 @@
 * Author URI:   https://smjuber.site
 * Version:      2.0
 * File:         Template Colors Stylesheet
-* Last Update:  June 20, 2024
+* Last Update:  June 23, 2024
 *
 * --------------------------------------------------------------------------- 
 *
 */
 
-/*
-	Dark Background
-*/
-
-/* Color Skins
----------------------------------------*/
-
-/****** Dark Background ******/
+/****** Dark Style ******/
 
 .dark-style .preloader-plane {
 	background-color: #fff;
@@ -535,7 +528,7 @@
 }
 
 .dark-style .post-single-wrapper .post-content blockquote {
-	border-left-color: var(--color-dark-gray);
+	border-color: var(--color-dark-gray);
 }
 
 .dark-style .tag-cloud li:after {
@@ -558,7 +551,7 @@
     color: var(--color-light); 
 }
 
-.dark-style .related-post:before {
+.dark-style .related-post .post-grid-style-wrapper {
     background-color: var(--color-dark-gray-bg);
 }
 
