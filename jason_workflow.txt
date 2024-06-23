@@ -2,13 +2,18 @@
 Bugs:-
 
 # Service section
+# css url for main file
+# Magnifiq Popup Preview RTL shadow error
+# Main File linking  dark to dark & Light to Light
+# button, link hover transition
 
 Final Tasks:-
 
 02. Final Check with Cross-Browser
 03. Live Upload
-04. Documentaion
+04. Documentaion - Images & Text
 06. Main File Check Before Submission
+
 
 
 

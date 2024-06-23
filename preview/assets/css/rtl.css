@@ -582,13 +582,13 @@ html[data-direction="rtl"] #particles-js:after {
 }
 
 .rtl-direction .pagination .page-item:first-child .page-link:hover {
-    -webkit-transform: translateX(5px);
-    transform: translateX(5px);
+    -webkit-transform: translateX(-5px);
+    transform: translateX(-5px);
 }
 
 .rtl-direction .pagination .page-item:last-child .page-link:hover {
-    -webkit-transform: translateX(-5px);
-    transform: translateX(-5px);
+    -webkit-transform: translateX(5px);
+    transform: translateX(5px);
 }
 
 /***** 7.2 Post Single *****/
@@ -597,7 +597,7 @@ html[data-direction="rtl"] #particles-js:after {
 
 .rtl-direction .post-single-wrapper .post-content blockquote {
     border-left: 0;
-    border-right: 10px solid;
+    border-right: 10px solid var(--color-light);
     padding: 10px 30px 10px 0;
 }
 
@@ -704,12 +704,6 @@ html[data-direction="rtl"] #particles-js:after {
 
 .rtl-direction .social-widget-footer {
     padding-right: 0;
-}
-
-/* Copyright */
-
-.rtl-direction .copyright span {
-    padding-left: 6px;
 }
 
 /***** 11.2 Scroll To Top & Progress  *****/

@@ -394,8 +394,8 @@ canvas {
 .form-control:focus~label,
 .hasValue~label {
     color: var(--color-gray);
-    font-size: 11px;
-    top: -12px;
+    font-size: 12px;
+    top: -13px;
 }
 
 form button {
@@ -1250,7 +1250,7 @@ form button:active:focus {
 
 .parallax-background {
     background-attachment: fixed;
-    background-image: url("../images/background/background-3.jpg");
+    background-image: url("../images/background/background.jpg");
     position: relative;
 }
 
@@ -2227,7 +2227,11 @@ form button:active:focus {
     color: var(--color-gray);
     font-size: 18px;
     font-weight: 500;
+    line-height: 1.8;
+    padding: 0;
     transition: 0.3s linear;
+    text-align: center;
+    width: 32px;
 }
 
 .pagination .page-item .page-link:hover {
@@ -2237,13 +2241,13 @@ form button:active:focus {
 }
 
 .pagination .page-item:first-child .page-link:hover {
-    -webkit-transform: translateX(5px);
-    transform: translateX(5px);
+    -webkit-transform: translateX(-5px);
+    transform: translateX(-5px);
 }
 
 .pagination .page-item:last-child .page-link:hover {
-    -webkit-transform: translateX(-5px);
-    transform: translateX(-5px);
+    -webkit-transform: translateX(5px);
+    transform: translateX(5px);
 }
 
 .pagination .page-item > .active {
@@ -2753,7 +2757,6 @@ footer .widget {
     font-family: var(--font-family);
     font-size: 12px;
     font-weight: 400;
-    padding-left: 6px;
 }
 
 /***** 11.2 Scroll To Top & Progress  *****/
