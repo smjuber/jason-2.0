@@ -7,7 +7,7 @@
 * Author URI:   https://smjuber.site
 * Version:      2.0
 * File:         RTL Stylesheet For Demo Preview
-* Last Update:  June 23, 2024
+* Last Update:  June 24, 2024
 *
 * --------------------------------------------------------------------------- 
 *
@@ -729,22 +729,77 @@ html[data-direction="rtl"] #particles-js:after {
 /****** Extra Small Devices ( portrait phones, less than 576px ) ******/
 @media only screen and ( max-width: 575.98px ) {
 
+    .rtl-direction .profile-gallery-slider .slick-dots {
+        left: 15px;
+    }
+
+    .rtl-direction .post-single-wrapper .post-content blockquote {
+        padding: 5px 20px 5px 0;
+    }
+
+    .rtl-direction .comment-list .comment-list-reply {
+        padding-left: 0;
+        padding-right: 20px;
+    }
+
     .rtl-direction .comment-avatar {
         margin-left: 15px;
+        margin-right: 0;
     }
 
     .rtl-direction .comment-meta {
         flex-wrap: wrap;
     }
 
+    .rtl-direction .progress-wrap {
+        left: 0;
+    }
+
+    .rtl-direction .progress-wrap svg:last-child {
+        right: 8px;
+    }
+
+}
+
+/****** Small Devices ( landscape phones, 576px and up ) ******/
+
+@media screen and ( min-width: 576px ) and ( max-width: 767.98px ) {
+
+    .rtl-direction .post-single-wrapper .post-content blockquote {
+        padding: 5px 20px 5px 0;
+    }
+
     .rtl-direction .comment-list .comment-list-reply {
+        padding-left: 0;
         padding-right: 20px;
+    }
+
+    .rtl-direction .comment-avatar {
+        margin-left: 15px;
+        margin-right: 0;
+    }
+
+    .rtl-direction .progress-wrap {
+        left: 0;
+    }
+
+    .rtl-direction .progress-wrap svg:last-child {
+        right: 8px;
     }
 
 }
 
 /****** Medium Devices ( tablets, 768px and up ) ******/
 @media screen and ( min-width: 768px ) and ( max-width: 991.98px ) {
+
+    .rtl-direction .profile-gallery-slider .slick-dots {
+        left: 15px;
+        right: 0;
+    }
+
+    .rtl-direction .post-single-wrapper .post-content blockquote {
+        padding: 5px 20px 5px 0;
+    }
 
     .rtl-direction .related-post {
         margin-left: auto;
@@ -755,10 +810,30 @@ html[data-direction="rtl"] #particles-js:after {
         margin-right: calc(50% - 47.5vw);
     }
 
+    .rtl-direction .comment-list .comment-list-reply {
+        padding-right: 20px;
+    }
+
+    .rtl-direction .comment-avatar {
+        margin-left: 15px;
+    }
+    
+    .rtl-direction .progress-wrap {
+        left: 0;
+    }
+
+    .rtl-direction .progress-wrap svg:last-child {
+        right: 8px;
+    }
+
 }
 
 /****** Large Devices ( desktops, 992px and up ) ******/
 @media screen and ( min-width: 992px ) and ( max-width: 1199.98px ) {
+
+    .rtl-direction .profile-gallery-slider .slick-dots {
+        left: 15px;
+    }
 
     .rtl-direction .related-post {
         margin-left: auto;

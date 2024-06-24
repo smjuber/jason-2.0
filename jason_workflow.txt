@@ -6,6 +6,7 @@ Bugs:-
 # Magnifiq Popup Preview RTL shadow error
 # Main File linking  dark to dark & Light to Light
 # button, link hover transition
+# Phone - Blog Single - Related Post Section Issue
 
 Final Tasks:-
 

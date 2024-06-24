@@ -7,14 +7,14 @@
 * Author URI:   https://smjuber.site
 * Version:      2.0
 * File:         Responsive Stylesheet RTL
-* Last Update:  June 23, 2024
+* Last Update:  June 24, 2024
 *
 * --------------------------------------------------------------------------- 
 *
 */
 
 /*
-  Responsive Styles
+    Responsive Styles
     1. Extra Small Devices
     2. Small Devices
     3. Medium Devices
@@ -31,15 +31,11 @@
 
     /***** Basic Style *****/
 
-    :root {
-        --padding-section-y: 4.667rem;
-    }
-
     /* Bootstrap Reset */
 
     * > .container:not(form > .container) {
-        padding-right: 1.5rem;
         padding-left: 1.5rem;
+        padding-right: 1.5rem;
     }
 
     p,
@@ -92,8 +88,8 @@
     .off-canvas-sidebar-wrapper .widgets {
         --bs-gutter-x: 0.5rem;
         padding: 20px 10px;
-        padding-right: calc(var(--bs-gutter-x)* .5);
         padding-left: calc(var(--bs-gutter-x)* .5);
+        padding-right: calc(var(--bs-gutter-x)* .5);
     }
 
     .off-canvas-sidebar-wrapper .topbar {
@@ -132,7 +128,7 @@
     /* Page Sections */
 
     .home-page > main > section {
-        padding: var(--padding-section-y) 0;
+        --padding-section-y: 4.667rem;
     }
 
     .hero {
@@ -242,7 +238,7 @@
     }
 
     .section-portfolio-single {
-        padding-bottom: var(--padding-section-y);
+        --padding-section-y: 4.667rem;
         padding-top: 1.5rem;
     }
 
@@ -260,7 +256,7 @@
         font-size: 15px;
     }
 
-    .portfolio-details .portfolio-meta .social-share-widget a {
+    .portfolio-details .portfolio-meta .social-share-widget i {
         font-size: 14px;
     }
 
@@ -306,7 +302,7 @@
     /* Testimonials */
 
     .testimonials {
-        padding-top: var(--padding-section-y);
+        --padding-section-y: 4.667rem;
     }
 
     .testimonials .section-title h2 {
@@ -325,7 +321,7 @@
     }
 
     .blog-post {
-        padding-bottom: var(--padding-section-y);
+        --padding-section-y: 4.667rem;
         padding-top: 1.5rem;
     }
 
@@ -354,18 +350,14 @@
     }
 
     .section-blog-single {
-        padding-bottom: var(--padding-section-y);
+        --padding-section-y: 4.667rem;
         padding-top: 1.5rem;
-    }
-
-    .post-single-wrapper {
-        margin-bottom: 40px;
     }
 
     .post-format {
         margin-bottom: 15px;
-        margin-right: 0;
         margin-left: 0;
+        margin-right: 0;
         width: auto;
     }
 
@@ -387,29 +379,23 @@
         margin-top: 20px;
     }
 
-    .post-widgets .social-share-widget a {
+    .post-widgets .social-share-widget a i {
         font-size: 14px;
     }
 
     .post-widgets .social-share-widget svg {
-        margin-bottom: 4px;
-        max-width: 16px;
+        max-width: 15px;
     }
 
     .related-post {
-        margin-bottom: 60px;
-        margin-right: 0;
+        margin-top: 45px;
         margin-left: 0;
+        margin-right: 0;
         width: auto;
     }
 
     .related-post .title {
         margin-bottom: 25px;
-        padding-top: 40px;
-    }
-
-    .related-post-content {
-        padding-bottom: 40px;
     }
 
     .related-post .post-header {
@@ -422,6 +408,10 @@
 
     .related-post-content article:last-child {
         margin-bottom: 0;
+    }
+
+    .post-comments {
+        margin-top: 45px;
     }
 
     .post-comments .title {
@@ -532,7 +522,7 @@
     /* Footer Content */
 
     .page-footer {
-        padding: var(--padding-section-y) 0;
+        --padding-section-y: 4.667rem;
     }
 
     footer .widget {
@@ -567,10 +557,6 @@
 @media screen and ( min-width: 576px ) and ( max-width: 767.98px ) {
 
     /***** Basic Style *****/
-
-    :root {
-        --padding-section-y: 4.667rem;
-    }
 
     /* Bootstrap Reset */
 
@@ -616,8 +602,8 @@
     .off-canvas-sidebar-wrapper .widgets {
         --bs-gutter-x: 1.5rem;
         padding: 20px 10px;
-        padding-right: calc(var(--bs-gutter-x)* .5);
         padding-left: calc(var(--bs-gutter-x)* .5);
+        padding-right: calc(var(--bs-gutter-x)* .5);
     }
 
     .off-canvas-sidebar-wrapper .topbar-wrapper {
@@ -640,7 +626,7 @@
     /* Main Navigation */
 
     .navbar-brand-wrapper a {
-        font-size: 22px;
+        font-size: 20px;
     }
 
     .main-navbar .single-page-nav-menu {
@@ -656,7 +642,7 @@
     }
 
     .home-page > main > section {
-        padding: var(--padding-section-y) 0;
+        --padding-section-y: 4.667rem;
     }
 
     .hero {
@@ -751,7 +737,7 @@
     }
 
     .section-portfolio-single {
-        padding-bottom: var(--padding-section-y);
+        --padding-section-y: 4.667rem;
         padding-top: 1.5rem;
     }
 
@@ -769,12 +755,12 @@
         font-size: 15px;
     }
 
-    .portfolio-details .portfolio-meta .social-share-widget a {
+    .portfolio-details .portfolio-meta .social-share-widget i {
         font-size: 14px;
     }
 
     .related-portfolio {
-        margin-top: 45px;
+        margin-top: 60px;
     }
 
     .related-portfolio .title {
@@ -811,7 +797,7 @@
     /* Testimonials */
 
     .testimonials {
-        padding-top: var(--padding-section-y);
+        --padding-section-y: 4.667rem;
     }
 
     .testimonials .section-title h2 {
@@ -834,7 +820,7 @@
     }
 
     .blog-post {
-        padding-bottom: var(--padding-section-y);
+        --padding-section-y: 4.667rem;
         padding-top: 1.5rem;
     }
 
@@ -859,18 +845,14 @@
     }
 
     .section-blog-single {
-        padding-bottom: var(--padding-section-y);
+        --padding-section-y: 4.667rem;
         padding-top: 1.5rem;
-    }
-
-    .post-single-wrapper {
-        margin-bottom: 40px;
     }
 
     .post-format {
         margin-bottom: 15px;
-        margin-right: 0;
         margin-left: 0;
+        margin-right: 0;
         width: auto;
     }
 
@@ -897,24 +879,19 @@
     }
 
     .post-widgets .social-share-widget svg {
-        margin-bottom: 4px;
+        margin-bottom: 1px;
         max-width: 16px;
     }
 
     .related-post {
-        margin-bottom: 60px;
-        margin-right: 0;
+        margin-top: 60px;
         margin-left: 0;
+        margin-right: 0;
         width: auto;
     }
 
     .related-post .title {
         margin-bottom: 25px;
-        padding-top: 40px;
-    }
-
-    .related-post-content {
-        padding-bottom: 40px;
     }
 
     .related-post .post-header {
@@ -927,6 +904,10 @@
 
     .related-post-content article:last-child {
         margin-bottom: 0;
+    }
+
+    .post-comments {
+        margin-top: 60px;
     }
 
     .post-comments .title {
@@ -1011,7 +992,7 @@
     /* Footer Content */
 
     .page-footer {
-        padding: var(--padding-section-y) 0;
+        --padding-section-y: 4.667rem;
     }
 
     .social-widget-footer a {
@@ -1041,10 +1022,6 @@
 @media screen and ( min-width: 768px ) and ( max-width: 991.98px ) {
 
     /***** Basic Style *****/
-
-    :root {
-        --padding-section-y: 4.667rem;
-    }
 
     /* Bootstrap Reset */
 
@@ -1089,7 +1066,7 @@
     /* Main Navigation */
 
     .navbar-brand-wrapper a {
-        font-size: 24px;
+        font-size: 21px;
     }
 
     .social-widget-home a {
@@ -1222,7 +1199,7 @@
         font-size: 15px;
     }
 
-    .portfolio-details .portfolio-meta .social-share-widget a {
+    .portfolio-details .portfolio-meta .social-share-widget i {
         font-size: 15px;
     }
 
@@ -1260,7 +1237,7 @@
     /* testimonials */
 
     .testimonials {
-        padding-top: var(--padding-section-y);
+        --padding-section-y: 4.667rem;
     }
 
     .testimonials .section-title h2 {
@@ -1303,18 +1280,14 @@
     }
 
     .section-blog-single {
-        padding-bottom: var(--padding-section-y);
+        --padding-section-y: 4.667rem;
         padding-top: 2.25rem;
-    }
-
-    .post-single-wrapper {
-        margin-bottom: 40px;
     }
 
     .post-format {
         margin-bottom: 15px;
-        margin-right: -60px;
         margin-left: -60px;
+        margin-right: -60px;
         width: auto;
     }
 
@@ -1346,25 +1319,19 @@
     }
 
     .related-post {
-        margin-bottom: 60px;
+        margin-top: 65px;
         margin-right: calc(50% - 50vw);
         max-width: 100vw;
         width: 100vw;
     }
 
-    .related-post:before {
-        margin-right: calc(48% - 48vw);
-    }
-
     .related-post .title {
         margin-bottom: 25px;
-        padding-top: 40px;
     }
 
     .related-post-content {
         margin-right: calc(50% - 47.5vw);
         max-width: 95vw;
-        padding-bottom: 40px;
     }
 
     .related-post .post-header {
@@ -1373,6 +1340,10 @@
 
     .related-post-content article:last-child {
         margin-bottom: 0;
+    }
+
+    .post-comments {
+        margin-top: 65px;
     }
 
     .post-comments .title {
@@ -1526,14 +1497,6 @@
         font-size: 48px;
     }
 
-    /***** Header *****/
-
-    /* Main Navigation */
-
-    .navbar-brand-wrapper a {
-        font-size: 24px;
-    }
-
     /***** Home Section *****/
 
     .social-widget-home a {
@@ -1586,8 +1549,8 @@
     }
 
     .service-wrapper {
-        padding-right: 0;
         padding-left: 0;
+        padding-right: 0;
     }
 
     /***** Portfolio Section *****/
@@ -1612,33 +1575,27 @@
 
     .post-format {
         margin-bottom: 15px;
-        margin-right: -160px;
         margin-left: -160px;
+        margin-right: -160px;
         width: auto;
     }
 
     .related-post {
-        margin-bottom: 60px;
         margin-right: calc(50% - 50vw);
         max-width: 100vw;
         width: 100vw;
     }
 
-    .related-post:before {
-        margin-right: calc(48% - 48vw);
-    }
-
     .related-post-content {
         margin-right: calc(50% - 47.5vw);
         max-width: 95vw;
-        padding-bottom: 40px;
     }
 
     /***** Contact Section *****/
 
     .contact-form-wrapper {
-        margin-right: 0;
         margin-left: 0;
+        margin-right: 0;
     }
 
     /***** 404 Error Page *****/
@@ -1690,15 +1647,15 @@
     /***** Blog Section*****/
 
     .post-format {
-        margin-right: -220px;
         margin-left: -220px;
+        margin-right: -220px;
         max-width: 100vw;
         width: calc(100% + 441px);
     }
 
     .related-post-content {
-        margin-right: -40px;
         margin-left: -40px;
+        margin-right: -40px;
         max-width: 100vw;
         width: calc(100% + 83px);
     }
