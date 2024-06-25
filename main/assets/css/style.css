@@ -1244,7 +1244,7 @@ form button:active:focus {
 
 .parallax-background {
     background-attachment: fixed;
-    background-image: url("../images/background/background-3.jpg");
+    background-image: url("../images/background/background.jpg");
     position: relative;
 }
 

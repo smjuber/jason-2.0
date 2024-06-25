@@ -26,7 +26,7 @@ jQuery(function($) {
         const smjuberScrollUp = $('.scroll-progress');
         smjuberScrollDown.on('click', function(e) {
             e.preventDefault();
-            $('html, body').animate({ scrollTop: $('#page-main').offset().top}, 1500, 'linear');
+            $('html, body').animate({ scrollTop: $('#page-main').offset().top}, 250, 'linear');
         });
 
 

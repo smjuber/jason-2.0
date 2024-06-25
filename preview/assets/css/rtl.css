@@ -210,12 +210,12 @@ html[data-direction="rtl"] #type {
 
 .rtl-direction .mfp-arrow-right:before, 
 .rtl-direction .mfp-arrow-right .mfp-b {
-    border-right-color: var(--color-gray);
+    border-left-color: var(--color-gray);
 }
 
 .rtl-direction .mfp-arrow-left:before, 
 .rtl-direction .mfp-arrow-left .mfp-b {
-    border-left-color: var(--color-gray);
+    border-right-color: var(--color-gray);
 }
 
 /***** 1.5 Sidebar *****/
@@ -731,6 +731,11 @@ html[data-direction="rtl"] #particles-js:after {
 
     .rtl-direction .profile-gallery-slider .slick-dots {
         left: 15px;
+    }
+
+    .rtl-direction .portfolio-menu ul li {
+        margin-left: 10px;
+        margin-right: 0;
     }
 
     .rtl-direction .post-single-wrapper .post-content blockquote {
