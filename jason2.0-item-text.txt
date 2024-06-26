@@ -83,7 +83,7 @@ Support--------------------------------------------------
 Changelog------------------------------------------------
 
 <h3 id="item-description__changelog">Changelog</h3>
-<p><strong>Version 2.0 - June 05, 2024</strong></p>
+<p><strong>Version 2.0 - June 25, 2024</strong></p>
 <pre>
 - Added:   Dark Theme Style
 - Added:   New background style - Slider
@@ -91,9 +91,9 @@ Changelog------------------------------------------------
 - Added:   RTL Support
 - Added:   SVG Icons
 - Changed: Carousel Plugin - Owl Carousel
-- Changed: Couter Plugin - Counter UP JS Plugin
+- Changed: Counter Plugin - Counter UP JS Plugin
 - Updated: Code format
-- Updated: Font Aweseom 6 - Free Version
+- Updated: Font Awesome 6 - Free Version
 - Updated: Framework - BS 5
 - Updated: Jquery Version
 - Updated: Youtube Video Background JS Plugin Version

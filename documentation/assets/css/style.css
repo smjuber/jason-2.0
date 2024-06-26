@@ -111,17 +111,12 @@ img::-moz-selection {
     background-color: #b7b7b7;
 }
 
-img {
-    padding: 20px;
-}
-
-.spacer {
-    margin: 40px 0;
-}
-
-pre,
-code {
-    background-color: #fff;
+pre {
+    background-color: #202428;
+    color: #fff;
+    overflow: auto;
+    padding: 10px 15px;
+    width: 600px;
 }
 
 
@@ -227,11 +222,6 @@ code {
     color: #666;
     font-family: "Warnock Pro", "Goudy Old Style", "Palatino", "Book Antiqua", Georgia, serif;
     font-style: italic;
-}
-
-pre {
-    height: 500px;
-    margin: 20px 0;
 }
 
 hr {

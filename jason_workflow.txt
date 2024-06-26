@@ -1,66 +1,4 @@
 
-Final Tasks:-
-
-03. Live Upload
-04. Documentaion - Images & Text
-06. Main File Check Before Submission
-
-
-
-
-
-Due Tasks-
-
--- 01. Sliders/Carousel
--- 02. Blog Single
--- 03. Portfolio Single
--- 04. Blog Grid & Page -------------------- Due: Post Date, Image and Title
--- 05. Contact
--- 06. Headers Background [Gradient, Particles, Video, Slider]
--- 07. Spacing, Color - Font Style & Hover
-
--- 08. Responsive - 08:00 - 10:30
--- 09. Checking
--- 10. Theme Text Review [Except Description/Details] - 10:30 - 11:00 [Only Post & portfolio]
--- 11. Images collect & optimization - 11:00 - 12:00 [Post, portfolio, tstimonial/commenter]
-12. Proper Theming & Format
-
-	// HTML Commenting,
-	// JS Commenting,
-	// Table Of Contents - CSS, 
-	 Structure-shorting-Rearrenge - CSS, 
-
-	// CSS root [Color, bg-color, font-family, padding] - CSS
-
-	Accent-Colors
-	// Background [Light, Dark]
-
-	RTL - CSS [Directional, Text-align, Float, Flexbox, Spacing If Needed] [Consider letter spacing, opacity/RGBA, ]
-	Demo Preview Page - Title with Verson Need to add
-
-	12:00 - 02:30
-
-13. Preview File & Product File - 02:45 - 03:30
-14. Final Review & Server Upload - 03:30 - 4:00
-15. Documentation [
-					// Page Desing Review-             
-					// Credits-
-
-					Other Text &
-					Images] - 04:30 - 06:00
-
-16. New Content for Themestore [ 
-
-								 - Item Logo & Poster  
-								 - Item Description 
-								 - Features [Text]
-								 - Credits
-								 - Support [Text][Email, Facebook Group, Item Comments]
-								 Changelog [Text]
-								 ] - 10:30 - 12:45
--- 17. Setup & Upload
-18. Envato Upload - 01:00 PM
-
 SVG Icons - https://www.svgrepo.com/collection/solar-line-duotone-icons/
 PureCounter - https://github.com/srexi/purecounterjs
 MultiCountdown - https://github.com/pablog1/JS-Multi-Countdown
@@ -76,7 +14,7 @@ Version - 2.0
 -- 05. All JS Review
 -- 06. BackToTop Scroll - Progress line
 -- 07. Reveal Footer
-08. Image Collect & Optimize
+-- 08. Image Collect & Optimize
 -- 09. Carousel Plugin - Swiper JS
 -- 10. Counter JS - Bug
 -- 11. Popper JS - Bootstrap
@@ -86,69 +24,71 @@ Version - 2.0
 -- 15. About Masonry Gallery / Slider with Video popup + Slick JS + Mgnific Popup
 -- 16. Blog Sidebar + Search + Recent Post + TagCloud + Categories
 -- 17. Color Panel | Color Panel [3 Colors][60-30-10], Dark & Light, RTL switcher, Buy Now button
-18. Proper Theming
+-- 18. Proper Theming
+-- 19. Product File & Preview File
+-- 20. Documentation
+-- 21. Final Review
+-- 22. Upload
 
-19. Product File & Preview File
-20. Documentation
-21. Final Review
-22. SEO New Content
-23. Upload
+Version - 2.0.1 - July 03
+01. Elements - 10 [Need to check & Compare][Pressure]
+	- Buttons
+	- Tab
+	- Typography
+	- Columns
+02. Pager for Portfolio - [Find Design & Compare]
+03. Pages - Menu [Forget]
+04. Home - Portfolio - Blog - Pages - Elements - Menu Set For Demo Preview & General Style [Need To Check]
+05. Home - About - Services - Portfolio - Blog - Contact - Menu Set For Multi/One Page [Easy]
 
-Version - 2.1 - June - 24
-01. Elements
-02. Pager for Portfolio
-03. Pages - Menu
-04. Home - Portfolio - Blog - Pages - Elements - Menu Set For Demo Preview & General Style
-05. Home - About - Services - Portfolio - Blog - Contact - Menu Set For Multi/One Page
-06. Accent Color - Default | Red | Green | Blue | Puprple
-
-Version - 2.2 - June - 28
-01. Elements
+Version - 2.0.2 - July - 25
+01. Elements - 5 
 02. Pager for Blog
 03. Demo Preview Page - Tab Buttons (Multi Page/One Page)
 
-Version - 2.3 - May
-01. Elements
+Version - 2.0.3 - August 05 
+01. Elements - 5
 03. Pages - Pricing, Client, Team
+06. Accent Color - Default | Red | Green | Blue | Puprple
 
 ------------------------------------
 
-Version - 2.4 - June
+Version - 2.0.4 - August 25
 01. Elements
 02. Pages - FAQ, Shop, Cart, Checkout
 
-Version - 2.5 - June
+Version - 2.0.5 - A
 01. Elements
 01. Pages - Order Success, My Account
 Template By Category
 	- Photographer
 	- PhotoSwipe
 
-Version - 2.6 - July
+Version - 2.0.6 - July
 Template By Category
 	- Corporate
 
-Version - 2.7 - August
+Version - 2.0.7 - August
 Template By Category
 	- Minimal
 
-Version - 2.8 - September
+Version - 2.0.8 - September
 Template By Category
 	- Resume
 
-Version - 2.9 - November
+Version - 2.0.9 - November
 Template By Category
 	- APP
 
-Version - 3.0 - January
+Version - 2.1 - January
 New Style of Presentations - Logo, Poster, Preview & Demo
 Series of Templates By Category
 	- New Templates
 
-Version - 3.1 - March
+Version - 2.1.1 - March
 	- 00 Templates
 	- 00 Elements
 
-Version - 3.2 - June
+Version - 2.1.2 - June
 	- Multiple Element Style
 	- Multiple Template Style

@@ -1,0 +1,36 @@
+------- Changelog -------
+Version 2.0 - June 05, 2024
+
+- Added:   Dark Theme Style
+- Added:   New background style - Slider
+- Added:   New Page - Home Page [Slider Background] & Comming soon
+- Added:   RTL Support
+- Added:   SVG Icons
+- Changed: Carousel Plugin - Owl Carousel
+- Changed: Counter Plugin - Counter UP JS Plugin
+- Updated: Code format
+- Updated: Font Awesome 6 - Free Version
+- Updated: Framework - BS 5
+- Updated: Jquery Version
+- Updated: Youtube Video Background JS Plugin Version
+- Updated: Several sections and element styles
+
+Version 1.3 - November 14, 2017
+
+- Added:   Video popup for portfolio section.
+- Updated: Bootstrap version, theme text content, and design.
+
+Version 1.2.5 - May 19, 2017
+
+- Added:   Blog list page.
+- Updated: Hamburger menu, page loader CSS style, blog section details, and theme text content.
+
+Version 1.2 - April 01, 2017
+
+- Added:   Portfolio details page, blog details page, and 404 error page. Blog and testimonial section on one page, CSS gradient style for home background style. Owl carousel jQuery plugin.
+- Changed: About section HTML code, Bootstrap style, and documentation for making more readability.
+- Removed: Static image home background style and Gradientify jQuery plugin.
+
+Version 1.0 - December 25, 2016
+
+- Initial Release!
