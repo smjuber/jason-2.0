@@ -40,6 +40,7 @@ Version - 2.0.1 - July 03
 03. Pages - Menu [Forget]
 04. Home - Portfolio - Blog - Pages - Elements - Menu Set For Demo Preview & General Style [Need To Check]
 05. Home - About - Services - Portfolio - Blog - Contact - Menu Set For Multi/One Page [Easy]
+06. Video URLs Reviews
 
 Version - 2.0.2 - July - 25
 01. Elements - 5 
