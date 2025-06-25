@@ -23,6 +23,7 @@ Version - 2.0
 -- 14. Jquery Version Update
 -- 15. About Masonry Gallery / Slider with Video popup + Slick JS + Mgnific Popup
 -- 16. Blog Sidebar + Search + Recent Post + TagCloud + Categories
+
 -- 17. Color Panel | Color Panel [3 Colors][60-30-10], Dark & Light, RTL switcher, Buy Now button
 -- 18. Proper Theming
 -- 19. Product File & Preview File
