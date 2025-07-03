@@ -12,7 +12,3 @@ agency, animation, architect, blog, business, bootstrap, clean, creative, html, 
 Message:-
 
 Being quite old and not updated for many years, the item's framework, design, components and plugins have been completely revamped by updating, modifying and enhancing. Hopefully the item will be competitive enough for the marketplace. However, no bugs were found even after several reviews from ourselves. However, please let us know if you find any bugs or errors in the item in the new update.
-
-Message:- [Nayar]
-
-This is our first commercial WordPress theme in Envato Marketplace, developed following the major requirements of the marketplace. Every design and element of the theme has been designed with the necessary but innovative elements that can give enough importance to the competitive market and customer needs. Although some errors were identified during the development period, they have been effectively resolved. However, if you find any errors or need further improvement, please let us know and we will take it seriously and resolve it as soon as possible.
