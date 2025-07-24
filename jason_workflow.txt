@@ -23,7 +23,6 @@ Version - 2.0
 -- 14. Jquery Version Update
 -- 15. About Masonry Gallery / Slider with Video popup + Slick JS + Mgnific Popup
 -- 16. Blog Sidebar + Search + Recent Post + TagCloud + Categories
-
 -- 17. Color Panel | Color Panel [3 Colors][60-30-10], Dark & Light, RTL switcher, Buy Now button
 -- 18. Proper Theming
 -- 19. Product File & Preview File
@@ -34,24 +33,11 @@ Version - 2.0
 Version - 2.0.1 - July 03
 01. Elements - 10 [Need to check & Compare][Pressure]
 	- Buttons
-	- Tab
 	- Typography
 	- Columns
 02. Pager for Portfolio - [Find Design & Compare]
-03. Pages - Menu [Forget]
-04. Home - Portfolio - Blog - Pages - Elements - Menu Set For Demo Preview & General Style [Need To Check]
-05. Home - About - Services - Portfolio - Blog - Contact - Menu Set For Multi/One Page [Easy]
-06. Video URLs Reviews
-
-Version - 2.0.2 - July - 25
-01. Elements - 5 
-02. Pager for Blog
-03. Demo Preview Page - Tab Buttons (Multi Page/One Page)
-
-Version - 2.0.3 - August 05 
-01. Elements - 5
 03. Pages - Pricing, Client, Team
-06. Accent Color - Default | Red | Green | Blue | Puprple
+04. Accent Color - Default | Red | Green | Blue | Puprple
 
 ------------------------------------
 
