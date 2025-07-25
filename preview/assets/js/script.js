@@ -4,7 +4,7 @@
 *
 * Template:     Jason Multipurpose Template
 * Author:       SMJUBER
-* Author URI:   https://smjuber.site
+* Author URI:   https://smjuber.com
 * Version:      2.0
 * File:         Main Script
 * Last Update:  June 25, 2024
@@ -46,14 +46,14 @@ jQuery(function($) {
 
         const $container = $('.portfolios-row');
         $container.isotope({
-          itemSelector: '.col',
-          layoutMode: 'fitRows'
+            itemSelector: '.col',
+            layoutMode: 'fitRows'
         });
         
         $('.portfolio-menu').on( 'click', 'a', function() {
-          const filterValue = $(this).attr('data-filter');
-          $container.isotope({ filter: filterValue });
-          return false;
+            const filterValue = $(this).attr('data-filter');
+            $container.isotope({ filter: filterValue });
+            return false;
         });
 
 
@@ -158,9 +158,9 @@ jQuery(function($) {
         /*** Detect form input are not empty ***/
         $(".contact-form-wrapper .form-control, .comment-form-wrapper .form-control").on("input", function() {
             if ($(this).val()) {
-              $(this).addClass("hasValue");
+                $(this).addClass("hasValue");
             } else {
-              $(this).removeClass("hasValue");
+                $(this).removeClass("hasValue");
             }
         });
 
@@ -196,7 +196,7 @@ jQuery(function($) {
             image: {
             verticalFit: true,
             titleSrc: function(item) {
-              return item.el.attr('title') + '<a class="magnifiq-popup-source-link" href="'+item.el.attr('data-source')+'">Know More</a>';
+                return item.el.attr('title') + '<a class="magnifiq-popup-source-link" href="'+item.el.attr('data-source')+'">Know More</a>';
             }
           }
         });
@@ -255,17 +255,17 @@ jQuery(function($) {
 
         // Profile Galelry Slider
         const slickOpts = {
-              slidesToShow: 1,
-              slidesToScroll: 1,
-              cssEase: 'linear',
-              speed: 700,
-              arrows: false,
-              autoplay: true,
-              autoplaySpeed: 3000,
-              dots: true,
-              customPaging: function(slick,index) {
-                return '<a>' + (index + 1) + '</a>';
-              }
+                slidesToShow: 1,
+                slidesToScroll: 1,
+                cssEase: 'linear',
+                speed: 700,
+                arrows: false,
+                autoplay: true,
+                autoplaySpeed: 3000,
+                dots: true,
+                customPaging: function(slick,index) {
+                    return '<a>' + (index + 1) + '</a>';
+                }
             };
         $('.profile-gallery-slider-wrapper').slick(slickOpts);
 

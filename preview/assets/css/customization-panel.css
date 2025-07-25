@@ -5,7 +5,7 @@
 *
 * Template :    Jason Multipurpose Template
 * Author :      SMJUBER
-* Author URI :  https://smjuber.site
+* Author URI :  https://smjuber.com
 * Version :     2.0
 *
 * --------------------------------------------------------------------------- 
@@ -16,73 +16,73 @@
 /* Control Panel  */
 
 .control-panel-button {
-  background-color: rgba(233, 233, 233, 0.5);
-  bottom: 25%;
-  display: flex;
-  height: 40px;
-  justify-content: center;
-  left: 0;
-  position: fixed;
-  width: 40px;
-  z-index: 16;
+	background-color: rgba(233, 233, 233, 0.5);
+	bottom: 25%;
+	display: flex;
+	height: 40px;
+	justify-content: center;
+	left: 0;
+	position: fixed;
+	width: 40px;
+	z-index: 16;
 }
 
 .control-panel-button svg {
-  height: auto;
-  max-width: 28px;
+	height: auto;
+	max-width: 28px;
 }
 
 .control-panel-button svg path {
-  stroke: rgba(0, 0, 0, 0.5);
+	stroke: rgba(0, 0, 0, 0.5);
 }
 
 .control-panel-button:hover {
-  background-color: rgba(233, 233, 233, 1.0);
-  cursor: pointer;
+	background-color: rgba(233, 233, 233, 1.0);
+	cursor: pointer;
 }
 
 .control-panel-button:hover #loading-spinner {
-  animation-play-state: paused;
+	animation-play-state: paused;
 }
 
 .control-panel-button:hover svg path {
-  stroke: rgba(0, 0, 0, 0.75);
+	stroke: rgba(0, 0, 0, 0.75);
 }
 
 .template-control-panel {
-  background-color: #fff;
-  bottom: 0;
-  box-shadow: -2px 1px 12px 1px rgba(0, 0, 0, 0.2);
-  direction: ltr !important;
-  height: 360px;
-  left: -300px;
-  padding: 15px;
-  position: fixed;
-  transition: all 0.5s;
-  text-align: left;
-  width: 220px;
-  z-index: 110;
+	background-color: #fff;
+	bottom: 0;
+	box-shadow: -2px 1px 12px 1px rgba(0, 0, 0, 0.2);
+	direction: ltr !important;
+	height: 360px;
+	left: -300px;
+	padding: 15px;
+	position: fixed;
+	transition: all 0.5s;
+	text-align: left;
+	width: 220px;
+	z-index: 110;
 }
 
 .panel-close-button {
-  height: auto;
-  max-width: 14px;
-  position: absolute;
-  right: 15px;
-  top: 18px;
-  z-index: 110;
+	height: auto;
+	max-width: 14px;
+	position: absolute;
+	right: 15px;
+	top: 18px;
+	z-index: 110;
 }
 
 .panel-close-button:hover {
-  cursor: pointer;
+	cursor: pointer;
 }
 
 .panel-close-button:hover path {
-  opacity: 0.5;
+	opacity: 0.5;
 }
 
 .template-control-panel.open {
-  left: 0;
+	left: 0;
 }
 
 .template-control-panel-wrapper {
@@ -90,16 +90,16 @@
 }
 
 #loading-spinner {
-  animation: loading-spinner 5s linear infinite;
+	animation: loading-spinner 5s linear infinite;
 }
 
 @keyframes loading-spinner {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+	from {
+    	transform: rotate(0deg);
+	}
+	to {
+		transform: rotate(360deg);
+	}
 }
 
 .panel-note,
@@ -262,9 +262,9 @@ input:checked + .toggle-slider:before {
 @media only screen and ( max-width: 575.98px ) {
 
 	.control-panel-button,
-  .template-control-panel {
-    display: none;
-  }
+	.template-control-panel {
+		display: none;
+	}
 
 }
 

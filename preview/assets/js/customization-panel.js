@@ -4,7 +4,7 @@
 *
 * Template :    Jason Multipurpose Template
 * Author :      SMJUBER
-* Author URI :  https://smjuber.site
+* Author URI :  https://smjuber.com
 * Version :     2.0
 *
 * --------------------------------------------------------------------------- 
