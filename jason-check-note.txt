@@ -1,9 +1,9 @@
 
 Jason Checking
-- Last Task Note
-- Stylesheets Tables Of Content
-- File Management
-- Main Files and Preview Files Differences
-- StyleSheets Structure
-- Just Read All code and text
 [Done] - Visual Design Check
+[Done] - Last Task Note
+- File Management [20 Min]
+- Main Files and Preview Files Differences [20 Min]
+- Stylesheets Tables Of Content [20 Min]
+- StyleSheets Structure [30 Min]
+- Just Read All code and text
