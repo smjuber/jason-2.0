@@ -6,4 +6,4 @@ Jason Checking
 [Done] - Main Files and Preview Files Differences [20 Min]
 - Stylesheets Tables Of Content [20 Min]
 - StyleSheets Structure [30 Min]
-- Just Read All code and text [0]
+- Just Read All code and text [0] 
