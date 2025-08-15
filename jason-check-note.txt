@@ -1,9 +1,0 @@
-
-Jason Checking
-[Done] - Visual Design Check
-[Done] - Last Task Note
-[Done] - File Management [20 Min]
-[Done] - Main Files and Preview Files Differences [20 Min]
-- Stylesheets Tables Of Content [20 Min]
-- StyleSheets Structure [30 Min]
-- Just Read All code and text [0] 
